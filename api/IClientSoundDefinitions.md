@@ -19,7 +19,7 @@
 
 #### Defined in
 
-[ts/app/types/client/sound_definitions.ts:9](https://github.com/DauntlessStudio/Bedrock-Developments/blob/0dacb1e/ts/app/types/client/sound_definitions.ts#L9)
+[ts/app/types/client/sound_definitions.ts:9](https://github.com/DauntlessStudio/Bedrock-Developments/blob/885d2a1/ts/app/types/client/sound_definitions.ts#L9)
 
 ___
 
@@ -33,4 +33,4 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/sound_definitions.ts:10](https://github.com/DauntlessStudio/Bedrock-Developments/blob/0dacb1e/ts/app/types/client/sound_definitions.ts#L10)
+[ts/app/types/client/sound_definitions.ts:10](https://github.com/DauntlessStudio/Bedrock-Developments/blob/885d2a1/ts/app/types/client/sound_definitions.ts#L10)
