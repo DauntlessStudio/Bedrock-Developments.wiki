@@ -16,24 +16,24 @@
 
 #### Defined in
 
-[ts/app/types/client/geometry.ts:60](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/client/geometry.ts#L60)
+[ts/app/types/client/geometry.ts:60](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/geometry.ts#L60)
 
 ___
 
 ### uv
 
-• **uv**: [`MolangDoubleArray`](../wiki/Home#molangdoublearray)
+• **uv**: [`MolangDoubleArray`](../wiki/Exports#molangdoublearray)
 
 #### Defined in
 
-[ts/app/types/client/geometry.ts:61](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/client/geometry.ts#L61)
+[ts/app/types/client/geometry.ts:61](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/geometry.ts#L61)
 
 ___
 
 ### uv\_size
 
-• **uv\_size**: [`MolangDoubleArray`](../wiki/Home#molangdoublearray)
+• **uv\_size**: [`MolangDoubleArray`](../wiki/Exports#molangdoublearray)
 
 #### Defined in
 
-[ts/app/types/client/geometry.ts:62](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/client/geometry.ts#L62)
+[ts/app/types/client/geometry.ts:62](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/geometry.ts#L62)

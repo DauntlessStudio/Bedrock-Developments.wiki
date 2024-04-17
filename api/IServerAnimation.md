@@ -19,11 +19,11 @@
 
 #### Index signature
 
-▪ [key: [`ServerAnimationName`](../wiki/Home#serveranimationname)]: [`IServerAnimationAnim`](../wiki/IServerAnimationAnim)
+▪ [key: [`ServerAnimationName`](../wiki/Exports#serveranimationname)]: [`IServerAnimationAnim`](../wiki/IServerAnimationAnim)
 
 #### Defined in
 
-[ts/app/types/server/animation.ts:10](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/server/animation.ts#L10)
+[ts/app/types/server/animation.ts:10](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/animation.ts#L10)
 
 ___
 
@@ -33,4 +33,4 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/animation.ts:9](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/server/animation.ts#L9)
+[ts/app/types/server/animation.ts:9](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/animation.ts#L9)

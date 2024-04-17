@@ -19,11 +19,11 @@
 
 #### Index signature
 
-▪ [key: [`ServerACName`](../wiki/Home#serveracname)]: [`IServerAC`](../wiki/IServerAC)
+▪ [key: [`ServerACName`](../wiki/Exports#serveracname)]: [`IServerAC`](../wiki/IServerAC)
 
 #### Defined in
 
-[ts/app/types/server/animation_controller.ts:10](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/server/animation_controller.ts#L10)
+[ts/app/types/server/animation_controller.ts:10](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/animation_controller.ts#L10)
 
 ___
 
@@ -33,4 +33,4 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/animation_controller.ts:9](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/server/animation_controller.ts#L9)
+[ts/app/types/server/animation_controller.ts:9](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/animation_controller.ts#L9)

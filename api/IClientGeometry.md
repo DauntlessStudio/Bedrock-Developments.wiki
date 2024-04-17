@@ -6,7 +6,7 @@
 
 ## Indexable
 
-▪ [key: [`GeometryName`](../wiki/Home#geometryname)]: [`IClientGeometryOld`](../wiki/IClientGeometryOld)
+▪ [key: [`GeometryName`](../wiki/Exports#geometryname)]: [`IClientGeometryOld`](../wiki/IClientGeometryOld)
 
 ## Table of contents
 
@@ -23,7 +23,7 @@
 
 #### Defined in
 
-[ts/app/types/client/geometry.ts:9](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/client/geometry.ts#L9)
+[ts/app/types/client/geometry.ts:9](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/geometry.ts#L9)
 
 ___
 
@@ -33,4 +33,4 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/geometry.ts:10](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/client/geometry.ts#L10)
+[ts/app/types/client/geometry.ts:10](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/geometry.ts#L10)

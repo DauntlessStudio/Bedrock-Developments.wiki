@@ -14,4 +14,4 @@
 
 #### Defined in
 
-[ts/app/types/server/entity.ts:230](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/server/entity.ts#L230)
+[ts/app/types/server/entity.ts:230](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/entity.ts#L230)

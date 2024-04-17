@@ -19,11 +19,11 @@
 
 #### Index signature
 
-▪ [key: [`ClientAnimationName`](../wiki/Home#clientanimationname)]: [`IClientAnimationAnim`](../wiki/IClientAnimationAnim)
+▪ [key: [`ClientAnimationName`](../wiki/Exports#clientanimationname)]: [`IClientAnimationAnim`](../wiki/IClientAnimationAnim)
 
 #### Defined in
 
-[ts/app/types/client/animation.ts:11](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/client/animation.ts#L11)
+[ts/app/types/client/animation.ts:11](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/animation.ts#L11)
 
 ___
 
@@ -33,4 +33,4 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/animation.ts:10](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/client/animation.ts#L10)
+[ts/app/types/client/animation.ts:10](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/animation.ts#L10)

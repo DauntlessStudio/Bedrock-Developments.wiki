@@ -6,4 +6,4 @@
 
 ## Indexable
 
-▪ [key: [`Identifier`](../wiki/Home#identifier)]: [`IClientBlocksEntry`](../wiki/IClientBlocksEntry)
+▪ [key: [`Identifier`](../wiki/Exports#identifier)]: [`IClientBlocksEntry`](../wiki/IClientBlocksEntry)

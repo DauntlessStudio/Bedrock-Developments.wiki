@@ -19,7 +19,7 @@
 
 #### Defined in
 
-[ts/app/types/client/geometry.ts:33](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/client/geometry.ts#L33)
+[ts/app/types/client/geometry.ts:33](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/geometry.ts#L33)
 
 ___
 
@@ -29,7 +29,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/geometry.ts:29](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/client/geometry.ts#L29)
+[ts/app/types/client/geometry.ts:29](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/geometry.ts#L29)
 
 ___
 
@@ -39,7 +39,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/geometry.ts:28](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/client/geometry.ts#L28)
+[ts/app/types/client/geometry.ts:28](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/geometry.ts#L28)
 
 ___
 
@@ -49,17 +49,17 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/geometry.ts:31](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/client/geometry.ts#L31)
+[ts/app/types/client/geometry.ts:31](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/geometry.ts#L31)
 
 ___
 
 ### visible\_bounds\_offset
 
-• **visible\_bounds\_offset**: [`MolangTripleArray`](../wiki/Home#molangtriplearray)
+• **visible\_bounds\_offset**: [`MolangTripleArray`](../wiki/Exports#molangtriplearray)
 
 #### Defined in
 
-[ts/app/types/client/geometry.ts:32](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/client/geometry.ts#L32)
+[ts/app/types/client/geometry.ts:32](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/geometry.ts#L32)
 
 ___
 
@@ -69,4 +69,4 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/geometry.ts:30](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/client/geometry.ts#L30)
+[ts/app/types/client/geometry.ts:30](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/geometry.ts#L30)

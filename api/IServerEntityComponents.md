@@ -42,7 +42,7 @@
 
 #### Defined in
 
-[ts/app/types/server/entity.ts:53](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/server/entity.ts#L53)
+[ts/app/types/server/entity.ts:53](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/entity.ts#L53)
 
 ___
 
@@ -63,7 +63,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/entity.ts:57](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/server/entity.ts#L57)
+[ts/app/types/server/entity.ts:57](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/entity.ts#L57)
 
 ___
 
@@ -75,13 +75,13 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `damage` | [`Range`](../wiki/Home#range) |
+| `damage` | [`Range`](../wiki/Exports#range) |
 | `effect_duration?` | `number` |
-| `effect_name?` | [`EffectNames`](../wiki/Home#effectnames) |
+| `effect_name?` | [`EffectNames`](../wiki/Exports#effectnames) |
 
 #### Defined in
 
-[ts/app/types/server/entity.ts:65](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/server/entity.ts#L65)
+[ts/app/types/server/entity.ts:65](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/entity.ts#L65)
 
 ___
 
@@ -99,7 +99,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/entity.ts:70](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/server/entity.ts#L70)
+[ts/app/types/server/entity.ts:70](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/entity.ts#L70)
 
 ___
 
@@ -115,7 +115,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/entity.ts:75](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/server/entity.ts#L75)
+[ts/app/types/server/entity.ts:75](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/entity.ts#L75)
 
 ___
 
@@ -132,7 +132,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/entity.ts:78](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/server/entity.ts#L78)
+[ts/app/types/server/entity.ts:78](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/entity.ts#L78)
 
 ___
 
@@ -144,11 +144,11 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `hitboxes` | \{ `height`: `number` ; `pivot`: [`MolangTripleArray`](../wiki/Home#molangtriplearray) ; `width`: `number`  }[] |
+| `hitboxes` | \{ `height`: `number` ; `pivot`: [`MolangTripleArray`](../wiki/Exports#molangtriplearray) ; `width`: `number`  }[] |
 
 #### Defined in
 
-[ts/app/types/server/entity.ts:82](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/server/entity.ts#L82)
+[ts/app/types/server/entity.ts:82](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/entity.ts#L82)
 
 ___
 
@@ -164,7 +164,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/entity.ts:89](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/server/entity.ts#L89)
+[ts/app/types/server/entity.ts:89](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/entity.ts#L89)
 
 ___
 
@@ -189,7 +189,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/entity.ts:92](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/server/entity.ts#L92)
+[ts/app/types/server/entity.ts:92](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/entity.ts#L92)
 
 ___
 
@@ -205,7 +205,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/entity.ts:105](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/server/entity.ts#L105)
+[ts/app/types/server/entity.ts:105](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/entity.ts#L105)
 
 ___
 
@@ -221,7 +221,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/entity.ts:108](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/server/entity.ts#L108)
+[ts/app/types/server/entity.ts:108](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/entity.ts#L108)
 
 ___
 
@@ -237,7 +237,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/entity.ts:115](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/server/entity.ts#L115)
+[ts/app/types/server/entity.ts:115](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/entity.ts#L115)
 
 ___
 
@@ -255,7 +255,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/entity.ts:118](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/server/entity.ts#L118)
+[ts/app/types/server/entity.ts:118](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/entity.ts#L118)
 
 ___
 
@@ -271,7 +271,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/entity.ts:125](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/server/entity.ts#L125)
+[ts/app/types/server/entity.ts:125](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/entity.ts#L125)
 
 ___
 
@@ -289,7 +289,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/entity.ts:128](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/server/entity.ts#L128)
+[ts/app/types/server/entity.ts:128](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/entity.ts#L128)
 
 ___
 
@@ -308,16 +308,16 @@ ___
 | `anchor` | `number` |
 | `gravity` | `number` |
 | `hit_sound?` | `string` |
-| `offset` | [`MolangTripleArray`](../wiki/Home#molangtriplearray) |
-| `on_hit?` | \{ `arrow_effect?`: \{ `apply_effect_to_blocking_targets?`: `boolean`  } ; `definition_event?`: \{ `event_trigger`: \{ `event`: `string` ; `target`: [`ServerEntityTarget`](../wiki/Home#serverentitytarget)  }  } ; `impact_damage?`: \{ `damage?`: [`Range`](../wiki/Home#range) ; `destroy_on_hit?`: `boolean` ; `knockback?`: `boolean` ; `semi_random_diff_damage?`: `boolean`  } ; `stick_in_ground?`: \{ `shake_time?`: `number`  }  } |
+| `offset` | [`MolangTripleArray`](../wiki/Exports#molangtriplearray) |
+| `on_hit?` | \{ `arrow_effect?`: \{ `apply_effect_to_blocking_targets?`: `boolean`  } ; `definition_event?`: \{ `event_trigger`: \{ `event`: `string` ; `target`: [`ServerEntityTarget`](../wiki/Exports#serverentitytarget)  }  } ; `impact_damage?`: \{ `damage?`: [`Range`](../wiki/Exports#range) ; `destroy_on_hit?`: `boolean` ; `knockback?`: `boolean` ; `semi_random_diff_damage?`: `boolean`  } ; `stick_in_ground?`: \{ `shake_time?`: `number`  }  } |
 | `on_hit.arrow_effect?` | \{ `apply_effect_to_blocking_targets?`: `boolean`  } |
 | `on_hit.arrow_effect.apply_effect_to_blocking_targets?` | `boolean` |
-| `on_hit.definition_event?` | \{ `event_trigger`: \{ `event`: `string` ; `target`: [`ServerEntityTarget`](../wiki/Home#serverentitytarget)  }  } |
-| `on_hit.definition_event.event_trigger` | \{ `event`: `string` ; `target`: [`ServerEntityTarget`](../wiki/Home#serverentitytarget)  } |
+| `on_hit.definition_event?` | \{ `event_trigger`: \{ `event`: `string` ; `target`: [`ServerEntityTarget`](../wiki/Exports#serverentitytarget)  }  } |
+| `on_hit.definition_event.event_trigger` | \{ `event`: `string` ; `target`: [`ServerEntityTarget`](../wiki/Exports#serverentitytarget)  } |
 | `on_hit.definition_event.event_trigger.event` | `string` |
-| `on_hit.definition_event.event_trigger.target` | [`ServerEntityTarget`](../wiki/Home#serverentitytarget) |
-| `on_hit.impact_damage?` | \{ `damage?`: [`Range`](../wiki/Home#range) ; `destroy_on_hit?`: `boolean` ; `knockback?`: `boolean` ; `semi_random_diff_damage?`: `boolean`  } |
-| `on_hit.impact_damage.damage?` | [`Range`](../wiki/Home#range) |
+| `on_hit.definition_event.event_trigger.target` | [`ServerEntityTarget`](../wiki/Exports#serverentitytarget) |
+| `on_hit.impact_damage?` | \{ `damage?`: [`Range`](../wiki/Exports#range) ; `destroy_on_hit?`: `boolean` ; `knockback?`: `boolean` ; `semi_random_diff_damage?`: `boolean`  } |
+| `on_hit.impact_damage.damage?` | [`Range`](../wiki/Exports#range) |
 | `on_hit.impact_damage.destroy_on_hit?` | `boolean` |
 | `on_hit.impact_damage.knockback?` | `boolean` |
 | `on_hit.impact_damage.semi_random_diff_damage?` | `boolean` |
@@ -330,7 +330,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/entity.ts:133](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/server/entity.ts#L133)
+[ts/app/types/server/entity.ts:133](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/entity.ts#L133)
 
 ___
 
@@ -347,7 +347,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/entity.ts:164](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/server/entity.ts#L164)
+[ts/app/types/server/entity.ts:164](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/entity.ts#L164)
 
 ___
 
@@ -363,4 +363,4 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/entity.ts:168](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/server/entity.ts#L168)
+[ts/app/types/server/entity.ts:168](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/entity.ts#L168)

@@ -67,7 +67,7 @@ The parent class for all Minecraft data types, i.e. MinecraftServerClient.
 
 #### Defined in
 
-[ts/app/types/client/sound_definitions.ts:43](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/client/sound_definitions.ts#L43)
+[ts/app/types/client/sound_definitions.ts:43](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/sound_definitions.ts#L43)
 
 ## Properties
 
@@ -81,7 +81,7 @@ The parent class for all Minecraft data types, i.e. MinecraftServerClient.
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:23](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/minecraft.ts#L23)
+[ts/app/types/minecraft.ts:23](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L23)
 
 ___
 
@@ -95,7 +95,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/sound_definitions.ts:34](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/client/sound_definitions.ts#L34)
+[ts/app/types/client/sound_definitions.ts:34](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/sound_definitions.ts#L34)
 
 ___
 
@@ -113,7 +113,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/sound_definitions.ts:35](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/client/sound_definitions.ts#L35)
+[ts/app/types/client/sound_definitions.ts:35](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/sound_definitions.ts#L35)
 
 ## Accessors
 
@@ -135,7 +135,7 @@ MinecraftDataType.DirectoryPath
 
 #### Defined in
 
-[ts/app/types/client/sound_definitions.ts:39](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/client/sound_definitions.ts#L39)
+[ts/app/types/client/sound_definitions.ts:39](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/sound_definitions.ts#L39)
 
 ## Methods
 
@@ -156,7 +156,7 @@ MinecraftDataType.DirectoryPath
 
 #### Defined in
 
-[ts/app/types/client/sound_definitions.ts:99](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/client/sound_definitions.ts#L99)
+[ts/app/types/client/sound_definitions.ts:99](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/sound_definitions.ts#L99)
 
 ___
 
@@ -170,7 +170,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/sound_definitions.ts:104](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/client/sound_definitions.ts#L104)
+[ts/app/types/client/sound_definitions.ts:104](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/sound_definitions.ts#L104)
 
 ___
 
@@ -195,7 +195,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/sound_definitions.ts:71](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/client/sound_definitions.ts#L71)
+[ts/app/types/client/sound_definitions.ts:71](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/sound_definitions.ts#L71)
 
 ___
 
@@ -219,23 +219,23 @@ Serializes this object to a string.
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:63](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/minecraft.ts#L63)
+[ts/app/types/minecraft.ts:63](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L63)
 
 ___
 
 ### toFile
 
-▸ **toFile**(): [`File`](../wiki/Home#file)
+▸ **toFile**(): [`File`](../wiki/Exports#file)
 
 #### Returns
 
-[`File`](../wiki/Home#file)
+[`File`](../wiki/Exports#file)
 
-A [File](../wiki/Home#file) object with this MinecraftDataType's filepath, and this object serialized as the file contents.
+A [File](../wiki/Exports#file) object with this MinecraftDataType's filepath, and this object serialized as the file contents.
 
 **`Remarks`**
 
-Creates a [File](../wiki/Home#file) object from this MinecraftDataType.
+Creates a [File](../wiki/Exports#file) object from this MinecraftDataType.
 
 #### Overrides
 
@@ -243,7 +243,7 @@ Creates a [File](../wiki/Home#file) object from this MinecraftDataType.
 
 #### Defined in
 
-[ts/app/types/client/sound_definitions.ts:67](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/client/sound_definitions.ts#L67)
+[ts/app/types/client/sound_definitions.ts:67](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/sound_definitions.ts#L67)
 
 ___
 
@@ -267,7 +267,7 @@ Creates a filepath for this object type from a [NameData](../wiki/NameData).
 
 #### Defined in
 
-[ts/app/types/client/sound_definitions.ts:49](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/client/sound_definitions.ts#L49)
+[ts/app/types/client/sound_definitions.ts:49](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/sound_definitions.ts#L49)
 
 ___
 
@@ -291,7 +291,7 @@ Creates a new instance of the data type using reasonable defaults from a [NameDa
 
 #### Defined in
 
-[ts/app/types/client/sound_definitions.ts:53](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/client/sound_definitions.ts#L53)
+[ts/app/types/client/sound_definitions.ts:53](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/sound_definitions.ts#L53)
 
 ___
 
@@ -329,13 +329,13 @@ Creates an instace of a MinecraftDataType child from a source string, used in [f
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:83](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/minecraft.ts#L83)
+[ts/app/types/minecraft.ts:83](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L83)
 
 ___
 
 ### fileWithAddedSound
 
-▸ **fileWithAddedSound**(`name`, `sound`): [`File`](../wiki/Home#file)
+▸ **fileWithAddedSound**(`name`, `sound`): [`File`](../wiki/Exports#file)
 
 #### Parameters
 
@@ -346,11 +346,11 @@ ___
 
 #### Returns
 
-[`File`](../wiki/Home#file)
+[`File`](../wiki/Exports#file)
 
 #### Defined in
 
-[ts/app/types/client/sound_definitions.ts:60](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/client/sound_definitions.ts#L60)
+[ts/app/types/client/sound_definitions.ts:60](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/sound_definitions.ts#L60)
 
 ___
 
@@ -369,7 +369,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `create` | (`filePath`: `string`, `template`: `any`) => `T` | The child of MinecraftDataType to create. |
-| `file` | [`File`](../wiki/Home#file) | The [File](../wiki/Home#file) object used to deserialize into this object. |
+| `file` | [`File`](../wiki/Exports#file) | The [File](../wiki/Exports#file) object used to deserialize into this object. |
 
 #### Returns
 
@@ -379,7 +379,7 @@ An instance of the MinecraftDataType child provided.
 
 **`Remarks`**
 
-Crates an instance of a MinecraftDataTypeChild from a [File](../wiki/Home#file).
+Crates an instance of a MinecraftDataTypeChild from a [File](../wiki/Exports#file).
 
 #### Inherited from
 
@@ -387,7 +387,7 @@ Crates an instance of a MinecraftDataTypeChild from a [File](../wiki/Home#file).
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:108](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/minecraft.ts#L108)
+[ts/app/types/minecraft.ts:108](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L108)
 
 ___
 
@@ -424,4 +424,4 @@ Creates a MinecraftDataType object from a filepath, or a template if that filepa
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:118](https://github.com/DauntlessStudio/Bedrock-Developments/blob/10d2d05/ts/app/types/minecraft.ts#L118)
+[ts/app/types/minecraft.ts:118](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L118)
