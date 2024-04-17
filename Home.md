@@ -1,6 +1,6 @@
 # Bedrock-Development Wiki
 
-This wiki provides in-depth documentation for the bedrock developments package. It focuses on two main sections, the [CLI](commands/commands.md) and the [API](api/README.md).
+This wiki provides in-depth documentation for the bedrock developments package. It focuses on two main sections, the [CLI](commands/commands) and the [API](api/README).
 
 ## CLI
 
