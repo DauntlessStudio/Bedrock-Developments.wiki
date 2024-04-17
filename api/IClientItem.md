@@ -2,14 +2,14 @@
 
 ## Implemented by
 
-- [`ClientItem`](../wiki/ClientItem)
+- [`ClientItem`](../wiki/api/ClientItem.md)
 
 ## Table of contents
 
 ### Properties
 
-- [format\_version](../wiki/IClientItem#format_version)
-- [minecraft:item](../wiki/IClientItem#minecraft:item)
+- [format\_version](../wiki/api/IClientItem.md#format_version)
+- [minecraft:item](../wiki/api/IClientItem.md#minecraft:item)
 
 ## Properties
 
@@ -25,7 +25,7 @@ ___
 
 ### minecraft:item
 
-• **minecraft:item**: [`IClientItemItem`](../wiki/IClientItemItem)
+• **minecraft:item**: [`IClientItemItem`](../wiki/api/IClientItemItem.md)
 
 #### Defined in
 

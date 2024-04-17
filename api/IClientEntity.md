@@ -2,14 +2,14 @@
 
 ## Implemented by
 
-- [`ClientEntity`](../wiki/ClientEntity)
+- [`ClientEntity`](../wiki/api/ClientEntity.md)
 
 ## Table of contents
 
 ### Properties
 
-- [format\_version](../wiki/IClientEntity#format_version)
-- [minecraft:client\_entity](../wiki/IClientEntity#minecraft:client_entity)
+- [format\_version](../wiki/api/IClientEntity.md#format_version)
+- [minecraft:client\_entity](../wiki/api/IClientEntity.md#minecraft:client_entity)
 
 ## Properties
 
@@ -31,7 +31,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `description` | [`IClientEntityDescription`](../wiki/IClientEntityDescription) |
+| `description` | [`IClientEntityDescription`](../wiki/api/IClientEntityDescription.md) |
 
 #### Defined in
 

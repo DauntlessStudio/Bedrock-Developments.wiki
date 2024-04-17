@@ -2,14 +2,14 @@
 
 ## Implemented by
 
-- [`ServerDialogue`](../wiki/ServerDialogue)
+- [`ServerDialogue`](../wiki/api/ServerDialogue.md)
 
 ## Table of contents
 
 ### Properties
 
-- [format\_version](../wiki/IServerDialogue#format_version)
-- [minecraft:npc\_dialogue](../wiki/IServerDialogue#minecraft:npc_dialogue)
+- [format\_version](../wiki/api/IServerDialogue.md#format_version)
+- [minecraft:npc\_dialogue](../wiki/api/IServerDialogue.md#minecraft:npc_dialogue)
 
 ## Properties
 
@@ -31,7 +31,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `scenes` | [`IServerDialogueScene`](../wiki/IServerDialogueScene)[] |
+| `scenes` | [`IServerDialogueScene`](../wiki/api/IServerDialogueScene.md)[] |
 
 #### Defined in
 

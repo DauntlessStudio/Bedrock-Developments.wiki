@@ -8,22 +8,22 @@ A class for working with lang files.
 
 ### Constructors
 
-- [constructor](../wiki/LangFile#constructor)
+- [constructor](../wiki/api/LangFile.md#constructor)
 
 ### Properties
 
-- [files](../wiki/LangFile#files)
+- [files](../wiki/api/LangFile.md#files)
 
 ### Methods
 
-- [addToCategory](../wiki/LangFile#addtocategory)
-- [addToAllLangs](../wiki/LangFile#addtoalllangs)
+- [addToCategory](../wiki/api/LangFile.md#addtocategory)
+- [addToAllLangs](../wiki/api/LangFile.md#addtoalllangs)
 
 ## Constructors
 
 ### constructor
 
-• **new LangFile**(`filepattern`): [`LangFile`](../wiki/LangFile)
+• **new LangFile**(`filepattern`): [`LangFile`](../wiki/api/LangFile.md)
 
 #### Parameters
 
@@ -33,7 +33,7 @@ A class for working with lang files.
 
 #### Returns
 
-[`LangFile`](../wiki/LangFile)
+[`LangFile`](../wiki/api/LangFile.md)
 
 **`Remarks`**
 
@@ -47,11 +47,11 @@ Gets a list of files from a glob pattern. Note that any valid pattern will work 
 
 ### files
 
-• **files**: [`File`](../wiki/Exports#file)[]
+• **files**: [`File`](../wiki/api/Home.md#file)[]
 
 **`Remarks`**
 
-The lang files handled by this class instance, as an array of [File](../wiki/Exports#file)s.
+The lang files handled by this class instance, as an array of [File](../wiki/api/Home.md#file)s.
 
 #### Defined in
 
@@ -76,7 +76,7 @@ The lang files handled by this class instance, as an array of [File](../wiki/Exp
 
 **`Remarks`**
 
-Adds an entry to all the `.lang` file in this object's [files](../wiki/LangFile#files) list.
+Adds an entry to all the `.lang` file in this object's [files](../wiki/api/LangFile.md#files) list.
 
 #### Defined in
 
@@ -86,7 +86,7 @@ ___
 
 ### addToAllLangs
 
-▸ **addToAllLangs**(`categoryName`, `...entries`): [`LangFile`](../wiki/LangFile)
+▸ **addToAllLangs**(`categoryName`, `...entries`): [`LangFile`](../wiki/api/LangFile.md)
 
 #### Parameters
 
@@ -97,7 +97,7 @@ ___
 
 #### Returns
 
-[`LangFile`](../wiki/LangFile)
+[`LangFile`](../wiki/api/LangFile.md)
 
 A new LangFile object with every `.lang` file in the `RP/texts` directory, having added the entries.
 

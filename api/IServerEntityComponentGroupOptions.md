@@ -4,8 +4,8 @@
 
 ### Properties
 
-- [addEvent](../wiki/IServerEntityComponentGroupOptions#addevent)
-- [removeEvent](../wiki/IServerEntityComponentGroupOptions#removeevent)
+- [addEvent](../wiki/api/IServerEntityComponentGroupOptions.md#addevent)
+- [removeEvent](../wiki/api/IServerEntityComponentGroupOptions.md#removeevent)
 
 ## Properties
 

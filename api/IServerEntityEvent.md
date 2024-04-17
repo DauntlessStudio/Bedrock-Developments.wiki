@@ -4,16 +4,16 @@
 
 ### Properties
 
-- [add](../wiki/IServerEntityEvent#add)
-- [emit\_vibration](../wiki/IServerEntityEvent#emit_vibration)
-- [filters](../wiki/IServerEntityEvent#filters)
-- [queue\_command](../wiki/IServerEntityEvent#queue_command)
-- [randomize](../wiki/IServerEntityEvent#randomize)
-- [remove](../wiki/IServerEntityEvent#remove)
-- [sequence](../wiki/IServerEntityEvent#sequence)
-- [set\_property](../wiki/IServerEntityEvent#set_property)
-- [trigger](../wiki/IServerEntityEvent#trigger)
-- [wheight](../wiki/IServerEntityEvent#wheight)
+- [add](../wiki/api/IServerEntityEvent.md#add)
+- [emit\_vibration](../wiki/api/IServerEntityEvent.md#emit_vibration)
+- [filters](../wiki/api/IServerEntityEvent.md#filters)
+- [queue\_command](../wiki/api/IServerEntityEvent.md#queue_command)
+- [randomize](../wiki/api/IServerEntityEvent.md#randomize)
+- [remove](../wiki/api/IServerEntityEvent.md#remove)
+- [sequence](../wiki/api/IServerEntityEvent.md#sequence)
+- [set\_property](../wiki/api/IServerEntityEvent.md#set_property)
+- [trigger](../wiki/api/IServerEntityEvent.md#trigger)
+- [wheight](../wiki/api/IServerEntityEvent.md#wheight)
 
 ## Properties
 
@@ -51,7 +51,7 @@ ___
 
 ### filters
 
-• `Optional` **filters**: [`IServerEntityFilters`](../wiki/IServerEntityFilters)
+• `Optional` **filters**: [`IServerEntityFilters`](../wiki/api/IServerEntityFilters.md)
 
 #### Defined in
 
@@ -77,7 +77,7 @@ ___
 
 ### randomize
 
-• `Optional` **randomize**: [`IServerEntityEvent`](../wiki/IServerEntityEvent)[]
+• `Optional` **randomize**: [`IServerEntityEvent`](../wiki/api/IServerEntityEvent.md)[]
 
 #### Defined in
 
@@ -103,7 +103,7 @@ ___
 
 ### sequence
 
-• `Optional` **sequence**: [`IServerEntityEvent`](../wiki/IServerEntityEvent)[]
+• `Optional` **sequence**: [`IServerEntityEvent`](../wiki/api/IServerEntityEvent.md)[]
 
 #### Defined in
 
@@ -117,7 +117,7 @@ ___
 
 #### Index signature
 
-▪ [key: [`Identifier`](../wiki/Exports#identifier)]: `string` \| `number` \| `boolean`
+▪ [key: [`Identifier`](../wiki/api/Home.md#identifier)]: `string` \| `number` \| `boolean`
 
 #### Defined in
 
@@ -127,7 +127,7 @@ ___
 
 ### trigger
 
-• `Optional` **trigger**: `string` \| [`IServerEntityTrigger`](../wiki/IServerEntityTrigger)
+• `Optional` **trigger**: `string` \| [`IServerEntityTrigger`](../wiki/api/IServerEntityTrigger.md)
 
 #### Defined in
 

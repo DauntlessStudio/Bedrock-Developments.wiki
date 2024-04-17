@@ -2,14 +2,14 @@
 
 ## Implemented by
 
-- [`ClientAttachable`](../wiki/ClientAttachable)
+- [`ClientAttachable`](../wiki/api/ClientAttachable.md)
 
 ## Table of contents
 
 ### Properties
 
-- [format\_version](../wiki/IClientAttachable#format_version)
-- [minecraft:attachable](../wiki/IClientAttachable#minecraft:attachable)
+- [format\_version](../wiki/api/IClientAttachable.md#format_version)
+- [minecraft:attachable](../wiki/api/IClientAttachable.md#minecraft:attachable)
 
 ## Properties
 
@@ -31,7 +31,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `description` | [`IClientAttachableDescription`](../wiki/IClientAttachableDescription) |
+| `description` | [`IClientAttachableDescription`](../wiki/api/IClientAttachableDescription.md) |
 
 #### Defined in
 

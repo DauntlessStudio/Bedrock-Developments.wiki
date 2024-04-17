@@ -2,14 +2,14 @@
 
 ## Implemented by
 
-- [`ClientAnimationController`](../wiki/ClientAnimationController)
+- [`ClientAnimationController`](../wiki/api/ClientAnimationController.md)
 
 ## Table of contents
 
 ### Properties
 
-- [animation\_controllers](../wiki/IClientAnimationController#animation_controllers)
-- [format\_version](../wiki/IClientAnimationController#format_version)
+- [animation\_controllers](../wiki/api/IClientAnimationController.md#animation_controllers)
+- [format\_version](../wiki/api/IClientAnimationController.md#format_version)
 
 ## Properties
 
@@ -19,7 +19,7 @@
 
 #### Index signature
 
-▪ [key: [`ClientACName`](../wiki/Exports#clientacname)]: [`IClientAC`](../wiki/IClientAC)
+▪ [key: [`ClientACName`](../wiki/api/Home.md#clientacname)]: [`IClientAC`](../wiki/api/IClientAC.md)
 
 #### Defined in
 

@@ -8,28 +8,28 @@
 
 ### Properties
 
-- [minecraft:collision\_box](../wiki/IServerBlockComponents#minecraft:collision_box)
-- [minecraft:crafting\_table](../wiki/IServerBlockComponents#minecraft:crafting_table)
-- [minecraft:destructible\_by\_explosion](../wiki/IServerBlockComponents#minecraft:destructible_by_explosion)
-- [minecraft:destructible\_by\_mining](../wiki/IServerBlockComponents#minecraft:destructible_by_mining)
-- [minecraft:display\_name](../wiki/IServerBlockComponents#minecraft:display_name)
-- [minecraft:flammable](../wiki/IServerBlockComponents#minecraft:flammable)
-- [minecraft:friction](../wiki/IServerBlockComponents#minecraft:friction)
-- [minecraft:geometry](../wiki/IServerBlockComponents#minecraft:geometry)
-- [minecraft:light\_dampening](../wiki/IServerBlockComponents#minecraft:light_dampening)
-- [minecraft:light\_emission](../wiki/IServerBlockComponents#minecraft:light_emission)
-- [minecraft:loot](../wiki/IServerBlockComponents#minecraft:loot)
-- [minecraft:map\_color](../wiki/IServerBlockComponents#minecraft:map_color)
-- [minecraft:material\_instances](../wiki/IServerBlockComponents#minecraft:material_instances)
-- [minecraft:placement\_filter](../wiki/IServerBlockComponents#minecraft:placement_filter)
-- [minecraft:selection\_box](../wiki/IServerBlockComponents#minecraft:selection_box)
-- [minecraft:transformation](../wiki/IServerBlockComponents#minecraft:transformation)
+- [minecraft:collision\_box](../wiki/api/IServerBlockComponents.md#minecraft:collision_box)
+- [minecraft:crafting\_table](../wiki/api/IServerBlockComponents.md#minecraft:crafting_table)
+- [minecraft:destructible\_by\_explosion](../wiki/api/IServerBlockComponents.md#minecraft:destructible_by_explosion)
+- [minecraft:destructible\_by\_mining](../wiki/api/IServerBlockComponents.md#minecraft:destructible_by_mining)
+- [minecraft:display\_name](../wiki/api/IServerBlockComponents.md#minecraft:display_name)
+- [minecraft:flammable](../wiki/api/IServerBlockComponents.md#minecraft:flammable)
+- [minecraft:friction](../wiki/api/IServerBlockComponents.md#minecraft:friction)
+- [minecraft:geometry](../wiki/api/IServerBlockComponents.md#minecraft:geometry)
+- [minecraft:light\_dampening](../wiki/api/IServerBlockComponents.md#minecraft:light_dampening)
+- [minecraft:light\_emission](../wiki/api/IServerBlockComponents.md#minecraft:light_emission)
+- [minecraft:loot](../wiki/api/IServerBlockComponents.md#minecraft:loot)
+- [minecraft:map\_color](../wiki/api/IServerBlockComponents.md#minecraft:map_color)
+- [minecraft:material\_instances](../wiki/api/IServerBlockComponents.md#minecraft:material_instances)
+- [minecraft:placement\_filter](../wiki/api/IServerBlockComponents.md#minecraft:placement_filter)
+- [minecraft:selection\_box](../wiki/api/IServerBlockComponents.md#minecraft:selection_box)
+- [minecraft:transformation](../wiki/api/IServerBlockComponents.md#minecraft:transformation)
 
 ## Properties
 
 ### minecraft:collision\_box
 
-• `Optional` **minecraft:collision\_box**: `boolean` \| \{ `origin`: [`MolangTripleArray`](../wiki/Exports#molangtriplearray) ; `size`: [`MolangTripleArray`](../wiki/Exports#molangtriplearray)  }
+• `Optional` **minecraft:collision\_box**: `boolean` \| \{ `origin`: [`MolangTripleArray`](../wiki/api/Home.md#molangtriplearray) ; `size`: [`MolangTripleArray`](../wiki/api/Home.md#molangtriplearray)  }
 
 #### Defined in
 
@@ -146,7 +146,7 @@ ___
 
 ### minecraft:map\_color
 
-• `Optional` **minecraft:map\_color**: `string` \| [`MolangTripleArray`](../wiki/Exports#molangtriplearray)
+• `Optional` **minecraft:map\_color**: `string` \| [`MolangTripleArray`](../wiki/api/Home.md#molangtriplearray)
 
 #### Defined in
 
@@ -160,13 +160,13 @@ ___
 
 #### Index signature
 
-▪ [key: `string`]: [`IServerBlockMaterialInstance`](../wiki/IServerBlockMaterialInstance)
+▪ [key: `string`]: [`IServerBlockMaterialInstance`](../wiki/api/IServerBlockMaterialInstance.md)
 
 #### Type declaration
 
 | Name | Type |
 | :------ | :------ |
-| `*` | [`IServerBlockMaterialInstance`](../wiki/IServerBlockMaterialInstance) |
+| `*` | [`IServerBlockMaterialInstance`](../wiki/api/IServerBlockMaterialInstance.md) |
 
 #### Defined in
 
@@ -192,7 +192,7 @@ ___
 
 ### minecraft:selection\_box
 
-• `Optional` **minecraft:selection\_box**: `boolean` \| \{ `origin`: [`MolangTripleArray`](../wiki/Exports#molangtriplearray) ; `size`: [`MolangTripleArray`](../wiki/Exports#molangtriplearray)  }
+• `Optional` **minecraft:selection\_box**: `boolean` \| \{ `origin`: [`MolangTripleArray`](../wiki/api/Home.md#molangtriplearray) ; `size`: [`MolangTripleArray`](../wiki/api/Home.md#molangtriplearray)  }
 
 #### Defined in
 
@@ -208,9 +208,9 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `rotation?` | [`MolangTripleArray`](../wiki/Exports#molangtriplearray) |
-| `scale?` | [`MolangTripleArray`](../wiki/Exports#molangtriplearray) |
-| `translation?` | [`MolangTripleArray`](../wiki/Exports#molangtriplearray) |
+| `rotation?` | [`MolangTripleArray`](../wiki/api/Home.md#molangtriplearray) |
+| `scale?` | [`MolangTripleArray`](../wiki/api/Home.md#molangtriplearray) |
+| `translation?` | [`MolangTripleArray`](../wiki/api/Home.md#molangtriplearray) |
 
 #### Defined in
 

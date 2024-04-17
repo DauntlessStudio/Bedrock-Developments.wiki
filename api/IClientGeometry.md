@@ -2,18 +2,18 @@
 
 ## Implemented by
 
-- [`ClientGeometry`](../wiki/ClientGeometry)
+- [`ClientGeometry`](../wiki/api/ClientGeometry.md)
 
 ## Indexable
 
-▪ [key: [`GeometryName`](../wiki/Exports#geometryname)]: [`IClientGeometryOld`](../wiki/IClientGeometryOld)
+▪ [key: [`GeometryName`](../wiki/api/Home.md#geometryname)]: [`IClientGeometryOld`](../wiki/api/IClientGeometryOld.md)
 
 ## Table of contents
 
 ### Properties
 
-- [format\_version](../wiki/IClientGeometry#format_version)
-- [minecraft:geometry](../wiki/IClientGeometry#minecraft:geometry)
+- [format\_version](../wiki/api/IClientGeometry.md#format_version)
+- [minecraft:geometry](../wiki/api/IClientGeometry.md#minecraft:geometry)
 
 ## Properties
 
@@ -29,7 +29,7 @@ ___
 
 ### minecraft:geometry
 
-• `Optional` **minecraft:geometry**: [`IClientGeometryNew`](../wiki/IClientGeometryNew)[]
+• `Optional` **minecraft:geometry**: [`IClientGeometryNew`](../wiki/api/IClientGeometryNew.md)[]
 
 #### Defined in
 

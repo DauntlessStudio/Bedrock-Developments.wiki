@@ -2,19 +2,19 @@
 
 ## Implemented by
 
-- [`ServerLootTable`](../wiki/ServerLootTable)
+- [`ServerLootTable`](../wiki/api/ServerLootTable.md)
 
 ## Table of contents
 
 ### Properties
 
-- [pools](../wiki/IServerLootTable#pools)
+- [pools](../wiki/api/IServerLootTable.md#pools)
 
 ## Properties
 
 ### pools
 
-• **pools**: [`IServerLootTablePool`](../wiki/IServerLootTablePool)[]
+• **pools**: [`IServerLootTablePool`](../wiki/api/IServerLootTablePool.md)[]
 
 #### Defined in
 

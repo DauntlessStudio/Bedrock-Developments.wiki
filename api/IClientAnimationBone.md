@@ -4,16 +4,16 @@
 
 ### Properties
 
-- [position](../wiki/IClientAnimationBone#position)
-- [relative\_to](../wiki/IClientAnimationBone#relative_to)
-- [rotation](../wiki/IClientAnimationBone#rotation)
-- [scale](../wiki/IClientAnimationBone#scale)
+- [position](../wiki/api/IClientAnimationBone.md#position)
+- [relative\_to](../wiki/api/IClientAnimationBone.md#relative_to)
+- [rotation](../wiki/api/IClientAnimationBone.md#rotation)
+- [scale](../wiki/api/IClientAnimationBone.md#scale)
 
 ## Properties
 
 ### position
 
-• `Optional` **position**: [`MolangTripleArray`](../wiki/Exports#molangtriplearray) \| \{ `[key: `${number}`]`: [`MolangTripleArray`](../wiki/Exports#molangtriplearray);  }
+• `Optional` **position**: [`MolangTripleArray`](../wiki/api/Home.md#molangtriplearray) \| \{ `[key: `${number}`]`: [`MolangTripleArray`](../wiki/api/Home.md#molangtriplearray);  }
 
 #### Defined in
 
@@ -39,7 +39,7 @@ ___
 
 ### rotation
 
-• `Optional` **rotation**: [`MolangTripleArray`](../wiki/Exports#molangtriplearray) \| \{ `[key: `${number}`]`: [`MolangTripleArray`](../wiki/Exports#molangtriplearray);  }
+• `Optional` **rotation**: [`MolangTripleArray`](../wiki/api/Home.md#molangtriplearray) \| \{ `[key: `${number}`]`: [`MolangTripleArray`](../wiki/api/Home.md#molangtriplearray);  }
 
 #### Defined in
 
@@ -49,7 +49,7 @@ ___
 
 ### scale
 
-• `Optional` **scale**: [`MolangTripleArray`](../wiki/Exports#molangtriplearray) \| \{ `[key: `${number}`]`: [`MolangTripleArray`](../wiki/Exports#molangtriplearray);  }
+• `Optional` **scale**: [`MolangTripleArray`](../wiki/api/Home.md#molangtriplearray) \| \{ `[key: `${number}`]`: [`MolangTripleArray`](../wiki/api/Home.md#molangtriplearray);  }
 
 #### Defined in
 

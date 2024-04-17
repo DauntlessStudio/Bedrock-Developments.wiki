@@ -6,62 +6,62 @@ The parent class for all Minecraft data types, i.e. MinecraftServerClient.
 
 ## Hierarchy
 
-- [`MinecraftDataType`](../wiki/MinecraftDataType)
+- [`MinecraftDataType`](../wiki/api/MinecraftDataType.md)
 
   ↳ **`ServerAnimation`**
 
 ## Implements
 
-- [`IServerAnimation`](../wiki/IServerAnimation)
+- [`IServerAnimation`](../wiki/api/IServerAnimation.md)
 
 ## Table of contents
 
 ### Constructors
 
-- [constructor](../wiki/ServerAnimation#constructor)
+- [constructor](../wiki/api/ServerAnimation.md#constructor)
 
 ### Properties
 
-- [animations](../wiki/ServerAnimation#animations)
-- [filePath](../wiki/ServerAnimation#filepath)
-- [format\_version](../wiki/ServerAnimation#format_version)
+- [animations](../wiki/api/ServerAnimation.md#animations)
+- [filePath](../wiki/api/ServerAnimation.md#filepath)
+- [format\_version](../wiki/api/ServerAnimation.md#format_version)
 
 ### Accessors
 
-- [DirectoryPath](../wiki/ServerAnimation#directorypath)
+- [DirectoryPath](../wiki/api/ServerAnimation.md#directorypath)
 
 ### Methods
 
-- [addAnimation](../wiki/ServerAnimation#addanimation)
-- [replacer](../wiki/ServerAnimation#replacer)
-- [serialize](../wiki/ServerAnimation#serialize)
-- [toFile](../wiki/ServerAnimation#tofile)
-- [createFilePath](../wiki/ServerAnimation#createfilepath)
-- [createFromTemplate](../wiki/ServerAnimation#createfromtemplate)
-- [deserialize](../wiki/ServerAnimation#deserialize)
-- [fromFile](../wiki/ServerAnimation#fromfile)
-- [fromPathOrTemplate](../wiki/ServerAnimation#frompathortemplate)
+- [addAnimation](../wiki/api/ServerAnimation.md#addanimation)
+- [replacer](../wiki/api/ServerAnimation.md#replacer)
+- [serialize](../wiki/api/ServerAnimation.md#serialize)
+- [toFile](../wiki/api/ServerAnimation.md#tofile)
+- [createFilePath](../wiki/api/ServerAnimation.md#createfilepath)
+- [createFromTemplate](../wiki/api/ServerAnimation.md#createfromtemplate)
+- [deserialize](../wiki/api/ServerAnimation.md#deserialize)
+- [fromFile](../wiki/api/ServerAnimation.md#fromfile)
+- [fromPathOrTemplate](../wiki/api/ServerAnimation.md#frompathortemplate)
 
 ## Constructors
 
 ### constructor
 
-• **new ServerAnimation**(`filepath`, `template`): [`ServerAnimation`](../wiki/ServerAnimation)
+• **new ServerAnimation**(`filepath`, `template`): [`ServerAnimation`](../wiki/api/ServerAnimation.md)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `filepath` | `string` |
-| `template` | [`IServerAnimation`](../wiki/IServerAnimation) |
+| `template` | [`IServerAnimation`](../wiki/api/IServerAnimation.md) |
 
 #### Returns
 
-[`ServerAnimation`](../wiki/ServerAnimation)
+[`ServerAnimation`](../wiki/api/ServerAnimation.md)
 
 #### Overrides
 
-[MinecraftDataType](../wiki/MinecraftDataType).[constructor](../wiki/MinecraftDataType#constructor)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[constructor](../wiki/api/MinecraftDataType.md#constructor)
 
 #### Defined in
 
@@ -75,11 +75,11 @@ The parent class for all Minecraft data types, i.e. MinecraftServerClient.
 
 #### Index signature
 
-▪ [key: [`ServerAnimationName`](../wiki/Exports#serveranimationname)]: [`IServerAnimationAnim`](../wiki/IServerAnimationAnim)
+▪ [key: [`ServerAnimationName`](../wiki/api/Home.md#serveranimationname)]: [`IServerAnimationAnim`](../wiki/api/IServerAnimationAnim.md)
 
 #### Implementation of
 
-[IServerAnimation](../wiki/IServerAnimation).[animations](../wiki/IServerAnimation#animations)
+[IServerAnimation](../wiki/api/IServerAnimation.md).[animations](../wiki/api/IServerAnimation.md#animations)
 
 #### Defined in
 
@@ -93,7 +93,7 @@ ___
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/MinecraftDataType).[filePath](../wiki/MinecraftDataType#filepath)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[filePath](../wiki/api/MinecraftDataType.md#filepath)
 
 #### Defined in
 
@@ -107,7 +107,7 @@ ___
 
 #### Implementation of
 
-[IServerAnimation](../wiki/IServerAnimation).[format_version](../wiki/IServerAnimation#format_version)
+[IServerAnimation](../wiki/api/IServerAnimation.md).[format_version](../wiki/api/IServerAnimation.md#format_version)
 
 #### Defined in
 
@@ -146,7 +146,7 @@ MinecraftDataType.DirectoryPath
 | Name | Type |
 | :------ | :------ |
 | `key` | \`animation.$\{string}\` |
-| `animation?` | [`IServerAnimationAnim`](../wiki/IServerAnimationAnim) |
+| `animation?` | [`IServerAnimationAnim`](../wiki/api/IServerAnimationAnim.md) |
 
 #### Returns
 
@@ -175,7 +175,7 @@ ___
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/MinecraftDataType).[replacer](../wiki/MinecraftDataType#replacer)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[replacer](../wiki/api/MinecraftDataType.md#replacer)
 
 #### Defined in
 
@@ -199,7 +199,7 @@ Serializes this object to a string.
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/MinecraftDataType).[serialize](../wiki/MinecraftDataType#serialize)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[serialize](../wiki/api/MinecraftDataType.md#serialize)
 
 #### Defined in
 
@@ -209,7 +209,7 @@ ___
 
 ### toFile
 
-▸ **toFile**(`handleExisting?`): [`File`](../wiki/Exports#file)
+▸ **toFile**(`handleExisting?`): [`File`](../wiki/api/Home.md#file)
 
 #### Parameters
 
@@ -219,17 +219,17 @@ ___
 
 #### Returns
 
-[`File`](../wiki/Exports#file)
+[`File`](../wiki/api/Home.md#file)
 
-A [File](../wiki/Exports#file) object with this MinecraftDataType's filepath, and this object serialized as the file contents.
+A [File](../wiki/api/Home.md#file) object with this MinecraftDataType's filepath, and this object serialized as the file contents.
 
 **`Remarks`**
 
-Creates a [File](../wiki/Exports#file) object from this MinecraftDataType.
+Creates a [File](../wiki/api/Home.md#file) object from this MinecraftDataType.
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/MinecraftDataType).[toFile](../wiki/MinecraftDataType#tofile)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[toFile](../wiki/api/MinecraftDataType.md#tofile)
 
 #### Defined in
 
@@ -245,7 +245,7 @@ ___
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `nameData` | [`NameData`](../wiki/NameData) | The namedata to use when creating the filepath. |
+| `nameData` | [`NameData`](../wiki/api/NameData.md) | The namedata to use when creating the filepath. |
 
 #### Returns
 
@@ -255,11 +255,11 @@ The filepath as a string.
 
 **`Remarks`**
 
-Creates a filepath for this object type from a [NameData](../wiki/NameData).
+Creates a filepath for this object type from a [NameData](../wiki/api/NameData.md).
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/MinecraftDataType).[createFilePath](../wiki/MinecraftDataType#createfilepath)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[createFilePath](../wiki/api/MinecraftDataType.md#createfilepath)
 
 #### Defined in
 
@@ -269,27 +269,27 @@ ___
 
 ### createFromTemplate
 
-▸ **createFromTemplate**(`nameData`): [`ServerAnimation`](../wiki/ServerAnimation)
+▸ **createFromTemplate**(`nameData`): [`ServerAnimation`](../wiki/api/ServerAnimation.md)
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `nameData` | [`NameData`](../wiki/NameData) | The namedata to use for identifiers and the filepath. |
+| `nameData` | [`NameData`](../wiki/api/NameData.md) | The namedata to use for identifiers and the filepath. |
 
 #### Returns
 
-[`ServerAnimation`](../wiki/ServerAnimation)
+[`ServerAnimation`](../wiki/api/ServerAnimation.md)
 
 An instance of this data type.
 
 **`Remarks`**
 
-Creates a new instance of the data type using reasonable defaults from a [NameData](../wiki/NameData).
+Creates a new instance of the data type using reasonable defaults from a [NameData](../wiki/api/NameData.md).
 
 #### Overrides
 
-[MinecraftDataType](../wiki/MinecraftDataType).[createFromTemplate](../wiki/MinecraftDataType#createfromtemplate)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[createFromTemplate](../wiki/api/MinecraftDataType.md#createfromtemplate)
 
 #### Defined in
 
@@ -312,7 +312,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `create` | (`filePath`: `string`, `template`: `any`) => `T` | The child of MinecraftDataType to create. |
-| `filepath` | `string` | The filepath the MinecraftDataType can be written to with [toFile](../wiki/MinecraftDataType#tofile). |
+| `filepath` | `string` | The filepath the MinecraftDataType can be written to with [toFile](../wiki/api/MinecraftDataType.md#tofile). |
 | `json` | `string` | The source string this should be deserialized from. |
 
 #### Returns
@@ -323,11 +323,11 @@ An instance of the MinecraftDataType child provided.
 
 **`Remarks`**
 
-Creates an instace of a MinecraftDataType child from a source string, used in [fromFile](../wiki/MinecraftDataType#fromfile).
+Creates an instace of a MinecraftDataType child from a source string, used in [fromFile](../wiki/api/MinecraftDataType.md#fromfile).
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/MinecraftDataType).[deserialize](../wiki/MinecraftDataType#deserialize)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[deserialize](../wiki/api/MinecraftDataType.md#deserialize)
 
 #### Defined in
 
@@ -350,7 +350,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `create` | (`filePath`: `string`, `template`: `any`) => `T` | The child of MinecraftDataType to create. |
-| `file` | [`File`](../wiki/Exports#file) | The [File](../wiki/Exports#file) object used to deserialize into this object. |
+| `file` | [`File`](../wiki/api/Home.md#file) | The [File](../wiki/api/Home.md#file) object used to deserialize into this object. |
 
 #### Returns
 
@@ -360,11 +360,11 @@ An instance of the MinecraftDataType child provided.
 
 **`Remarks`**
 
-Crates an instance of a MinecraftDataTypeChild from a [File](../wiki/Exports#file).
+Crates an instance of a MinecraftDataTypeChild from a [File](../wiki/api/Home.md#file).
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/MinecraftDataType).[fromFile](../wiki/MinecraftDataType#fromfile)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[fromFile](../wiki/api/MinecraftDataType.md#fromfile)
 
 #### Defined in
 
@@ -393,7 +393,7 @@ ___
 
 `T`
 
-The deserialized file as a child of MinecraftDataType, or this object's [createFromTemplate](../wiki/MinecraftDataType#createfromtemplate) default if the file doesn't exist.
+The deserialized file as a child of MinecraftDataType, or this object's [createFromTemplate](../wiki/api/MinecraftDataType.md#createfromtemplate) default if the file doesn't exist.
 
 **`Remarks`**
 
@@ -401,7 +401,7 @@ Creates a MinecraftDataType object from a filepath, or a template if that filepa
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/MinecraftDataType).[fromPathOrTemplate](../wiki/MinecraftDataType#frompathortemplate)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[fromPathOrTemplate](../wiki/api/MinecraftDataType.md#frompathortemplate)
 
 #### Defined in
 

@@ -4,7 +4,7 @@
 
 ### Properties
 
-- [condition](../wiki/IServerLootTableCondition#condition)
+- [condition](../wiki/api/IServerLootTableCondition.md#condition)
 
 ## Properties
 

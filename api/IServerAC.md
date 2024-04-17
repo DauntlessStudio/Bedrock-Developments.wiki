@@ -4,8 +4,8 @@
 
 ### Properties
 
-- [initial\_state](../wiki/IServerAC#initial_state)
-- [states](../wiki/IServerAC#states)
+- [initial\_state](../wiki/api/IServerAC.md#initial_state)
+- [states](../wiki/api/IServerAC.md#states)
 
 ## Properties
 
@@ -25,7 +25,7 @@ ___
 
 #### Index signature
 
-▪ [key: `string`]: [`IServerACState`](../wiki/IServerACState)
+▪ [key: `string`]: [`IServerACState`](../wiki/api/IServerACState.md)
 
 #### Defined in
 

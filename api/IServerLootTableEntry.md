@@ -4,16 +4,16 @@
 
 ### Properties
 
-- [functions](../wiki/IServerLootTableEntry#functions)
-- [name](../wiki/IServerLootTableEntry#name)
-- [type](../wiki/IServerLootTableEntry#type)
-- [weight](../wiki/IServerLootTableEntry#weight)
+- [functions](../wiki/api/IServerLootTableEntry.md#functions)
+- [name](../wiki/api/IServerLootTableEntry.md#name)
+- [type](../wiki/api/IServerLootTableEntry.md#type)
+- [weight](../wiki/api/IServerLootTableEntry.md#weight)
 
 ## Properties
 
 ### functions
 
-• `Optional` **functions**: [`IServerLootTableFunction`](../wiki/IServerLootTableFunction)[]
+• `Optional` **functions**: [`IServerLootTableFunction`](../wiki/api/IServerLootTableFunction.md)[]
 
 #### Defined in
 

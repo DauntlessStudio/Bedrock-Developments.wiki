@@ -4,7 +4,7 @@
 
 ### Properties
 
-- [prepend](../wiki/IServerEntityDamageSensorOptions#prepend)
+- [prepend](../wiki/api/IServerEntityDamageSensorOptions.md#prepend)
 
 ## Properties
 

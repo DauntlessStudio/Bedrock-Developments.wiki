@@ -4,14 +4,14 @@
 
 ### Properties
 
-- [animations](../wiki/IServerEntityDescription#animations)
-- [identifier](../wiki/IServerEntityDescription#identifier)
-- [is\_experimental](../wiki/IServerEntityDescription#is_experimental)
-- [is\_spawnable](../wiki/IServerEntityDescription#is_spawnable)
-- [is\_summonable](../wiki/IServerEntityDescription#is_summonable)
-- [properties](../wiki/IServerEntityDescription#properties)
-- [runtime\_identifier](../wiki/IServerEntityDescription#runtime_identifier)
-- [scripts](../wiki/IServerEntityDescription#scripts)
+- [animations](../wiki/api/IServerEntityDescription.md#animations)
+- [identifier](../wiki/api/IServerEntityDescription.md#identifier)
+- [is\_experimental](../wiki/api/IServerEntityDescription.md#is_experimental)
+- [is\_spawnable](../wiki/api/IServerEntityDescription.md#is_spawnable)
+- [is\_summonable](../wiki/api/IServerEntityDescription.md#is_summonable)
+- [properties](../wiki/api/IServerEntityDescription.md#properties)
+- [runtime\_identifier](../wiki/api/IServerEntityDescription.md#runtime_identifier)
+- [scripts](../wiki/api/IServerEntityDescription.md#scripts)
 
 ## Properties
 
@@ -21,7 +21,7 @@
 
 #### Index signature
 
-▪ [key: `string`]: [`ServerAnimationName`](../wiki/Exports#serveranimationname) \| [`ServerACName`](../wiki/Exports#serveracname)
+▪ [key: `string`]: [`ServerAnimationName`](../wiki/api/Home.md#serveranimationname) \| [`ServerACName`](../wiki/api/Home.md#serveracname)
 
 #### Defined in
 
@@ -71,7 +71,7 @@ ___
 
 ### properties
 
-• `Optional` **properties**: [`IServerEntityProperties`](../wiki/IServerEntityProperties)
+• `Optional` **properties**: [`IServerEntityProperties`](../wiki/api/IServerEntityProperties.md)
 
 #### Defined in
 

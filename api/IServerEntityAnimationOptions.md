@@ -4,7 +4,7 @@
 
 ### Properties
 
-- [createScriptEntry](../wiki/IServerEntityAnimationOptions#createscriptentry)
+- [createScriptEntry](../wiki/api/IServerEntityAnimationOptions.md#createscriptentry)
 
 ## Properties
 

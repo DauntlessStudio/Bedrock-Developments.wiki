@@ -4,8 +4,8 @@
 
 ### Properties
 
-- [category](../wiki/IClientItemDescription#category)
-- [identifier](../wiki/IClientItemDescription#identifier)
+- [category](../wiki/api/IClientItemDescription.md#category)
+- [identifier](../wiki/api/IClientItemDescription.md#identifier)
 
 ## Properties
 

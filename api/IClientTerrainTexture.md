@@ -2,17 +2,17 @@
 
 ## Implemented by
 
-- [`ClientTerrainTexture`](../wiki/ClientTerrainTexture)
+- [`ClientTerrainTexture`](../wiki/api/ClientTerrainTexture.md)
 
 ## Table of contents
 
 ### Properties
 
-- [num\_mip\_levels](../wiki/IClientTerrainTexture#num_mip_levels)
-- [padding](../wiki/IClientTerrainTexture#padding)
-- [resource\_pack\_name](../wiki/IClientTerrainTexture#resource_pack_name)
-- [texture\_data](../wiki/IClientTerrainTexture#texture_data)
-- [texture\_name](../wiki/IClientTerrainTexture#texture_name)
+- [num\_mip\_levels](../wiki/api/IClientTerrainTexture.md#num_mip_levels)
+- [padding](../wiki/api/IClientTerrainTexture.md#padding)
+- [resource\_pack\_name](../wiki/api/IClientTerrainTexture.md#resource_pack_name)
+- [texture\_data](../wiki/api/IClientTerrainTexture.md#texture_data)
+- [texture\_name](../wiki/api/IClientTerrainTexture.md#texture_name)
 
 ## Properties
 

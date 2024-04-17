@@ -4,19 +4,19 @@
 
 ### Properties
 
-- [binding](../wiki/IClientGeometryBone#binding)
-- [cubes](../wiki/IClientGeometryBone#cubes)
-- [inflate](../wiki/IClientGeometryBone#inflate)
-- [locators](../wiki/IClientGeometryBone#locators)
-- [mirror](../wiki/IClientGeometryBone#mirror)
-- [name](../wiki/IClientGeometryBone#name)
-- [origin](../wiki/IClientGeometryBone#origin)
-- [parent](../wiki/IClientGeometryBone#parent)
-- [pivot](../wiki/IClientGeometryBone#pivot)
-- [reset](../wiki/IClientGeometryBone#reset)
-- [rotation](../wiki/IClientGeometryBone#rotation)
-- [size](../wiki/IClientGeometryBone#size)
-- [uv](../wiki/IClientGeometryBone#uv)
+- [binding](../wiki/api/IClientGeometryBone.md#binding)
+- [cubes](../wiki/api/IClientGeometryBone.md#cubes)
+- [inflate](../wiki/api/IClientGeometryBone.md#inflate)
+- [locators](../wiki/api/IClientGeometryBone.md#locators)
+- [mirror](../wiki/api/IClientGeometryBone.md#mirror)
+- [name](../wiki/api/IClientGeometryBone.md#name)
+- [origin](../wiki/api/IClientGeometryBone.md#origin)
+- [parent](../wiki/api/IClientGeometryBone.md#parent)
+- [pivot](../wiki/api/IClientGeometryBone.md#pivot)
+- [reset](../wiki/api/IClientGeometryBone.md#reset)
+- [rotation](../wiki/api/IClientGeometryBone.md#rotation)
+- [size](../wiki/api/IClientGeometryBone.md#size)
+- [uv](../wiki/api/IClientGeometryBone.md#uv)
 
 ## Properties
 
@@ -32,7 +32,7 @@ ___
 
 ### cubes
 
-• `Optional` **cubes**: [`IClientGeometryCube`](../wiki/IClientGeometryCube)[]
+• `Optional` **cubes**: [`IClientGeometryCube`](../wiki/api/IClientGeometryCube.md)[]
 
 #### Defined in
 
@@ -52,7 +52,7 @@ ___
 
 ### locators
 
-• `Optional` **locators**: `Record`\<`string`, [`MolangTripleArray`](../wiki/Exports#molangtriplearray) \| \{ `ignore_inherited_scale`: `boolean` ; `offset`: [`MolangTripleArray`](../wiki/Exports#molangtriplearray) ; `rotation`: [`MolangTripleArray`](../wiki/Exports#molangtriplearray)  }\>
+• `Optional` **locators**: `Record`\<`string`, [`MolangTripleArray`](../wiki/api/Home.md#molangtriplearray) \| \{ `ignore_inherited_scale`: `boolean` ; `offset`: [`MolangTripleArray`](../wiki/api/Home.md#molangtriplearray) ; `rotation`: [`MolangTripleArray`](../wiki/api/Home.md#molangtriplearray)  }\>
 
 #### Defined in
 
@@ -82,7 +82,7 @@ ___
 
 ### origin
 
-• `Optional` **origin**: [`MolangTripleArray`](../wiki/Exports#molangtriplearray)
+• `Optional` **origin**: [`MolangTripleArray`](../wiki/api/Home.md#molangtriplearray)
 
 #### Defined in
 
@@ -102,7 +102,7 @@ ___
 
 ### pivot
 
-• `Optional` **pivot**: [`MolangTripleArray`](../wiki/Exports#molangtriplearray)
+• `Optional` **pivot**: [`MolangTripleArray`](../wiki/api/Home.md#molangtriplearray)
 
 #### Defined in
 
@@ -122,7 +122,7 @@ ___
 
 ### rotation
 
-• `Optional` **rotation**: [`MolangTripleArray`](../wiki/Exports#molangtriplearray)
+• `Optional` **rotation**: [`MolangTripleArray`](../wiki/api/Home.md#molangtriplearray)
 
 #### Defined in
 
@@ -132,7 +132,7 @@ ___
 
 ### size
 
-• `Optional` **size**: [`MolangTripleArray`](../wiki/Exports#molangtriplearray)
+• `Optional` **size**: [`MolangTripleArray`](../wiki/api/Home.md#molangtriplearray)
 
 #### Defined in
 
@@ -142,7 +142,7 @@ ___
 
 ### uv
 
-• `Optional` **uv**: [`MolangDoubleArray`](../wiki/Exports#molangdoublearray) \| \{ `down`: [`IClientGeometryPerFaceUV`](../wiki/IClientGeometryPerFaceUV) ; `east`: [`IClientGeometryPerFaceUV`](../wiki/IClientGeometryPerFaceUV) ; `north`: [`IClientGeometryPerFaceUV`](../wiki/IClientGeometryPerFaceUV) ; `south`: [`IClientGeometryPerFaceUV`](../wiki/IClientGeometryPerFaceUV) ; `up`: [`IClientGeometryPerFaceUV`](../wiki/IClientGeometryPerFaceUV) ; `west`: [`IClientGeometryPerFaceUV`](../wiki/IClientGeometryPerFaceUV)  }
+• `Optional` **uv**: [`MolangDoubleArray`](../wiki/api/Home.md#molangdoublearray) \| \{ `down`: [`IClientGeometryPerFaceUV`](../wiki/api/IClientGeometryPerFaceUV.md) ; `east`: [`IClientGeometryPerFaceUV`](../wiki/api/IClientGeometryPerFaceUV.md) ; `north`: [`IClientGeometryPerFaceUV`](../wiki/api/IClientGeometryPerFaceUV.md) ; `south`: [`IClientGeometryPerFaceUV`](../wiki/api/IClientGeometryPerFaceUV.md) ; `up`: [`IClientGeometryPerFaceUV`](../wiki/api/IClientGeometryPerFaceUV.md) ; `west`: [`IClientGeometryPerFaceUV`](../wiki/api/IClientGeometryPerFaceUV.md)  }
 
 #### Defined in
 

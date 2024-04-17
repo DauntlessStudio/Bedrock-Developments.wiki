@@ -4,8 +4,8 @@
 
 ### Properties
 
-- [name](../wiki/RawMessageScore#name)
-- [objective](../wiki/RawMessageScore#objective)
+- [name](../wiki/api/RawMessageScore.md#name)
+- [objective](../wiki/api/RawMessageScore.md#objective)
 
 ## Properties
 

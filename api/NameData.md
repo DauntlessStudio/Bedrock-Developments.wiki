@@ -8,34 +8,34 @@ A class for working with name data like identifiers.
 
 ### Constructors
 
-- [constructor](../wiki/NameData#constructor)
+- [constructor](../wiki/api/NameData.md#constructor)
 
 ### Properties
 
-- [directory](../wiki/NameData#directory)
-- [display](../wiki/NameData#display)
-- [fullname](../wiki/NameData#fullname)
-- [namespace](../wiki/NameData#namespace)
-- [original](../wiki/NameData#original)
-- [shortname](../wiki/NameData#shortname)
-- [projectName](../wiki/NameData#projectname)
-- [teamName](../wiki/NameData#teamname)
+- [directory](../wiki/api/NameData.md#directory)
+- [display](../wiki/api/NameData.md#display)
+- [fullname](../wiki/api/NameData.md#fullname)
+- [namespace](../wiki/api/NameData.md#namespace)
+- [original](../wiki/api/NameData.md#original)
+- [shortname](../wiki/api/NameData.md#shortname)
+- [projectName](../wiki/api/NameData.md#projectname)
+- [teamName](../wiki/api/NameData.md#teamname)
 
 ### Accessors
 
-- [ProjectName](../wiki/NameData#projectname-1)
-- [TeamName](../wiki/NameData#teamname-1)
+- [ProjectName](../wiki/api/NameData.md#projectname-1)
+- [TeamName](../wiki/api/NameData.md#teamname-1)
 
 ### Methods
 
-- [splitWords](../wiki/NameData#splitwords)
-- [setAddonNamespace](../wiki/NameData#setaddonnamespace)
+- [splitWords](../wiki/api/NameData.md#splitwords)
+- [setAddonNamespace](../wiki/api/NameData.md#setaddonnamespace)
 
 ## Constructors
 
 ### constructor
 
-• **new NameData**(`name`): [`NameData`](../wiki/NameData)
+• **new NameData**(`name`): [`NameData`](../wiki/api/NameData.md)
 
 #### Parameters
 
@@ -45,7 +45,7 @@ A class for working with name data like identifiers.
 
 #### Returns
 
-[`NameData`](../wiki/NameData)
+[`NameData`](../wiki/api/NameData.md)
 
 **`Remarks`**
 

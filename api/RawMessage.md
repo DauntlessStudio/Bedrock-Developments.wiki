@@ -4,17 +4,17 @@
 
 ### Properties
 
-- [rawtext](../wiki/RawMessage#rawtext)
-- [score](../wiki/RawMessage#score)
-- [text](../wiki/RawMessage#text)
-- [translate](../wiki/RawMessage#translate)
-- [with](../wiki/RawMessage#with)
+- [rawtext](../wiki/api/RawMessage.md#rawtext)
+- [score](../wiki/api/RawMessage.md#score)
+- [text](../wiki/api/RawMessage.md#text)
+- [translate](../wiki/api/RawMessage.md#translate)
+- [with](../wiki/api/RawMessage.md#with)
 
 ## Properties
 
 ### rawtext
 
-• `Optional` **rawtext**: [`RawMessage`](../wiki/RawMessage)[]
+• `Optional` **rawtext**: [`RawMessage`](../wiki/api/RawMessage.md)[]
 
 #### Defined in
 
@@ -24,7 +24,7 @@ ___
 
 ### score
 
-• `Optional` **score**: [`RawMessageScore`](../wiki/RawMessageScore)
+• `Optional` **score**: [`RawMessageScore`](../wiki/api/RawMessageScore.md)
 
 #### Defined in
 
@@ -54,7 +54,7 @@ ___
 
 ### with
 
-• `Optional` **with**: `string`[] \| [`RawMessage`](../wiki/RawMessage)
+• `Optional` **with**: `string`[] \| [`RawMessage`](../wiki/api/RawMessage.md)
 
 #### Defined in
 

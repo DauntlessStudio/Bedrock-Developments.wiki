@@ -4,9 +4,9 @@
 
 ### Properties
 
-- [category](../wiki/IServerItemDescription#category)
-- [identifier](../wiki/IServerItemDescription#identifier)
-- [menu\_category](../wiki/IServerItemDescription#menu_category)
+- [category](../wiki/api/IServerItemDescription.md#category)
+- [identifier](../wiki/api/IServerItemDescription.md#identifier)
+- [menu\_category](../wiki/api/IServerItemDescription.md#menu_category)
 
 ## Properties
 

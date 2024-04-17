@@ -4,7 +4,7 @@
 
 ### Properties
 
-- [createEvents](../wiki/IServerEntityPropertiesOptions#createevents)
+- [createEvents](../wiki/api/IServerEntityPropertiesOptions.md#createevents)
 
 ## Properties
 

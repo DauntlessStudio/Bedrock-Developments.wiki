@@ -2,14 +2,14 @@
 
 ## Implemented by
 
-- [`ServerAnimationController`](../wiki/ServerAnimationController)
+- [`ServerAnimationController`](../wiki/api/ServerAnimationController.md)
 
 ## Table of contents
 
 ### Properties
 
-- [animation\_controllers](../wiki/IServerAnimationController#animation_controllers)
-- [format\_version](../wiki/IServerAnimationController#format_version)
+- [animation\_controllers](../wiki/api/IServerAnimationController.md#animation_controllers)
+- [format\_version](../wiki/api/IServerAnimationController.md#format_version)
 
 ## Properties
 
@@ -19,7 +19,7 @@
 
 #### Index signature
 
-▪ [key: [`ServerACName`](../wiki/Exports#serveracname)]: [`IServerAC`](../wiki/IServerAC)
+▪ [key: [`ServerACName`](../wiki/api/Home.md#serveracname)]: [`IServerAC`](../wiki/api/IServerAC.md)
 
 #### Defined in
 

@@ -2,14 +2,14 @@
 
 ## Implemented by
 
-- [`ServerAnimation`](../wiki/ServerAnimation)
+- [`ServerAnimation`](../wiki/api/ServerAnimation.md)
 
 ## Table of contents
 
 ### Properties
 
-- [animations](../wiki/IServerAnimation#animations)
-- [format\_version](../wiki/IServerAnimation#format_version)
+- [animations](../wiki/api/IServerAnimation.md#animations)
+- [format\_version](../wiki/api/IServerAnimation.md#format_version)
 
 ## Properties
 
@@ -19,7 +19,7 @@
 
 #### Index signature
 
-▪ [key: [`ServerAnimationName`](../wiki/Exports#serveranimationname)]: [`IServerAnimationAnim`](../wiki/IServerAnimationAnim)
+▪ [key: [`ServerAnimationName`](../wiki/api/Home.md#serveranimationname)]: [`IServerAnimationAnim`](../wiki/api/IServerAnimationAnim.md)
 
 #### Defined in
 

@@ -4,23 +4,23 @@
 
 ### Properties
 
-- [animate](../wiki/IClientEntityScripts#animate)
-- [initialize](../wiki/IClientEntityScripts#initialize)
-- [parent\_setup](../wiki/IClientEntityScripts#parent_setup)
-- [pre\_animation](../wiki/IClientEntityScripts#pre_animation)
-- [scale](../wiki/IClientEntityScripts#scale)
-- [scalex](../wiki/IClientEntityScripts#scalex)
-- [scaley](../wiki/IClientEntityScripts#scaley)
-- [scalez](../wiki/IClientEntityScripts#scalez)
-- [should\_update\_bones\_and\_effects\_offscreen](../wiki/IClientEntityScripts#should_update_bones_and_effects_offscreen)
-- [should\_update\_effects\_offscreen](../wiki/IClientEntityScripts#should_update_effects_offscreen)
-- [variables](../wiki/IClientEntityScripts#variables)
+- [animate](../wiki/api/IClientEntityScripts.md#animate)
+- [initialize](../wiki/api/IClientEntityScripts.md#initialize)
+- [parent\_setup](../wiki/api/IClientEntityScripts.md#parent_setup)
+- [pre\_animation](../wiki/api/IClientEntityScripts.md#pre_animation)
+- [scale](../wiki/api/IClientEntityScripts.md#scale)
+- [scalex](../wiki/api/IClientEntityScripts.md#scalex)
+- [scaley](../wiki/api/IClientEntityScripts.md#scaley)
+- [scalez](../wiki/api/IClientEntityScripts.md#scalez)
+- [should\_update\_bones\_and\_effects\_offscreen](../wiki/api/IClientEntityScripts.md#should_update_bones_and_effects_offscreen)
+- [should\_update\_effects\_offscreen](../wiki/api/IClientEntityScripts.md#should_update_effects_offscreen)
+- [variables](../wiki/api/IClientEntityScripts.md#variables)
 
 ## Properties
 
 ### animate
 
-• `Optional` **animate**: [`MolangOption`](../wiki/Exports#molangoption)[]
+• `Optional` **animate**: [`MolangOption`](../wiki/api/Home.md#molangoption)[]
 
 #### Defined in
 

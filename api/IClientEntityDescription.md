@@ -4,28 +4,28 @@
 
 - **`IClientEntityDescription`**
 
-  ↳ [`IClientAttachableDescription`](../wiki/IClientAttachableDescription)
+  ↳ [`IClientAttachableDescription`](../wiki/api/IClientAttachableDescription.md)
 
 ## Table of contents
 
 ### Properties
 
-- [animation\_controllers](../wiki/IClientEntityDescription#animation_controllers)
-- [animations](../wiki/IClientEntityDescription#animations)
-- [enable\_attachables](../wiki/IClientEntityDescription#enable_attachables)
-- [geometry](../wiki/IClientEntityDescription#geometry)
-- [held\_item\_ignores\_lightning](../wiki/IClientEntityDescription#held_item_ignores_lightning)
-- [hide\_armor](../wiki/IClientEntityDescription#hide_armor)
-- [identifier](../wiki/IClientEntityDescription#identifier)
-- [materials](../wiki/IClientEntityDescription#materials)
-- [min\_engine\_version](../wiki/IClientEntityDescription#min_engine_version)
-- [particle\_effects](../wiki/IClientEntityDescription#particle_effects)
-- [particle\_emitters](../wiki/IClientEntityDescription#particle_emitters)
-- [render\_controllers](../wiki/IClientEntityDescription#render_controllers)
-- [scripts](../wiki/IClientEntityDescription#scripts)
-- [sound\_effects](../wiki/IClientEntityDescription#sound_effects)
-- [spawn\_egg](../wiki/IClientEntityDescription#spawn_egg)
-- [textures](../wiki/IClientEntityDescription#textures)
+- [animation\_controllers](../wiki/api/IClientEntityDescription.md#animation_controllers)
+- [animations](../wiki/api/IClientEntityDescription.md#animations)
+- [enable\_attachables](../wiki/api/IClientEntityDescription.md#enable_attachables)
+- [geometry](../wiki/api/IClientEntityDescription.md#geometry)
+- [held\_item\_ignores\_lightning](../wiki/api/IClientEntityDescription.md#held_item_ignores_lightning)
+- [hide\_armor](../wiki/api/IClientEntityDescription.md#hide_armor)
+- [identifier](../wiki/api/IClientEntityDescription.md#identifier)
+- [materials](../wiki/api/IClientEntityDescription.md#materials)
+- [min\_engine\_version](../wiki/api/IClientEntityDescription.md#min_engine_version)
+- [particle\_effects](../wiki/api/IClientEntityDescription.md#particle_effects)
+- [particle\_emitters](../wiki/api/IClientEntityDescription.md#particle_emitters)
+- [render\_controllers](../wiki/api/IClientEntityDescription.md#render_controllers)
+- [scripts](../wiki/api/IClientEntityDescription.md#scripts)
+- [sound\_effects](../wiki/api/IClientEntityDescription.md#sound_effects)
+- [spawn\_egg](../wiki/api/IClientEntityDescription.md#spawn_egg)
+- [textures](../wiki/api/IClientEntityDescription.md#textures)
 
 ## Properties
 
@@ -141,7 +141,7 @@ ___
 
 ### render\_controllers
 
-• `Optional` **render\_controllers**: [`MolangOption`](../wiki/Exports#molangoption)[]
+• `Optional` **render\_controllers**: [`MolangOption`](../wiki/api/Home.md#molangoption)[]
 
 #### Defined in
 
@@ -151,7 +151,7 @@ ___
 
 ### scripts
 
-• `Optional` **scripts**: [`IClientEntityScripts`](../wiki/IClientEntityScripts)
+• `Optional` **scripts**: [`IClientEntityScripts`](../wiki/api/IClientEntityScripts.md)
 
 #### Defined in
 
@@ -171,7 +171,7 @@ ___
 
 ### spawn\_egg
 
-• `Optional` **spawn\_egg**: [`IClientEntitySpawnEgg`](../wiki/IClientEntitySpawnEgg)
+• `Optional` **spawn\_egg**: [`IClientEntitySpawnEgg`](../wiki/api/IClientEntitySpawnEgg.md)
 
 #### Defined in
 

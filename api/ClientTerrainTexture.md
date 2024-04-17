@@ -6,66 +6,66 @@ The parent class for all Minecraft data types, i.e. MinecraftServerClient.
 
 ## Hierarchy
 
-- [`MinecraftDataType`](../wiki/MinecraftDataType)
+- [`MinecraftDataType`](../wiki/api/MinecraftDataType.md)
 
   ↳ **`ClientTerrainTexture`**
 
 ## Implements
 
-- [`IClientTerrainTexture`](../wiki/IClientTerrainTexture)
+- [`IClientTerrainTexture`](../wiki/api/IClientTerrainTexture.md)
 
 ## Table of contents
 
 ### Constructors
 
-- [constructor](../wiki/ClientTerrainTexture#constructor)
+- [constructor](../wiki/api/ClientTerrainTexture.md#constructor)
 
 ### Properties
 
-- [filePath](../wiki/ClientTerrainTexture#filepath)
-- [num\_mip\_levels](../wiki/ClientTerrainTexture#num_mip_levels)
-- [padding](../wiki/ClientTerrainTexture#padding)
-- [resource\_pack\_name](../wiki/ClientTerrainTexture#resource_pack_name)
-- [texture\_data](../wiki/ClientTerrainTexture#texture_data)
-- [texture\_name](../wiki/ClientTerrainTexture#texture_name)
+- [filePath](../wiki/api/ClientTerrainTexture.md#filepath)
+- [num\_mip\_levels](../wiki/api/ClientTerrainTexture.md#num_mip_levels)
+- [padding](../wiki/api/ClientTerrainTexture.md#padding)
+- [resource\_pack\_name](../wiki/api/ClientTerrainTexture.md#resource_pack_name)
+- [texture\_data](../wiki/api/ClientTerrainTexture.md#texture_data)
+- [texture\_name](../wiki/api/ClientTerrainTexture.md#texture_name)
 
 ### Accessors
 
-- [DirectoryPath](../wiki/ClientTerrainTexture#directorypath)
+- [DirectoryPath](../wiki/api/ClientTerrainTexture.md#directorypath)
 
 ### Methods
 
-- [addTexture](../wiki/ClientTerrainTexture#addtexture)
-- [replacer](../wiki/ClientTerrainTexture#replacer)
-- [serialize](../wiki/ClientTerrainTexture#serialize)
-- [toFile](../wiki/ClientTerrainTexture#tofile)
-- [createFilePath](../wiki/ClientTerrainTexture#createfilepath)
-- [createFromTemplate](../wiki/ClientTerrainTexture#createfromtemplate)
-- [deserialize](../wiki/ClientTerrainTexture#deserialize)
-- [fileWithAddedTexture](../wiki/ClientTerrainTexture#filewithaddedtexture)
-- [fromFile](../wiki/ClientTerrainTexture#fromfile)
-- [fromPathOrTemplate](../wiki/ClientTerrainTexture#frompathortemplate)
+- [addTexture](../wiki/api/ClientTerrainTexture.md#addtexture)
+- [replacer](../wiki/api/ClientTerrainTexture.md#replacer)
+- [serialize](../wiki/api/ClientTerrainTexture.md#serialize)
+- [toFile](../wiki/api/ClientTerrainTexture.md#tofile)
+- [createFilePath](../wiki/api/ClientTerrainTexture.md#createfilepath)
+- [createFromTemplate](../wiki/api/ClientTerrainTexture.md#createfromtemplate)
+- [deserialize](../wiki/api/ClientTerrainTexture.md#deserialize)
+- [fileWithAddedTexture](../wiki/api/ClientTerrainTexture.md#filewithaddedtexture)
+- [fromFile](../wiki/api/ClientTerrainTexture.md#fromfile)
+- [fromPathOrTemplate](../wiki/api/ClientTerrainTexture.md#frompathortemplate)
 
 ## Constructors
 
 ### constructor
 
-• **new ClientTerrainTexture**(`filepath`, `template`): [`ClientTerrainTexture`](../wiki/ClientTerrainTexture)
+• **new ClientTerrainTexture**(`filepath`, `template`): [`ClientTerrainTexture`](../wiki/api/ClientTerrainTexture.md)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `filepath` | `string` |
-| `template` | [`IClientTerrainTexture`](../wiki/IClientTerrainTexture) |
+| `template` | [`IClientTerrainTexture`](../wiki/api/IClientTerrainTexture.md) |
 
 #### Returns
 
-[`ClientTerrainTexture`](../wiki/ClientTerrainTexture)
+[`ClientTerrainTexture`](../wiki/api/ClientTerrainTexture.md)
 
 #### Overrides
 
-[MinecraftDataType](../wiki/MinecraftDataType).[constructor](../wiki/MinecraftDataType#constructor)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[constructor](../wiki/api/MinecraftDataType.md#constructor)
 
 #### Defined in
 
@@ -79,7 +79,7 @@ The parent class for all Minecraft data types, i.e. MinecraftServerClient.
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/MinecraftDataType).[filePath](../wiki/MinecraftDataType#filepath)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[filePath](../wiki/api/MinecraftDataType.md#filepath)
 
 #### Defined in
 
@@ -93,7 +93,7 @@ ___
 
 #### Implementation of
 
-[IClientTerrainTexture](../wiki/IClientTerrainTexture).[num_mip_levels](../wiki/IClientTerrainTexture#num_mip_levels)
+[IClientTerrainTexture](../wiki/api/IClientTerrainTexture.md).[num_mip_levels](../wiki/api/IClientTerrainTexture.md#num_mip_levels)
 
 #### Defined in
 
@@ -107,7 +107,7 @@ ___
 
 #### Implementation of
 
-[IClientTerrainTexture](../wiki/IClientTerrainTexture).[padding](../wiki/IClientTerrainTexture#padding)
+[IClientTerrainTexture](../wiki/api/IClientTerrainTexture.md).[padding](../wiki/api/IClientTerrainTexture.md#padding)
 
 #### Defined in
 
@@ -121,7 +121,7 @@ ___
 
 #### Implementation of
 
-[IClientTerrainTexture](../wiki/IClientTerrainTexture).[resource_pack_name](../wiki/IClientTerrainTexture#resource_pack_name)
+[IClientTerrainTexture](../wiki/api/IClientTerrainTexture.md).[resource_pack_name](../wiki/api/IClientTerrainTexture.md#resource_pack_name)
 
 #### Defined in
 
@@ -139,7 +139,7 @@ ___
 
 #### Implementation of
 
-[IClientTerrainTexture](../wiki/IClientTerrainTexture).[texture_data](../wiki/IClientTerrainTexture#texture_data)
+[IClientTerrainTexture](../wiki/api/IClientTerrainTexture.md).[texture_data](../wiki/api/IClientTerrainTexture.md#texture_data)
 
 #### Defined in
 
@@ -153,7 +153,7 @@ ___
 
 #### Implementation of
 
-[IClientTerrainTexture](../wiki/IClientTerrainTexture).[texture_name](../wiki/IClientTerrainTexture#texture_name)
+[IClientTerrainTexture](../wiki/api/IClientTerrainTexture.md).[texture_name](../wiki/api/IClientTerrainTexture.md#texture_name)
 
 #### Defined in
 
@@ -221,7 +221,7 @@ ___
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/MinecraftDataType).[replacer](../wiki/MinecraftDataType#replacer)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[replacer](../wiki/api/MinecraftDataType.md#replacer)
 
 #### Defined in
 
@@ -245,7 +245,7 @@ Serializes this object to a string.
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/MinecraftDataType).[serialize](../wiki/MinecraftDataType#serialize)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[serialize](../wiki/api/MinecraftDataType.md#serialize)
 
 #### Defined in
 
@@ -255,21 +255,21 @@ ___
 
 ### toFile
 
-▸ **toFile**(): [`File`](../wiki/Exports#file)
+▸ **toFile**(): [`File`](../wiki/api/Home.md#file)
 
 #### Returns
 
-[`File`](../wiki/Exports#file)
+[`File`](../wiki/api/Home.md#file)
 
-A [File](../wiki/Exports#file) object with this MinecraftDataType's filepath, and this object serialized as the file contents.
+A [File](../wiki/api/Home.md#file) object with this MinecraftDataType's filepath, and this object serialized as the file contents.
 
 **`Remarks`**
 
-Creates a [File](../wiki/Exports#file) object from this MinecraftDataType.
+Creates a [File](../wiki/api/Home.md#file) object from this MinecraftDataType.
 
 #### Overrides
 
-[MinecraftDataType](../wiki/MinecraftDataType).[toFile](../wiki/MinecraftDataType#tofile)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[toFile](../wiki/api/MinecraftDataType.md#tofile)
 
 #### Defined in
 
@@ -289,11 +289,11 @@ The filepath as a string.
 
 **`Remarks`**
 
-Creates a filepath for this object type from a [NameData](../wiki/NameData).
+Creates a filepath for this object type from a [NameData](../wiki/api/NameData.md).
 
 #### Overrides
 
-[MinecraftDataType](../wiki/MinecraftDataType).[createFilePath](../wiki/MinecraftDataType#createfilepath)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[createFilePath](../wiki/api/MinecraftDataType.md#createfilepath)
 
 #### Defined in
 
@@ -303,21 +303,21 @@ ___
 
 ### createFromTemplate
 
-▸ **createFromTemplate**(): [`ClientTerrainTexture`](../wiki/ClientTerrainTexture)
+▸ **createFromTemplate**(): [`ClientTerrainTexture`](../wiki/api/ClientTerrainTexture.md)
 
 #### Returns
 
-[`ClientTerrainTexture`](../wiki/ClientTerrainTexture)
+[`ClientTerrainTexture`](../wiki/api/ClientTerrainTexture.md)
 
 An instance of this data type.
 
 **`Remarks`**
 
-Creates a new instance of the data type using reasonable defaults from a [NameData](../wiki/NameData).
+Creates a new instance of the data type using reasonable defaults from a [NameData](../wiki/api/NameData.md).
 
 #### Overrides
 
-[MinecraftDataType](../wiki/MinecraftDataType).[createFromTemplate](../wiki/MinecraftDataType#createfromtemplate)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[createFromTemplate](../wiki/api/MinecraftDataType.md#createfromtemplate)
 
 #### Defined in
 
@@ -340,7 +340,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `create` | (`filePath`: `string`, `template`: `any`) => `T` | The child of MinecraftDataType to create. |
-| `filepath` | `string` | The filepath the MinecraftDataType can be written to with [toFile](../wiki/MinecraftDataType#tofile). |
+| `filepath` | `string` | The filepath the MinecraftDataType can be written to with [toFile](../wiki/api/MinecraftDataType.md#tofile). |
 | `json` | `string` | The source string this should be deserialized from. |
 
 #### Returns
@@ -351,11 +351,11 @@ An instance of the MinecraftDataType child provided.
 
 **`Remarks`**
 
-Creates an instace of a MinecraftDataType child from a source string, used in [fromFile](../wiki/MinecraftDataType#fromfile).
+Creates an instace of a MinecraftDataType child from a source string, used in [fromFile](../wiki/api/MinecraftDataType.md#fromfile).
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/MinecraftDataType).[deserialize](../wiki/MinecraftDataType#deserialize)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[deserialize](../wiki/api/MinecraftDataType.md#deserialize)
 
 #### Defined in
 
@@ -365,7 +365,7 @@ ___
 
 ### fileWithAddedTexture
 
-▸ **fileWithAddedTexture**(`name`, `textures`): [`File`](../wiki/Exports#file)
+▸ **fileWithAddedTexture**(`name`, `textures`): [`File`](../wiki/api/Home.md#file)
 
 #### Parameters
 
@@ -376,7 +376,7 @@ ___
 
 #### Returns
 
-[`File`](../wiki/Exports#file)
+[`File`](../wiki/api/Home.md#file)
 
 #### Defined in
 
@@ -399,7 +399,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `create` | (`filePath`: `string`, `template`: `any`) => `T` | The child of MinecraftDataType to create. |
-| `file` | [`File`](../wiki/Exports#file) | The [File](../wiki/Exports#file) object used to deserialize into this object. |
+| `file` | [`File`](../wiki/api/Home.md#file) | The [File](../wiki/api/Home.md#file) object used to deserialize into this object. |
 
 #### Returns
 
@@ -409,11 +409,11 @@ An instance of the MinecraftDataType child provided.
 
 **`Remarks`**
 
-Crates an instance of a MinecraftDataTypeChild from a [File](../wiki/Exports#file).
+Crates an instance of a MinecraftDataTypeChild from a [File](../wiki/api/Home.md#file).
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/MinecraftDataType).[fromFile](../wiki/MinecraftDataType#fromfile)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[fromFile](../wiki/api/MinecraftDataType.md#fromfile)
 
 #### Defined in
 
@@ -442,7 +442,7 @@ ___
 
 `T`
 
-The deserialized file as a child of MinecraftDataType, or this object's [createFromTemplate](../wiki/MinecraftDataType#createfromtemplate) default if the file doesn't exist.
+The deserialized file as a child of MinecraftDataType, or this object's [createFromTemplate](../wiki/api/MinecraftDataType.md#createfromtemplate) default if the file doesn't exist.
 
 **`Remarks`**
 
@@ -450,7 +450,7 @@ Creates a MinecraftDataType object from a filepath, or a template if that filepa
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/MinecraftDataType).[fromPathOrTemplate](../wiki/MinecraftDataType#frompathortemplate)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[fromPathOrTemplate](../wiki/api/MinecraftDataType.md#frompathortemplate)
 
 #### Defined in
 

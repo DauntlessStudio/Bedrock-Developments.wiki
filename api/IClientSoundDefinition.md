@@ -4,11 +4,11 @@
 
 ### Properties
 
-- [\_\_use\_legacy\_max\_distance](../wiki/IClientSoundDefinition#__use_legacy_max_distance)
-- [category](../wiki/IClientSoundDefinition#category)
-- [max\_distance](../wiki/IClientSoundDefinition#max_distance)
-- [min\_distance](../wiki/IClientSoundDefinition#min_distance)
-- [sounds](../wiki/IClientSoundDefinition#sounds)
+- [\_\_use\_legacy\_max\_distance](../wiki/api/IClientSoundDefinition.md#__use_legacy_max_distance)
+- [category](../wiki/api/IClientSoundDefinition.md#category)
+- [max\_distance](../wiki/api/IClientSoundDefinition.md#max_distance)
+- [min\_distance](../wiki/api/IClientSoundDefinition.md#min_distance)
+- [sounds](../wiki/api/IClientSoundDefinition.md#sounds)
 
 ## Properties
 
@@ -24,7 +24,7 @@ ___
 
 ### category
 
-• `Optional` **category**: [`ClientSoundCategory`](../wiki/Exports#clientsoundcategory)
+• `Optional` **category**: [`ClientSoundCategory`](../wiki/api/Home.md#clientsoundcategory)
 
 #### Defined in
 
@@ -54,7 +54,7 @@ ___
 
 ### sounds
 
-• **sounds**: (`string` \| [`IClientSoundDefinitionSound`](../wiki/IClientSoundDefinitionSound))[]
+• **sounds**: (`string` \| [`IClientSoundDefinitionSound`](../wiki/api/IClientSoundDefinitionSound.md))[]
 
 #### Defined in
 

@@ -2,14 +2,14 @@
 
 ## Implemented by
 
-- [`ServerItem`](../wiki/ServerItem)
+- [`ServerItem`](../wiki/api/ServerItem.md)
 
 ## Table of contents
 
 ### Properties
 
-- [format\_version](../wiki/IServerItem#format_version)
-- [minecraft:item](../wiki/IServerItem#minecraft:item)
+- [format\_version](../wiki/api/IServerItem.md#format_version)
+- [minecraft:item](../wiki/api/IServerItem.md#minecraft:item)
 
 ## Properties
 
@@ -25,7 +25,7 @@ ___
 
 ### minecraft:item
 
-• **minecraft:item**: [`IServerItemItem`](../wiki/IServerItemItem)
+• **minecraft:item**: [`IServerItemItem`](../wiki/api/IServerItemItem.md)
 
 #### Defined in
 

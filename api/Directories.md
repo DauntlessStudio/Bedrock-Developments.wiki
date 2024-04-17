@@ -8,35 +8,35 @@ A global class for getting and setting workspace paths.
 
 ### Constructors
 
-- [constructor](../wiki/Directories#constructor)
+- [constructor](../wiki/api/Directories.md#constructor)
 
 ### Properties
 
-- [addon\_path](../wiki/Directories#addon_path)
-- [behavior\_path](../wiki/Directories#behavior_path)
-- [package\_path](../wiki/Directories#package_path)
-- [resource\_path](../wiki/Directories#resource_path)
-- [source\_path](../wiki/Directories#source_path)
+- [addon\_path](../wiki/api/Directories.md#addon_path)
+- [behavior\_path](../wiki/api/Directories.md#behavior_path)
+- [package\_path](../wiki/api/Directories.md#package_path)
+- [resource\_path](../wiki/api/Directories.md#resource_path)
+- [source\_path](../wiki/api/Directories.md#source_path)
 
 ### Accessors
 
-- [ADDON\_PATH](../wiki/Directories#addon_path-1)
-- [BEHAVIOR\_PATH](../wiki/Directories#behavior_path-1)
-- [PACKAGE\_PATH](../wiki/Directories#package_path-1)
-- [RESOURCE\_PATH](../wiki/Directories#resource_path-1)
-- [SOURCE\_PATH](../wiki/Directories#source_path-1)
-- [VANILLA\_BEHAVIOR\_PATH](../wiki/Directories#vanilla_behavior_path)
-- [VANILLA\_RESOURCE\_PATH](../wiki/Directories#vanilla_resource_path)
+- [ADDON\_PATH](../wiki/api/Directories.md#addon_path-1)
+- [BEHAVIOR\_PATH](../wiki/api/Directories.md#behavior_path-1)
+- [PACKAGE\_PATH](../wiki/api/Directories.md#package_path-1)
+- [RESOURCE\_PATH](../wiki/api/Directories.md#resource_path-1)
+- [SOURCE\_PATH](../wiki/api/Directories.md#source_path-1)
+- [VANILLA\_BEHAVIOR\_PATH](../wiki/api/Directories.md#vanilla_behavior_path)
+- [VANILLA\_RESOURCE\_PATH](../wiki/api/Directories.md#vanilla_resource_path)
 
 ## Constructors
 
 ### constructor
 
-• **new Directories**(): [`Directories`](../wiki/Directories)
+• **new Directories**(): [`Directories`](../wiki/api/Directories.md)
 
 #### Returns
 
-[`Directories`](../wiki/Directories)
+[`Directories`](../wiki/api/Directories.md)
 
 ## Properties
 

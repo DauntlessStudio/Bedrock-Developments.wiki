@@ -4,8 +4,8 @@
 
 ### Properties
 
-- [input](../wiki/IClientACSoundVariable#input)
-- [remape\_curve](../wiki/IClientACSoundVariable#remape_curve)
+- [input](../wiki/api/IClientACSoundVariable.md#input)
+- [remape\_curve](../wiki/api/IClientACSoundVariable.md#remape_curve)
 
 ## Properties
 

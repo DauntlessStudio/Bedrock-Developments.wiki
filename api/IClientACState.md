@@ -4,15 +4,15 @@
 
 ### Properties
 
-- [animations](../wiki/IClientACState#animations)
-- [blend\_transition](../wiki/IClientACState#blend_transition)
-- [blend\_via\_shortest\_path](../wiki/IClientACState#blend_via_shortest_path)
-- [on\_entry](../wiki/IClientACState#on_entry)
-- [on\_exit](../wiki/IClientACState#on_exit)
-- [particle\_effects](../wiki/IClientACState#particle_effects)
-- [sound\_effects](../wiki/IClientACState#sound_effects)
-- [transitions](../wiki/IClientACState#transitions)
-- [variables](../wiki/IClientACState#variables)
+- [animations](../wiki/api/IClientACState.md#animations)
+- [blend\_transition](../wiki/api/IClientACState.md#blend_transition)
+- [blend\_via\_shortest\_path](../wiki/api/IClientACState.md#blend_via_shortest_path)
+- [on\_entry](../wiki/api/IClientACState.md#on_entry)
+- [on\_exit](../wiki/api/IClientACState.md#on_exit)
+- [particle\_effects](../wiki/api/IClientACState.md#particle_effects)
+- [sound\_effects](../wiki/api/IClientACState.md#sound_effects)
+- [transitions](../wiki/api/IClientACState.md#transitions)
+- [variables](../wiki/api/IClientACState.md#variables)
 
 ## Properties
 
@@ -68,7 +68,7 @@ ___
 
 ### particle\_effects
 
-• `Optional` **particle\_effects**: [`IClientACParticleEffects`](../wiki/IClientACParticleEffects)[]
+• `Optional` **particle\_effects**: [`IClientACParticleEffects`](../wiki/api/IClientACParticleEffects.md)[]
 
 #### Defined in
 
@@ -78,7 +78,7 @@ ___
 
 ### sound\_effects
 
-• `Optional` **sound\_effects**: [`IClientACSoundEffects`](../wiki/IClientACSoundEffects)[]
+• `Optional` **sound\_effects**: [`IClientACSoundEffects`](../wiki/api/IClientACSoundEffects.md)[]
 
 #### Defined in
 
@@ -102,7 +102,7 @@ ___
 
 #### Index signature
 
-▪ [key: `string`]: [`IClientACSoundVariable`](../wiki/IClientACSoundVariable)
+▪ [key: `string`]: [`IClientACSoundVariable`](../wiki/api/IClientACSoundVariable.md)
 
 #### Defined in
 

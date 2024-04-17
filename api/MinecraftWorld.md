@@ -4,35 +4,35 @@
 
 ### Constructors
 
-- [constructor](../wiki/MinecraftWorld#constructor)
+- [constructor](../wiki/api/MinecraftWorld.md#constructor)
 
 ### Properties
 
-- [filePath](../wiki/MinecraftWorld#filepath)
+- [filePath](../wiki/api/MinecraftWorld.md#filepath)
 
 ### Accessors
 
-- [BehaviorPacks](../wiki/MinecraftWorld#behaviorpacks)
-- [LevelDat](../wiki/MinecraftWorld#leveldat)
-- [Name](../wiki/MinecraftWorld#name)
-- [ResourcePacks](../wiki/MinecraftWorld#resourcepacks)
+- [BehaviorPacks](../wiki/api/MinecraftWorld.md#behaviorpacks)
+- [LevelDat](../wiki/api/MinecraftWorld.md#leveldat)
+- [Name](../wiki/api/MinecraftWorld.md#name)
+- [ResourcePacks](../wiki/api/MinecraftWorld.md#resourcepacks)
 
 ### Methods
 
-- [addManifest](../wiki/MinecraftWorld#addmanifest)
-- [addPack](../wiki/MinecraftWorld#addpack)
-- [exportWorld](../wiki/MinecraftWorld#exportworld)
-- [getPacks](../wiki/MinecraftWorld#getpacks)
-- [setLevelDat](../wiki/MinecraftWorld#setleveldat)
-- [create](../wiki/MinecraftWorld#create)
-- [getAllWorlds](../wiki/MinecraftWorld#getallworlds)
-- [getPackFromManifest](../wiki/MinecraftWorld#getpackfrommanifest)
+- [addManifest](../wiki/api/MinecraftWorld.md#addmanifest)
+- [addPack](../wiki/api/MinecraftWorld.md#addpack)
+- [exportWorld](../wiki/api/MinecraftWorld.md#exportworld)
+- [getPacks](../wiki/api/MinecraftWorld.md#getpacks)
+- [setLevelDat](../wiki/api/MinecraftWorld.md#setleveldat)
+- [create](../wiki/api/MinecraftWorld.md#create)
+- [getAllWorlds](../wiki/api/MinecraftWorld.md#getallworlds)
+- [getPackFromManifest](../wiki/api/MinecraftWorld.md#getpackfrommanifest)
 
 ## Constructors
 
 ### constructor
 
-• **new MinecraftWorld**(`filePath`): [`MinecraftWorld`](../wiki/MinecraftWorld)
+• **new MinecraftWorld**(`filePath`): [`MinecraftWorld`](../wiki/api/MinecraftWorld.md)
 
 #### Parameters
 
@@ -42,7 +42,7 @@
 
 #### Returns
 
-[`MinecraftWorld`](../wiki/MinecraftWorld)
+[`MinecraftWorld`](../wiki/api/MinecraftWorld.md)
 
 #### Defined in
 
@@ -62,11 +62,11 @@
 
 ### BehaviorPacks
 
-• `get` **BehaviorPacks**(): [`IBehaviorPack`](../wiki/IBehaviorPack)[]
+• `get` **BehaviorPacks**(): [`IBehaviorPack`](../wiki/api/IBehaviorPack.md)[]
 
 #### Returns
 
-[`IBehaviorPack`](../wiki/IBehaviorPack)[]
+[`IBehaviorPack`](../wiki/api/IBehaviorPack.md)[]
 
 #### Defined in
 
@@ -104,11 +104,11 @@ ___
 
 ### ResourcePacks
 
-• `get` **ResourcePacks**(): [`IResourcePack`](../wiki/IResourcePack)[]
+• `get` **ResourcePacks**(): [`IResourcePack`](../wiki/api/IResourcePack.md)[]
 
 #### Returns
 
-[`IResourcePack`](../wiki/IResourcePack)[]
+[`IResourcePack`](../wiki/api/IResourcePack.md)[]
 
 #### Defined in
 
@@ -138,7 +138,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `pack` | [`IBehaviorPack`](../wiki/IBehaviorPack) \| [`IResourcePack`](../wiki/IResourcePack) |
+| `pack` | [`IBehaviorPack`](../wiki/api/IBehaviorPack.md) \| [`IResourcePack`](../wiki/api/IResourcePack.md) |
 
 #### Returns
 
@@ -219,18 +219,18 @@ ___
 
 ### create
 
-▸ **create**(`worldName`, `options`): `Promise`\<[`MinecraftWorld`](../wiki/MinecraftWorld)\>
+▸ **create**(`worldName`, `options`): `Promise`\<[`MinecraftWorld`](../wiki/api/MinecraftWorld.md)\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `worldName` | `string` |
-| `options` | [`INewWorldOptions`](../wiki/INewWorldOptions) |
+| `options` | [`INewWorldOptions`](../wiki/api/INewWorldOptions.md) |
 
 #### Returns
 
-`Promise`\<[`MinecraftWorld`](../wiki/MinecraftWorld)\>
+`Promise`\<[`MinecraftWorld`](../wiki/api/MinecraftWorld.md)\>
 
 #### Defined in
 
@@ -240,11 +240,11 @@ ___
 
 ### getAllWorlds
 
-▸ **getAllWorlds**(): [`MinecraftWorld`](../wiki/MinecraftWorld)[]
+▸ **getAllWorlds**(): [`MinecraftWorld`](../wiki/api/MinecraftWorld.md)[]
 
 #### Returns
 
-[`MinecraftWorld`](../wiki/MinecraftWorld)[]
+[`MinecraftWorld`](../wiki/api/MinecraftWorld.md)[]
 
 #### Defined in
 
@@ -254,7 +254,7 @@ ___
 
 ### getPackFromManifest
 
-▸ **getPackFromManifest**(`filepath`): [`IBehaviorPack`](../wiki/IBehaviorPack) \| [`IResourcePack`](../wiki/IResourcePack)
+▸ **getPackFromManifest**(`filepath`): [`IBehaviorPack`](../wiki/api/IBehaviorPack.md) \| [`IResourcePack`](../wiki/api/IResourcePack.md)
 
 #### Parameters
 
@@ -264,7 +264,7 @@ ___
 
 #### Returns
 
-[`IBehaviorPack`](../wiki/IBehaviorPack) \| [`IResourcePack`](../wiki/IResourcePack)
+[`IBehaviorPack`](../wiki/api/IBehaviorPack.md) \| [`IResourcePack`](../wiki/api/IResourcePack.md)
 
 #### Defined in
 

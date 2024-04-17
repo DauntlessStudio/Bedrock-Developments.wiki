@@ -4,14 +4,14 @@
 
 ### Properties
 
-- [components](../wiki/IClientItemItem#components)
-- [description](../wiki/IClientItemItem#description)
+- [components](../wiki/api/IClientItemItem.md#components)
+- [description](../wiki/api/IClientItemItem.md#description)
 
 ## Properties
 
 ### components
 
-• **components**: [`IClientItemComponents`](../wiki/IClientItemComponents)
+• **components**: [`IClientItemComponents`](../wiki/api/IClientItemComponents.md)
 
 #### Defined in
 
@@ -21,7 +21,7 @@ ___
 
 ### description
 
-• **description**: [`IClientItemDescription`](../wiki/IClientItemDescription)
+• **description**: [`IClientItemDescription`](../wiki/api/IClientItemDescription.md)
 
 #### Defined in
 

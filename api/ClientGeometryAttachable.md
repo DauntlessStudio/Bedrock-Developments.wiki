@@ -6,7 +6,7 @@ The parent class for all Minecraft data types, i.e. MinecraftServerClient.
 
 ## Hierarchy
 
-- [`ClientGeometry`](../wiki/ClientGeometry)
+- [`ClientGeometry`](../wiki/api/ClientGeometry.md)
 
   ↳ **`ClientGeometryAttachable`**
 
@@ -14,49 +14,49 @@ The parent class for all Minecraft data types, i.e. MinecraftServerClient.
 
 ### Constructors
 
-- [constructor](../wiki/ClientGeometryAttachable#constructor)
+- [constructor](../wiki/api/ClientGeometryAttachable.md#constructor)
 
 ### Properties
 
-- [filePath](../wiki/ClientGeometryAttachable#filepath)
-- [format\_version](../wiki/ClientGeometryAttachable#format_version)
-- [minecraft:geometry](../wiki/ClientGeometryAttachable#minecraft:geometry)
+- [filePath](../wiki/api/ClientGeometryAttachable.md#filepath)
+- [format\_version](../wiki/api/ClientGeometryAttachable.md#format_version)
+- [minecraft:geometry](../wiki/api/ClientGeometryAttachable.md#minecraft:geometry)
 
 ### Accessors
 
-- [DirectoryPath](../wiki/ClientGeometryAttachable#directorypath)
+- [DirectoryPath](../wiki/api/ClientGeometryAttachable.md#directorypath)
 
 ### Methods
 
-- [replacer](../wiki/ClientGeometryAttachable#replacer)
-- [serialize](../wiki/ClientGeometryAttachable#serialize)
-- [toFile](../wiki/ClientGeometryAttachable#tofile)
-- [createFilePath](../wiki/ClientGeometryAttachable#createfilepath)
-- [createFromTemplate](../wiki/ClientGeometryAttachable#createfromtemplate)
-- [deserialize](../wiki/ClientGeometryAttachable#deserialize)
-- [fromFile](../wiki/ClientGeometryAttachable#fromfile)
-- [fromPathOrTemplate](../wiki/ClientGeometryAttachable#frompathortemplate)
+- [replacer](../wiki/api/ClientGeometryAttachable.md#replacer)
+- [serialize](../wiki/api/ClientGeometryAttachable.md#serialize)
+- [toFile](../wiki/api/ClientGeometryAttachable.md#tofile)
+- [createFilePath](../wiki/api/ClientGeometryAttachable.md#createfilepath)
+- [createFromTemplate](../wiki/api/ClientGeometryAttachable.md#createfromtemplate)
+- [deserialize](../wiki/api/ClientGeometryAttachable.md#deserialize)
+- [fromFile](../wiki/api/ClientGeometryAttachable.md#fromfile)
+- [fromPathOrTemplate](../wiki/api/ClientGeometryAttachable.md#frompathortemplate)
 
 ## Constructors
 
 ### constructor
 
-• **new ClientGeometryAttachable**(`filepath`, `template`): [`ClientGeometryAttachable`](../wiki/ClientGeometryAttachable)
+• **new ClientGeometryAttachable**(`filepath`, `template`): [`ClientGeometryAttachable`](../wiki/api/ClientGeometryAttachable.md)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `filepath` | `string` |
-| `template` | [`IClientGeometry`](../wiki/IClientGeometry) |
+| `template` | [`IClientGeometry`](../wiki/api/IClientGeometry.md) |
 
 #### Returns
 
-[`ClientGeometryAttachable`](../wiki/ClientGeometryAttachable)
+[`ClientGeometryAttachable`](../wiki/api/ClientGeometryAttachable.md)
 
 #### Inherited from
 
-[ClientGeometry](../wiki/ClientGeometry).[constructor](../wiki/ClientGeometry#constructor)
+[ClientGeometry](../wiki/api/ClientGeometry.md).[constructor](../wiki/api/ClientGeometry.md#constructor)
 
 #### Defined in
 
@@ -70,7 +70,7 @@ The parent class for all Minecraft data types, i.e. MinecraftServerClient.
 
 #### Inherited from
 
-[ClientGeometry](../wiki/ClientGeometry).[filePath](../wiki/ClientGeometry#filepath)
+[ClientGeometry](../wiki/api/ClientGeometry.md).[filePath](../wiki/api/ClientGeometry.md#filepath)
 
 #### Defined in
 
@@ -84,7 +84,7 @@ ___
 
 #### Inherited from
 
-[ClientGeometry](../wiki/ClientGeometry).[format_version](../wiki/ClientGeometry#format_version)
+[ClientGeometry](../wiki/api/ClientGeometry.md).[format_version](../wiki/api/ClientGeometry.md#format_version)
 
 #### Defined in
 
@@ -94,11 +94,11 @@ ___
 
 ### minecraft:geometry
 
-• `Optional` **minecraft:geometry**: [`IClientGeometryNew`](../wiki/IClientGeometryNew)[]
+• `Optional` **minecraft:geometry**: [`IClientGeometryNew`](../wiki/api/IClientGeometryNew.md)[]
 
 #### Inherited from
 
-[ClientGeometry](../wiki/ClientGeometry).[minecraft:geometry](../wiki/ClientGeometry#minecraft:geometry)
+[ClientGeometry](../wiki/api/ClientGeometry.md).[minecraft:geometry](../wiki/api/ClientGeometry.md#minecraft:geometry)
 
 #### Defined in
 
@@ -145,7 +145,7 @@ ClientGeometry.DirectoryPath
 
 #### Inherited from
 
-[ClientGeometry](../wiki/ClientGeometry).[replacer](../wiki/ClientGeometry#replacer)
+[ClientGeometry](../wiki/api/ClientGeometry.md).[replacer](../wiki/api/ClientGeometry.md#replacer)
 
 #### Defined in
 
@@ -169,7 +169,7 @@ Serializes this object to a string.
 
 #### Inherited from
 
-[ClientGeometry](../wiki/ClientGeometry).[serialize](../wiki/ClientGeometry#serialize)
+[ClientGeometry](../wiki/api/ClientGeometry.md).[serialize](../wiki/api/ClientGeometry.md#serialize)
 
 #### Defined in
 
@@ -179,7 +179,7 @@ ___
 
 ### toFile
 
-▸ **toFile**(`handleExisting?`): [`File`](../wiki/Exports#file)
+▸ **toFile**(`handleExisting?`): [`File`](../wiki/api/Home.md#file)
 
 #### Parameters
 
@@ -189,17 +189,17 @@ ___
 
 #### Returns
 
-[`File`](../wiki/Exports#file)
+[`File`](../wiki/api/Home.md#file)
 
-A [File](../wiki/Exports#file) object with this MinecraftDataType's filepath, and this object serialized as the file contents.
+A [File](../wiki/api/Home.md#file) object with this MinecraftDataType's filepath, and this object serialized as the file contents.
 
 **`Remarks`**
 
-Creates a [File](../wiki/Exports#file) object from this MinecraftDataType.
+Creates a [File](../wiki/api/Home.md#file) object from this MinecraftDataType.
 
 #### Inherited from
 
-[ClientGeometry](../wiki/ClientGeometry).[toFile](../wiki/ClientGeometry#tofile)
+[ClientGeometry](../wiki/api/ClientGeometry.md).[toFile](../wiki/api/ClientGeometry.md#tofile)
 
 #### Defined in
 
@@ -215,7 +215,7 @@ ___
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `nameData` | [`NameData`](../wiki/NameData) | The namedata to use when creating the filepath. |
+| `nameData` | [`NameData`](../wiki/api/NameData.md) | The namedata to use when creating the filepath. |
 
 #### Returns
 
@@ -225,11 +225,11 @@ The filepath as a string.
 
 **`Remarks`**
 
-Creates a filepath for this object type from a [NameData](../wiki/NameData).
+Creates a filepath for this object type from a [NameData](../wiki/api/NameData.md).
 
 #### Overrides
 
-[ClientGeometry](../wiki/ClientGeometry).[createFilePath](../wiki/ClientGeometry#createfilepath)
+[ClientGeometry](../wiki/api/ClientGeometry.md).[createFilePath](../wiki/api/ClientGeometry.md#createfilepath)
 
 #### Defined in
 
@@ -239,27 +239,27 @@ ___
 
 ### createFromTemplate
 
-▸ **createFromTemplate**(`nameData`): [`ClientGeometry`](../wiki/ClientGeometry)
+▸ **createFromTemplate**(`nameData`): [`ClientGeometry`](../wiki/api/ClientGeometry.md)
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `nameData` | [`NameData`](../wiki/NameData) | The namedata to use for identifiers and the filepath. |
+| `nameData` | [`NameData`](../wiki/api/NameData.md) | The namedata to use for identifiers and the filepath. |
 
 #### Returns
 
-[`ClientGeometry`](../wiki/ClientGeometry)
+[`ClientGeometry`](../wiki/api/ClientGeometry.md)
 
 An instance of this data type.
 
 **`Remarks`**
 
-Creates a new instance of the data type using reasonable defaults from a [NameData](../wiki/NameData).
+Creates a new instance of the data type using reasonable defaults from a [NameData](../wiki/api/NameData.md).
 
 #### Overrides
 
-[ClientGeometry](../wiki/ClientGeometry).[createFromTemplate](../wiki/ClientGeometry#createfromtemplate)
+[ClientGeometry](../wiki/api/ClientGeometry.md).[createFromTemplate](../wiki/api/ClientGeometry.md#createfromtemplate)
 
 #### Defined in
 
@@ -282,7 +282,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `create` | (`filePath`: `string`, `template`: `any`) => `T` | The child of MinecraftDataType to create. |
-| `filepath` | `string` | The filepath the MinecraftDataType can be written to with [toFile](../wiki/MinecraftDataType#tofile). |
+| `filepath` | `string` | The filepath the MinecraftDataType can be written to with [toFile](../wiki/api/MinecraftDataType.md#tofile). |
 | `json` | `string` | The source string this should be deserialized from. |
 
 #### Returns
@@ -293,11 +293,11 @@ An instance of the MinecraftDataType child provided.
 
 **`Remarks`**
 
-Creates an instace of a MinecraftDataType child from a source string, used in [fromFile](../wiki/MinecraftDataType#fromfile).
+Creates an instace of a MinecraftDataType child from a source string, used in [fromFile](../wiki/api/MinecraftDataType.md#fromfile).
 
 #### Inherited from
 
-[ClientGeometry](../wiki/ClientGeometry).[deserialize](../wiki/ClientGeometry#deserialize)
+[ClientGeometry](../wiki/api/ClientGeometry.md).[deserialize](../wiki/api/ClientGeometry.md#deserialize)
 
 #### Defined in
 
@@ -320,7 +320,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `create` | (`filePath`: `string`, `template`: `any`) => `T` | The child of MinecraftDataType to create. |
-| `file` | [`File`](../wiki/Exports#file) | The [File](../wiki/Exports#file) object used to deserialize into this object. |
+| `file` | [`File`](../wiki/api/Home.md#file) | The [File](../wiki/api/Home.md#file) object used to deserialize into this object. |
 
 #### Returns
 
@@ -330,11 +330,11 @@ An instance of the MinecraftDataType child provided.
 
 **`Remarks`**
 
-Crates an instance of a MinecraftDataTypeChild from a [File](../wiki/Exports#file).
+Crates an instance of a MinecraftDataTypeChild from a [File](../wiki/api/Home.md#file).
 
 #### Inherited from
 
-[ClientGeometry](../wiki/ClientGeometry).[fromFile](../wiki/ClientGeometry#fromfile)
+[ClientGeometry](../wiki/api/ClientGeometry.md).[fromFile](../wiki/api/ClientGeometry.md#fromfile)
 
 #### Defined in
 
@@ -363,7 +363,7 @@ ___
 
 `T`
 
-The deserialized file as a child of MinecraftDataType, or this object's [createFromTemplate](../wiki/MinecraftDataType#createfromtemplate) default if the file doesn't exist.
+The deserialized file as a child of MinecraftDataType, or this object's [createFromTemplate](../wiki/api/MinecraftDataType.md#createfromtemplate) default if the file doesn't exist.
 
 **`Remarks`**
 
@@ -371,7 +371,7 @@ Creates a MinecraftDataType object from a filepath, or a template if that filepa
 
 #### Inherited from
 
-[ClientGeometry](../wiki/ClientGeometry).[fromPathOrTemplate](../wiki/ClientGeometry#frompathortemplate)
+[ClientGeometry](../wiki/api/ClientGeometry.md).[fromPathOrTemplate](../wiki/api/ClientGeometry.md#frompathortemplate)
 
 #### Defined in
 

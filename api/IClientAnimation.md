@@ -2,14 +2,14 @@
 
 ## Implemented by
 
-- [`ClientAnimation`](../wiki/ClientAnimation)
+- [`ClientAnimation`](../wiki/api/ClientAnimation.md)
 
 ## Table of contents
 
 ### Properties
 
-- [animations](../wiki/IClientAnimation#animations)
-- [format\_version](../wiki/IClientAnimation#format_version)
+- [animations](../wiki/api/IClientAnimation.md#animations)
+- [format\_version](../wiki/api/IClientAnimation.md#format_version)
 
 ## Properties
 
@@ -19,7 +19,7 @@
 
 #### Index signature
 
-▪ [key: [`ClientAnimationName`](../wiki/Exports#clientanimationname)]: [`IClientAnimationAnim`](../wiki/IClientAnimationAnim)
+▪ [key: [`ClientAnimationName`](../wiki/api/Home.md#clientanimationname)]: [`IClientAnimationAnim`](../wiki/api/IClientAnimationAnim.md)
 
 #### Defined in
 

@@ -4,12 +4,12 @@
 
 ### Properties
 
-- [cause](../wiki/IServerEntityDamageSensor#cause)
-- [damage\_modifier](../wiki/IServerEntityDamageSensor#damage_modifier)
-- [damage\_multiplier](../wiki/IServerEntityDamageSensor#damage_multiplier)
-- [deals\_damage](../wiki/IServerEntityDamageSensor#deals_damage)
-- [on\_damage](../wiki/IServerEntityDamageSensor#on_damage)
-- [on\_damage\_sound\_event](../wiki/IServerEntityDamageSensor#on_damage_sound_event)
+- [cause](../wiki/api/IServerEntityDamageSensor.md#cause)
+- [damage\_modifier](../wiki/api/IServerEntityDamageSensor.md#damage_modifier)
+- [damage\_multiplier](../wiki/api/IServerEntityDamageSensor.md#damage_multiplier)
+- [deals\_damage](../wiki/api/IServerEntityDamageSensor.md#deals_damage)
+- [on\_damage](../wiki/api/IServerEntityDamageSensor.md#on_damage)
+- [on\_damage\_sound\_event](../wiki/api/IServerEntityDamageSensor.md#on_damage_sound_event)
 
 ## Properties
 
@@ -55,7 +55,7 @@ ___
 
 ### on\_damage
 
-• `Optional` **on\_damage**: [`IServerEntityTrigger`](../wiki/IServerEntityTrigger)
+• `Optional` **on\_damage**: [`IServerEntityTrigger`](../wiki/api/IServerEntityTrigger.md)
 
 #### Defined in
 

@@ -2,15 +2,15 @@
 
 ## Implemented by
 
-- [`ClientItemTexture`](../wiki/ClientItemTexture)
+- [`ClientItemTexture`](../wiki/api/ClientItemTexture.md)
 
 ## Table of contents
 
 ### Properties
 
-- [resource\_pack\_name](../wiki/IClientItemTexture#resource_pack_name)
-- [texture\_data](../wiki/IClientItemTexture#texture_data)
-- [texture\_name](../wiki/IClientItemTexture#texture_name)
+- [resource\_pack\_name](../wiki/api/IClientItemTexture.md#resource_pack_name)
+- [texture\_data](../wiki/api/IClientItemTexture.md#texture_data)
+- [texture\_name](../wiki/api/IClientItemTexture.md#texture_name)
 
 ## Properties
 

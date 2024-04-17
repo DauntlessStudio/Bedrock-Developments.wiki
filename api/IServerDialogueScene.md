@@ -4,18 +4,18 @@
 
 ### Properties
 
-- [buttons](../wiki/IServerDialogueScene#buttons)
-- [npc\_name](../wiki/IServerDialogueScene#npc_name)
-- [on\_close\_commands](../wiki/IServerDialogueScene#on_close_commands)
-- [on\_open\_commands](../wiki/IServerDialogueScene#on_open_commands)
-- [scene\_tag](../wiki/IServerDialogueScene#scene_tag)
-- [text](../wiki/IServerDialogueScene#text)
+- [buttons](../wiki/api/IServerDialogueScene.md#buttons)
+- [npc\_name](../wiki/api/IServerDialogueScene.md#npc_name)
+- [on\_close\_commands](../wiki/api/IServerDialogueScene.md#on_close_commands)
+- [on\_open\_commands](../wiki/api/IServerDialogueScene.md#on_open_commands)
+- [scene\_tag](../wiki/api/IServerDialogueScene.md#scene_tag)
+- [text](../wiki/api/IServerDialogueScene.md#text)
 
 ## Properties
 
 ### buttons
 
-• `Optional` **buttons**: \{ `commands?`: `string`[] ; `name`: [`RawMessage`](../wiki/RawMessage)  }[]
+• `Optional` **buttons**: \{ `commands?`: `string`[] ; `name`: [`RawMessage`](../wiki/api/RawMessage.md)  }[]
 
 #### Defined in
 
@@ -25,7 +25,7 @@ ___
 
 ### npc\_name
 
-• **npc\_name**: [`RawMessage`](../wiki/RawMessage)
+• **npc\_name**: [`RawMessage`](../wiki/api/RawMessage.md)
 
 #### Defined in
 
@@ -65,7 +65,7 @@ ___
 
 ### text
 
-• **text**: [`RawMessage`](../wiki/RawMessage)
+• **text**: [`RawMessage`](../wiki/api/RawMessage.md)
 
 #### Defined in
 

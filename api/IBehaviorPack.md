@@ -10,10 +10,10 @@
 
 ### Properties
 
-- [directory](../wiki/IBehaviorPack#directory)
-- [name](../wiki/IBehaviorPack#name)
-- [type](../wiki/IBehaviorPack#type)
-- [uuid](../wiki/IBehaviorPack#uuid)
+- [directory](../wiki/api/IBehaviorPack.md#directory)
+- [name](../wiki/api/IBehaviorPack.md#name)
+- [type](../wiki/api/IBehaviorPack.md#type)
+- [uuid](../wiki/api/IBehaviorPack.md#uuid)
 
 ## Properties
 

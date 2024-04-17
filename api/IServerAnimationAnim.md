@@ -4,10 +4,10 @@
 
 ### Properties
 
-- [anim\_time\_update](../wiki/IServerAnimationAnim#anim_time_update)
-- [animation\_length](../wiki/IServerAnimationAnim#animation_length)
-- [loop](../wiki/IServerAnimationAnim#loop)
-- [timeline](../wiki/IServerAnimationAnim#timeline)
+- [anim\_time\_update](../wiki/api/IServerAnimationAnim.md#anim_time_update)
+- [animation\_length](../wiki/api/IServerAnimationAnim.md#animation_length)
+- [loop](../wiki/api/IServerAnimationAnim.md#loop)
+- [timeline](../wiki/api/IServerAnimationAnim.md#timeline)
 
 ## Properties
 

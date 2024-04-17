@@ -4,15 +4,15 @@
 
 ### Properties
 
-- [conditions](../wiki/IServerLootTablePool#conditions)
-- [entries](../wiki/IServerLootTablePool#entries)
-- [rolls](../wiki/IServerLootTablePool#rolls)
+- [conditions](../wiki/api/IServerLootTablePool.md#conditions)
+- [entries](../wiki/api/IServerLootTablePool.md#entries)
+- [rolls](../wiki/api/IServerLootTablePool.md#rolls)
 
 ## Properties
 
 ### conditions
 
-• `Optional` **conditions**: [`IServerLootTableCondition`](../wiki/IServerLootTableCondition)[]
+• `Optional` **conditions**: [`IServerLootTableCondition`](../wiki/api/IServerLootTableCondition.md)[]
 
 #### Defined in
 
@@ -22,7 +22,7 @@ ___
 
 ### entries
 
-• **entries**: [`IServerLootTableEntry`](../wiki/IServerLootTableEntry)[]
+• **entries**: [`IServerLootTableEntry`](../wiki/api/IServerLootTableEntry.md)[]
 
 #### Defined in
 

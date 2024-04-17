@@ -8,21 +8,21 @@ A class for working with `.mcfunction` files.
 
 ### Constructors
 
-- [constructor](../wiki/MCFunction#constructor)
+- [constructor](../wiki/api/MCFunction.md#constructor)
 
 ### Properties
 
-- [files](../wiki/MCFunction#files)
+- [files](../wiki/api/MCFunction.md#files)
 
 ### Methods
 
-- [addCommand](../wiki/MCFunction#addcommand)
+- [addCommand](../wiki/api/MCFunction.md#addcommand)
 
 ## Constructors
 
 ### constructor
 
-• **new MCFunction**(`filepattern`): [`MCFunction`](../wiki/MCFunction)
+• **new MCFunction**(`filepattern`): [`MCFunction`](../wiki/api/MCFunction.md)
 
 #### Parameters
 
@@ -32,7 +32,7 @@ A class for working with `.mcfunction` files.
 
 #### Returns
 
-[`MCFunction`](../wiki/MCFunction)
+[`MCFunction`](../wiki/api/MCFunction.md)
 
 **`Remarks`**
 
@@ -46,11 +46,11 @@ Creates a list of files from the filepattern. Note that if no files match the fi
 
 ### files
 
-• **files**: [`File`](../wiki/Exports#file)[]
+• **files**: [`File`](../wiki/api/Home.md#file)[]
 
 **`Remarks`**
 
-The mcfunction files handled by this class instance, as an array of [File](../wiki/Exports#file)s.
+The mcfunction files handled by this class instance, as an array of [File](../wiki/api/Home.md#file)s.
 
 #### Defined in
 

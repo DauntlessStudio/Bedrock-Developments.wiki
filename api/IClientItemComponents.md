@@ -4,8 +4,8 @@
 
 ### Properties
 
-- [minecraft:icon](../wiki/IClientItemComponents#minecraft:icon)
-- [minecraft:render\_offsets](../wiki/IClientItemComponents#minecraft:render_offsets)
+- [minecraft:icon](../wiki/api/IClientItemComponents.md#minecraft:icon)
+- [minecraft:render\_offsets](../wiki/api/IClientItemComponents.md#minecraft:render_offsets)
 
 ## Properties
 

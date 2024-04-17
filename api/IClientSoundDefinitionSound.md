@@ -4,13 +4,13 @@
 
 ### Properties
 
-- [is3D](../wiki/IClientSoundDefinitionSound#is3d)
-- [load\_on\_low\_memory](../wiki/IClientSoundDefinitionSound#load_on_low_memory)
-- [name](../wiki/IClientSoundDefinitionSound#name)
-- [pitch](../wiki/IClientSoundDefinitionSound#pitch)
-- [stream](../wiki/IClientSoundDefinitionSound#stream)
-- [volume](../wiki/IClientSoundDefinitionSound#volume)
-- [weight](../wiki/IClientSoundDefinitionSound#weight)
+- [is3D](../wiki/api/IClientSoundDefinitionSound.md#is3d)
+- [load\_on\_low\_memory](../wiki/api/IClientSoundDefinitionSound.md#load_on_low_memory)
+- [name](../wiki/api/IClientSoundDefinitionSound.md#name)
+- [pitch](../wiki/api/IClientSoundDefinitionSound.md#pitch)
+- [stream](../wiki/api/IClientSoundDefinitionSound.md#stream)
+- [volume](../wiki/api/IClientSoundDefinitionSound.md#volume)
+- [weight](../wiki/api/IClientSoundDefinitionSound.md#weight)
 
 ## Properties
 

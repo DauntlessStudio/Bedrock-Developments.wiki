@@ -4,15 +4,15 @@
 
 ### Properties
 
-- [bones](../wiki/IClientGeometryNew#bones)
-- [cape](../wiki/IClientGeometryNew#cape)
-- [description](../wiki/IClientGeometryNew#description)
+- [bones](../wiki/api/IClientGeometryNew.md#bones)
+- [cape](../wiki/api/IClientGeometryNew.md#cape)
+- [description](../wiki/api/IClientGeometryNew.md#description)
 
 ## Properties
 
 ### bones
 
-• **bones**: [`IClientGeometryBone`](../wiki/IClientGeometryBone)[]
+• **bones**: [`IClientGeometryBone`](../wiki/api/IClientGeometryBone.md)[]
 
 #### Defined in
 
@@ -42,7 +42,7 @@ ___
 | `texture_height` | `number` |
 | `texture_width` | `number` |
 | `visible_bounds_height` | `number` |
-| `visible_bounds_offset` | [`MolangTripleArray`](../wiki/Exports#molangtriplearray) |
+| `visible_bounds_offset` | [`MolangTripleArray`](../wiki/api/Home.md#molangtriplearray) |
 | `visible_bounds_width` | `number` |
 
 #### Defined in

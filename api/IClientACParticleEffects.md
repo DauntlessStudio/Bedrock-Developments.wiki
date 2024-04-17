@@ -4,10 +4,10 @@
 
 ### Properties
 
-- [bind\_to\_actor](../wiki/IClientACParticleEffects#bind_to_actor)
-- [effect](../wiki/IClientACParticleEffects#effect)
-- [locator](../wiki/IClientACParticleEffects#locator)
-- [pre\_effect\_script](../wiki/IClientACParticleEffects#pre_effect_script)
+- [bind\_to\_actor](../wiki/api/IClientACParticleEffects.md#bind_to_actor)
+- [effect](../wiki/api/IClientACParticleEffects.md#effect)
+- [locator](../wiki/api/IClientACParticleEffects.md#locator)
+- [pre\_effect\_script](../wiki/api/IClientACParticleEffects.md#pre_effect_script)
 
 ## Properties
 

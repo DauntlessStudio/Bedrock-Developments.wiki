@@ -8,24 +8,24 @@
 
 ### Properties
 
-- [minecraft:addrider](../wiki/IServerEntityComponents#minecraft:addrider)
-- [minecraft:area\_attack](../wiki/IServerEntityComponents#minecraft:area_attack)
-- [minecraft:attack](../wiki/IServerEntityComponents#minecraft:attack)
-- [minecraft:boss](../wiki/IServerEntityComponents#minecraft:boss)
-- [minecraft:break\_blocks](../wiki/IServerEntityComponents#minecraft:break_blocks)
-- [minecraft:collision\_box](../wiki/IServerEntityComponents#minecraft:collision_box)
-- [minecraft:custom\_hit\_test](../wiki/IServerEntityComponents#minecraft:custom_hit_test)
-- [minecraft:damage\_sensor](../wiki/IServerEntityComponents#minecraft:damage_sensor)
-- [minecraft:despawn](../wiki/IServerEntityComponents#minecraft:despawn)
-- [minecraft:environment\_sensor](../wiki/IServerEntityComponents#minecraft:environment_sensor)
-- [minecraft:hurt\_on\_condition](../wiki/IServerEntityComponents#minecraft:hurt_on_condition)
-- [minecraft:instant\_despawn](../wiki/IServerEntityComponents#minecraft:instant_despawn)
-- [minecraft:interact](../wiki/IServerEntityComponents#minecraft:interact)
-- [minecraft:loot](../wiki/IServerEntityComponents#minecraft:loot)
-- [minecraft:physics](../wiki/IServerEntityComponents#minecraft:physics)
-- [minecraft:projectile](../wiki/IServerEntityComponents#minecraft:projectile)
-- [minecraft:pushable](../wiki/IServerEntityComponents#minecraft:pushable)
-- [minecraft:type\_family](../wiki/IServerEntityComponents#minecraft:type_family)
+- [minecraft:addrider](../wiki/api/IServerEntityComponents.md#minecraft:addrider)
+- [minecraft:area\_attack](../wiki/api/IServerEntityComponents.md#minecraft:area_attack)
+- [minecraft:attack](../wiki/api/IServerEntityComponents.md#minecraft:attack)
+- [minecraft:boss](../wiki/api/IServerEntityComponents.md#minecraft:boss)
+- [minecraft:break\_blocks](../wiki/api/IServerEntityComponents.md#minecraft:break_blocks)
+- [minecraft:collision\_box](../wiki/api/IServerEntityComponents.md#minecraft:collision_box)
+- [minecraft:custom\_hit\_test](../wiki/api/IServerEntityComponents.md#minecraft:custom_hit_test)
+- [minecraft:damage\_sensor](../wiki/api/IServerEntityComponents.md#minecraft:damage_sensor)
+- [minecraft:despawn](../wiki/api/IServerEntityComponents.md#minecraft:despawn)
+- [minecraft:environment\_sensor](../wiki/api/IServerEntityComponents.md#minecraft:environment_sensor)
+- [minecraft:hurt\_on\_condition](../wiki/api/IServerEntityComponents.md#minecraft:hurt_on_condition)
+- [minecraft:instant\_despawn](../wiki/api/IServerEntityComponents.md#minecraft:instant_despawn)
+- [minecraft:interact](../wiki/api/IServerEntityComponents.md#minecraft:interact)
+- [minecraft:loot](../wiki/api/IServerEntityComponents.md#minecraft:loot)
+- [minecraft:physics](../wiki/api/IServerEntityComponents.md#minecraft:physics)
+- [minecraft:projectile](../wiki/api/IServerEntityComponents.md#minecraft:projectile)
+- [minecraft:pushable](../wiki/api/IServerEntityComponents.md#minecraft:pushable)
+- [minecraft:type\_family](../wiki/api/IServerEntityComponents.md#minecraft:type_family)
 
 ## Properties
 
@@ -58,7 +58,7 @@ ___
 | `damage_cooldown?` | `number` |
 | `damage_per_tick?` | `number` |
 | `damage_range?` | `number` |
-| `entity_filter` | [`IServerEntityFilters`](../wiki/IServerEntityFilters) |
+| `entity_filter` | [`IServerEntityFilters`](../wiki/api/IServerEntityFilters.md) |
 | `play_attack_sound?` | `boolean` |
 
 #### Defined in
@@ -75,9 +75,9 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `damage` | [`Range`](../wiki/Exports#range) |
+| `damage` | [`Range`](../wiki/api/Home.md#range) |
 | `effect_duration?` | `number` |
-| `effect_name?` | [`EffectNames`](../wiki/Exports#effectnames) |
+| `effect_name?` | [`EffectNames`](../wiki/api/Home.md#effectnames) |
 
 #### Defined in
 
@@ -144,7 +144,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `hitboxes` | \{ `height`: `number` ; `pivot`: [`MolangTripleArray`](../wiki/Exports#molangtriplearray) ; `width`: `number`  }[] |
+| `hitboxes` | \{ `height`: `number` ; `pivot`: [`MolangTripleArray`](../wiki/api/Home.md#molangtriplearray) ; `width`: `number`  }[] |
 
 #### Defined in
 
@@ -160,7 +160,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `triggers` | [`IServerEntityDamageSensor`](../wiki/IServerEntityDamageSensor) \| [`IServerEntityDamageSensor`](../wiki/IServerEntityDamageSensor)[] |
+| `triggers` | [`IServerEntityDamageSensor`](../wiki/api/IServerEntityDamageSensor.md) \| [`IServerEntityDamageSensor`](../wiki/api/IServerEntityDamageSensor.md)[] |
 
 #### Defined in
 
@@ -182,7 +182,7 @@ ___
 | `despawn_from_distance.min_distance?` | `number` |
 | `despawn_from_inactivity?` | `boolean` |
 | `despawn_from_simulation_edge?` | `boolean` |
-| `filters?` | [`IServerEntityFilters`](../wiki/IServerEntityFilters) |
+| `filters?` | [`IServerEntityFilters`](../wiki/api/IServerEntityFilters.md) |
 | `min_range_inactivity_timer?` | `number` |
 | `min_range_random_chance?` | `number` |
 | `remove_child_entities?` | `boolean` |
@@ -201,7 +201,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `triggers` | [`IServerEntityTrigger`](../wiki/IServerEntityTrigger)[] |
+| `triggers` | [`IServerEntityTrigger`](../wiki/api/IServerEntityTrigger.md)[] |
 
 #### Defined in
 
@@ -217,7 +217,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `damage_conditions` | \{ `cause`: `string` ; `damage_per_tick`: `number` ; `filters`: [`IServerEntityFilters`](../wiki/IServerEntityFilters)  }[] |
+| `damage_conditions` | \{ `cause`: `string` ; `damage_per_tick`: `number` ; `filters`: [`IServerEntityFilters`](../wiki/api/IServerEntityFilters.md)  }[] |
 
 #### Defined in
 
@@ -249,9 +249,9 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `interactions` | \{ `[key: string]`: `any`; `interact_text?`: `string` ; `on_interact?`: [`IServerEntityTrigger`](../wiki/IServerEntityTrigger)  } |
+| `interactions` | \{ `[key: string]`: `any`; `interact_text?`: `string` ; `on_interact?`: [`IServerEntityTrigger`](../wiki/api/IServerEntityTrigger.md)  } |
 | `interactions.interact_text?` | `string` |
-| `interactions.on_interact?` | [`IServerEntityTrigger`](../wiki/IServerEntityTrigger) |
+| `interactions.on_interact?` | [`IServerEntityTrigger`](../wiki/api/IServerEntityTrigger.md) |
 
 #### Defined in
 
@@ -308,16 +308,16 @@ ___
 | `anchor` | `number` |
 | `gravity` | `number` |
 | `hit_sound?` | `string` |
-| `offset` | [`MolangTripleArray`](../wiki/Exports#molangtriplearray) |
-| `on_hit?` | \{ `arrow_effect?`: \{ `apply_effect_to_blocking_targets?`: `boolean`  } ; `definition_event?`: \{ `event_trigger`: \{ `event`: `string` ; `target`: [`ServerEntityTarget`](../wiki/Exports#serverentitytarget)  }  } ; `impact_damage?`: \{ `damage?`: [`Range`](../wiki/Exports#range) ; `destroy_on_hit?`: `boolean` ; `knockback?`: `boolean` ; `semi_random_diff_damage?`: `boolean`  } ; `stick_in_ground?`: \{ `shake_time?`: `number`  }  } |
+| `offset` | [`MolangTripleArray`](../wiki/api/Home.md#molangtriplearray) |
+| `on_hit?` | \{ `arrow_effect?`: \{ `apply_effect_to_blocking_targets?`: `boolean`  } ; `definition_event?`: \{ `event_trigger`: \{ `event`: `string` ; `target`: [`ServerEntityTarget`](../wiki/api/Home.md#serverentitytarget)  }  } ; `impact_damage?`: \{ `damage?`: [`Range`](../wiki/api/Home.md#range) ; `destroy_on_hit?`: `boolean` ; `knockback?`: `boolean` ; `semi_random_diff_damage?`: `boolean`  } ; `stick_in_ground?`: \{ `shake_time?`: `number`  }  } |
 | `on_hit.arrow_effect?` | \{ `apply_effect_to_blocking_targets?`: `boolean`  } |
 | `on_hit.arrow_effect.apply_effect_to_blocking_targets?` | `boolean` |
-| `on_hit.definition_event?` | \{ `event_trigger`: \{ `event`: `string` ; `target`: [`ServerEntityTarget`](../wiki/Exports#serverentitytarget)  }  } |
-| `on_hit.definition_event.event_trigger` | \{ `event`: `string` ; `target`: [`ServerEntityTarget`](../wiki/Exports#serverentitytarget)  } |
+| `on_hit.definition_event?` | \{ `event_trigger`: \{ `event`: `string` ; `target`: [`ServerEntityTarget`](../wiki/api/Home.md#serverentitytarget)  }  } |
+| `on_hit.definition_event.event_trigger` | \{ `event`: `string` ; `target`: [`ServerEntityTarget`](../wiki/api/Home.md#serverentitytarget)  } |
 | `on_hit.definition_event.event_trigger.event` | `string` |
-| `on_hit.definition_event.event_trigger.target` | [`ServerEntityTarget`](../wiki/Exports#serverentitytarget) |
-| `on_hit.impact_damage?` | \{ `damage?`: [`Range`](../wiki/Exports#range) ; `destroy_on_hit?`: `boolean` ; `knockback?`: `boolean` ; `semi_random_diff_damage?`: `boolean`  } |
-| `on_hit.impact_damage.damage?` | [`Range`](../wiki/Exports#range) |
+| `on_hit.definition_event.event_trigger.target` | [`ServerEntityTarget`](../wiki/api/Home.md#serverentitytarget) |
+| `on_hit.impact_damage?` | \{ `damage?`: [`Range`](../wiki/api/Home.md#range) ; `destroy_on_hit?`: `boolean` ; `knockback?`: `boolean` ; `semi_random_diff_damage?`: `boolean`  } |
+| `on_hit.impact_damage.damage?` | [`Range`](../wiki/api/Home.md#range) |
 | `on_hit.impact_damage.destroy_on_hit?` | `boolean` |
 | `on_hit.impact_damage.knockback?` | `boolean` |
 | `on_hit.impact_damage.semi_random_diff_damage?` | `boolean` |

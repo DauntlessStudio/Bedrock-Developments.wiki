@@ -4,10 +4,10 @@
 
 ### Properties
 
-- [animations](../wiki/IServerACState#animations)
-- [on\_entry](../wiki/IServerACState#on_entry)
-- [on\_exit](../wiki/IServerACState#on_exit)
-- [transitions](../wiki/IServerACState#transitions)
+- [animations](../wiki/api/IServerACState.md#animations)
+- [on\_entry](../wiki/api/IServerACState.md#on_entry)
+- [on\_exit](../wiki/api/IServerACState.md#on_exit)
+- [transitions](../wiki/api/IServerACState.md#transitions)
 
 ## Properties
 

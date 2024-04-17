@@ -4,11 +4,11 @@
 
 ### Properties
 
-- [carried\_textures](../wiki/IClientBlocksEntry#carried_textures)
-- [isotropic](../wiki/IClientBlocksEntry#isotropic)
-- [sound](../wiki/IClientBlocksEntry#sound)
-- [sounds](../wiki/IClientBlocksEntry#sounds)
-- [textures](../wiki/IClientBlocksEntry#textures)
+- [carried\_textures](../wiki/api/IClientBlocksEntry.md#carried_textures)
+- [isotropic](../wiki/api/IClientBlocksEntry.md#isotropic)
+- [sound](../wiki/api/IClientBlocksEntry.md#sound)
+- [sounds](../wiki/api/IClientBlocksEntry.md#sounds)
+- [textures](../wiki/api/IClientBlocksEntry.md#textures)
 
 ## Properties
 

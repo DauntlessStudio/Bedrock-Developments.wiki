@@ -4,12 +4,12 @@
 
 ### Properties
 
-- [identifier](../wiki/IServerBlockDescription#identifier)
-- [is\_experimental](../wiki/IServerBlockDescription#is_experimental)
-- [menu\_category](../wiki/IServerBlockDescription#menu_category)
-- [register\_to\_creative\_menu](../wiki/IServerBlockDescription#register_to_creative_menu)
-- [states](../wiki/IServerBlockDescription#states)
-- [traits](../wiki/IServerBlockDescription#traits)
+- [identifier](../wiki/api/IServerBlockDescription.md#identifier)
+- [is\_experimental](../wiki/api/IServerBlockDescription.md#is_experimental)
+- [menu\_category](../wiki/api/IServerBlockDescription.md#menu_category)
+- [register\_to\_creative\_menu](../wiki/api/IServerBlockDescription.md#register_to_creative_menu)
+- [states](../wiki/api/IServerBlockDescription.md#states)
+- [traits](../wiki/api/IServerBlockDescription.md#traits)
 
 ## Properties
 

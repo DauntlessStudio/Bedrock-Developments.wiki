@@ -4,7 +4,7 @@
 
 ### Properties
 
-- [effect](../wiki/IClientACSoundEffects#effect)
+- [effect](../wiki/api/IClientACSoundEffects.md#effect)
 
 ## Properties
 

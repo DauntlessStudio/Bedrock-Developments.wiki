@@ -2,14 +2,14 @@
 
 ## Implemented by
 
-- [`ServerEntity`](../wiki/ServerEntity)
+- [`ServerEntity`](../wiki/api/ServerEntity.md)
 
 ## Table of contents
 
 ### Properties
 
-- [format\_version](../wiki/IServerEntity#format_version)
-- [minecraft:entity](../wiki/IServerEntity#minecraft:entity)
+- [format\_version](../wiki/api/IServerEntity.md#format_version)
+- [minecraft:entity](../wiki/api/IServerEntity.md#minecraft:entity)
 
 ## Properties
 
@@ -31,10 +31,10 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `component_groups?` | [`IServerEntityComponentGroups`](../wiki/IServerEntityComponentGroups) |
-| `components` | [`IServerEntityComponents`](../wiki/IServerEntityComponents) |
-| `description` | [`IServerEntityDescription`](../wiki/IServerEntityDescription) |
-| `events` | [`IServerEntityEvents`](../wiki/IServerEntityEvents) |
+| `component_groups?` | [`IServerEntityComponentGroups`](../wiki/api/IServerEntityComponentGroups.md) |
+| `components` | [`IServerEntityComponents`](../wiki/api/IServerEntityComponents.md) |
+| `description` | [`IServerEntityDescription`](../wiki/api/IServerEntityDescription.md) |
+| `events` | [`IServerEntityEvents`](../wiki/api/IServerEntityEvents.md) |
 
 #### Defined in
 

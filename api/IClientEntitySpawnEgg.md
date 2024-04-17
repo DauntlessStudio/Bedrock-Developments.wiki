@@ -4,10 +4,10 @@
 
 ### Properties
 
-- [base\_color](../wiki/IClientEntitySpawnEgg#base_color)
-- [overlay\_color](../wiki/IClientEntitySpawnEgg#overlay_color)
-- [texture](../wiki/IClientEntitySpawnEgg#texture)
-- [texture\_index](../wiki/IClientEntitySpawnEgg#texture_index)
+- [base\_color](../wiki/api/IClientEntitySpawnEgg.md#base_color)
+- [overlay\_color](../wiki/api/IClientEntitySpawnEgg.md#overlay_color)
+- [texture](../wiki/api/IClientEntitySpawnEgg.md#texture)
+- [texture\_index](../wiki/api/IClientEntitySpawnEgg.md#texture_index)
 
 ## Properties
 

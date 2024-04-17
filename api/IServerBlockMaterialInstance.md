@@ -4,10 +4,10 @@
 
 ### Properties
 
-- [ambient\_occlusion](../wiki/IServerBlockMaterialInstance#ambient_occlusion)
-- [face\_dimming](../wiki/IServerBlockMaterialInstance#face_dimming)
-- [render\_method](../wiki/IServerBlockMaterialInstance#render_method)
-- [texture](../wiki/IServerBlockMaterialInstance#texture)
+- [ambient\_occlusion](../wiki/api/IServerBlockMaterialInstance.md#ambient_occlusion)
+- [face\_dimming](../wiki/api/IServerBlockMaterialInstance.md#face_dimming)
+- [render\_method](../wiki/api/IServerBlockMaterialInstance.md#render_method)
+- [texture](../wiki/api/IServerBlockMaterialInstance.md#texture)
 
 ## Properties
 

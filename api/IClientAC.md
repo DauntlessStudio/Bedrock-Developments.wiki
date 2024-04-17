@@ -4,8 +4,8 @@
 
 ### Properties
 
-- [initial\_state](../wiki/IClientAC#initial_state)
-- [states](../wiki/IClientAC#states)
+- [initial\_state](../wiki/api/IClientAC.md#initial_state)
+- [states](../wiki/api/IClientAC.md#states)
 
 ## Properties
 
@@ -25,7 +25,7 @@ ___
 
 #### Index signature
 
-▪ [key: `string`]: [`IClientACState`](../wiki/IClientACState)
+▪ [key: `string`]: [`IClientACState`](../wiki/api/IClientACState.md)
 
 #### Defined in
 

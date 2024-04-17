@@ -4,11 +4,11 @@
 
 ### Properties
 
-- [domain](../wiki/IServerEntityFilters#domain)
-- [operator](../wiki/IServerEntityFilters#operator)
-- [subject](../wiki/IServerEntityFilters#subject)
-- [test](../wiki/IServerEntityFilters#test)
-- [value](../wiki/IServerEntityFilters#value)
+- [domain](../wiki/api/IServerEntityFilters.md#domain)
+- [operator](../wiki/api/IServerEntityFilters.md#operator)
+- [subject](../wiki/api/IServerEntityFilters.md#subject)
+- [test](../wiki/api/IServerEntityFilters.md#test)
+- [value](../wiki/api/IServerEntityFilters.md#value)
 
 ## Properties
 
@@ -34,7 +34,7 @@ ___
 
 ### subject
 
-• `Optional` **subject**: [`ServerEntityTarget`](../wiki/Exports#serverentitytarget)
+• `Optional` **subject**: [`ServerEntityTarget`](../wiki/api/Home.md#serverentitytarget)
 
 #### Defined in
 

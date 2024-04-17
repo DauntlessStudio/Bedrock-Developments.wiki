@@ -6,66 +6,66 @@ The parent class for all Minecraft data types, i.e. MinecraftServerClient.
 
 ## Hierarchy
 
-- [`MinecraftDataType`](../wiki/MinecraftDataType)
+- [`MinecraftDataType`](../wiki/api/MinecraftDataType.md)
 
   ↳ **`ServerDialogue`**
 
 ## Implements
 
-- [`IServerDialogue`](../wiki/IServerDialogue)
+- [`IServerDialogue`](../wiki/api/IServerDialogue.md)
 
 ## Table of contents
 
 ### Constructors
 
-- [constructor](../wiki/ServerDialogue#constructor)
+- [constructor](../wiki/api/ServerDialogue.md#constructor)
 
 ### Properties
 
-- [filePath](../wiki/ServerDialogue#filepath)
-- [format\_version](../wiki/ServerDialogue#format_version)
-- [minecraft:npc\_dialogue](../wiki/ServerDialogue#minecraft:npc_dialogue)
+- [filePath](../wiki/api/ServerDialogue.md#filepath)
+- [format\_version](../wiki/api/ServerDialogue.md#format_version)
+- [minecraft:npc\_dialogue](../wiki/api/ServerDialogue.md#minecraft:npc_dialogue)
 
 ### Accessors
 
-- [DirectoryPath](../wiki/ServerDialogue#directorypath)
+- [DirectoryPath](../wiki/api/ServerDialogue.md#directorypath)
 
 ### Methods
 
-- [addButtonToAllScenes](../wiki/ServerDialogue#addbuttontoallscenes)
-- [addScene](../wiki/ServerDialogue#addscene)
-- [addToAllButtonCommands](../wiki/ServerDialogue#addtoallbuttoncommands)
-- [addToAllCloseCommands](../wiki/ServerDialogue#addtoallclosecommands)
-- [addToAllOpenCommands](../wiki/ServerDialogue#addtoallopencommands)
-- [replacer](../wiki/ServerDialogue#replacer)
-- [serialize](../wiki/ServerDialogue#serialize)
-- [toFile](../wiki/ServerDialogue#tofile)
-- [createFilePath](../wiki/ServerDialogue#createfilepath)
-- [createFromTemplate](../wiki/ServerDialogue#createfromtemplate)
-- [deserialize](../wiki/ServerDialogue#deserialize)
-- [fromFile](../wiki/ServerDialogue#fromfile)
-- [fromPathOrTemplate](../wiki/ServerDialogue#frompathortemplate)
+- [addButtonToAllScenes](../wiki/api/ServerDialogue.md#addbuttontoallscenes)
+- [addScene](../wiki/api/ServerDialogue.md#addscene)
+- [addToAllButtonCommands](../wiki/api/ServerDialogue.md#addtoallbuttoncommands)
+- [addToAllCloseCommands](../wiki/api/ServerDialogue.md#addtoallclosecommands)
+- [addToAllOpenCommands](../wiki/api/ServerDialogue.md#addtoallopencommands)
+- [replacer](../wiki/api/ServerDialogue.md#replacer)
+- [serialize](../wiki/api/ServerDialogue.md#serialize)
+- [toFile](../wiki/api/ServerDialogue.md#tofile)
+- [createFilePath](../wiki/api/ServerDialogue.md#createfilepath)
+- [createFromTemplate](../wiki/api/ServerDialogue.md#createfromtemplate)
+- [deserialize](../wiki/api/ServerDialogue.md#deserialize)
+- [fromFile](../wiki/api/ServerDialogue.md#fromfile)
+- [fromPathOrTemplate](../wiki/api/ServerDialogue.md#frompathortemplate)
 
 ## Constructors
 
 ### constructor
 
-• **new ServerDialogue**(`filepath`, `template`): [`ServerDialogue`](../wiki/ServerDialogue)
+• **new ServerDialogue**(`filepath`, `template`): [`ServerDialogue`](../wiki/api/ServerDialogue.md)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `filepath` | `string` |
-| `template` | [`IServerDialogue`](../wiki/IServerDialogue) |
+| `template` | [`IServerDialogue`](../wiki/api/IServerDialogue.md) |
 
 #### Returns
 
-[`ServerDialogue`](../wiki/ServerDialogue)
+[`ServerDialogue`](../wiki/api/ServerDialogue.md)
 
 #### Overrides
 
-[MinecraftDataType](../wiki/MinecraftDataType).[constructor](../wiki/MinecraftDataType#constructor)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[constructor](../wiki/api/MinecraftDataType.md#constructor)
 
 #### Defined in
 
@@ -79,7 +79,7 @@ The parent class for all Minecraft data types, i.e. MinecraftServerClient.
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/MinecraftDataType).[filePath](../wiki/MinecraftDataType#filepath)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[filePath](../wiki/api/MinecraftDataType.md#filepath)
 
 #### Defined in
 
@@ -93,7 +93,7 @@ ___
 
 #### Implementation of
 
-[IServerDialogue](../wiki/IServerDialogue).[format_version](../wiki/IServerDialogue#format_version)
+[IServerDialogue](../wiki/api/IServerDialogue.md).[format_version](../wiki/api/IServerDialogue.md#format_version)
 
 #### Defined in
 
@@ -109,11 +109,11 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `scenes` | [`IServerDialogueScene`](../wiki/IServerDialogueScene)[] |
+| `scenes` | [`IServerDialogueScene`](../wiki/api/IServerDialogueScene.md)[] |
 
 #### Implementation of
 
-[IServerDialogue](../wiki/IServerDialogue).[minecraft:npc_dialogue](../wiki/IServerDialogue#minecraft:npc_dialogue)
+[IServerDialogue](../wiki/api/IServerDialogue.md).[minecraft:npc_dialogue](../wiki/api/IServerDialogue.md#minecraft:npc_dialogue)
 
 #### Defined in
 
@@ -153,7 +153,7 @@ MinecraftDataType.DirectoryPath
 | :------ | :------ |
 | `button` | `Object` |
 | `button.commands` | `string`[] |
-| `button.name` | [`RawMessage`](../wiki/RawMessage) |
+| `button.name` | [`RawMessage`](../wiki/api/RawMessage.md) |
 
 #### Returns
 
@@ -173,7 +173,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `scene` | [`IServerDialogueScene`](../wiki/IServerDialogueScene) |
+| `scene` | [`IServerDialogueScene`](../wiki/api/IServerDialogueScene.md) |
 
 #### Returns
 
@@ -262,7 +262,7 @@ ___
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/MinecraftDataType).[replacer](../wiki/MinecraftDataType#replacer)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[replacer](../wiki/api/MinecraftDataType.md#replacer)
 
 #### Defined in
 
@@ -286,7 +286,7 @@ Serializes this object to a string.
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/MinecraftDataType).[serialize](../wiki/MinecraftDataType#serialize)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[serialize](../wiki/api/MinecraftDataType.md#serialize)
 
 #### Defined in
 
@@ -296,7 +296,7 @@ ___
 
 ### toFile
 
-▸ **toFile**(`handleExisting?`): [`File`](../wiki/Exports#file)
+▸ **toFile**(`handleExisting?`): [`File`](../wiki/api/Home.md#file)
 
 #### Parameters
 
@@ -306,17 +306,17 @@ ___
 
 #### Returns
 
-[`File`](../wiki/Exports#file)
+[`File`](../wiki/api/Home.md#file)
 
-A [File](../wiki/Exports#file) object with this MinecraftDataType's filepath, and this object serialized as the file contents.
+A [File](../wiki/api/Home.md#file) object with this MinecraftDataType's filepath, and this object serialized as the file contents.
 
 **`Remarks`**
 
-Creates a [File](../wiki/Exports#file) object from this MinecraftDataType.
+Creates a [File](../wiki/api/Home.md#file) object from this MinecraftDataType.
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/MinecraftDataType).[toFile](../wiki/MinecraftDataType#tofile)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[toFile](../wiki/api/MinecraftDataType.md#tofile)
 
 #### Defined in
 
@@ -332,7 +332,7 @@ ___
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `nameData` | [`NameData`](../wiki/NameData) | The namedata to use when creating the filepath. |
+| `nameData` | [`NameData`](../wiki/api/NameData.md) | The namedata to use when creating the filepath. |
 
 #### Returns
 
@@ -342,11 +342,11 @@ The filepath as a string.
 
 **`Remarks`**
 
-Creates a filepath for this object type from a [NameData](../wiki/NameData).
+Creates a filepath for this object type from a [NameData](../wiki/api/NameData.md).
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/MinecraftDataType).[createFilePath](../wiki/MinecraftDataType#createfilepath)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[createFilePath](../wiki/api/MinecraftDataType.md#createfilepath)
 
 #### Defined in
 
@@ -356,27 +356,27 @@ ___
 
 ### createFromTemplate
 
-▸ **createFromTemplate**(`nameData`): [`ServerDialogue`](../wiki/ServerDialogue)
+▸ **createFromTemplate**(`nameData`): [`ServerDialogue`](../wiki/api/ServerDialogue.md)
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `nameData` | [`NameData`](../wiki/NameData) | The namedata to use for identifiers and the filepath. |
+| `nameData` | [`NameData`](../wiki/api/NameData.md) | The namedata to use for identifiers and the filepath. |
 
 #### Returns
 
-[`ServerDialogue`](../wiki/ServerDialogue)
+[`ServerDialogue`](../wiki/api/ServerDialogue.md)
 
 An instance of this data type.
 
 **`Remarks`**
 
-Creates a new instance of the data type using reasonable defaults from a [NameData](../wiki/NameData).
+Creates a new instance of the data type using reasonable defaults from a [NameData](../wiki/api/NameData.md).
 
 #### Overrides
 
-[MinecraftDataType](../wiki/MinecraftDataType).[createFromTemplate](../wiki/MinecraftDataType#createfromtemplate)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[createFromTemplate](../wiki/api/MinecraftDataType.md#createfromtemplate)
 
 #### Defined in
 
@@ -399,7 +399,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `create` | (`filePath`: `string`, `template`: `any`) => `T` | The child of MinecraftDataType to create. |
-| `filepath` | `string` | The filepath the MinecraftDataType can be written to with [toFile](../wiki/MinecraftDataType#tofile). |
+| `filepath` | `string` | The filepath the MinecraftDataType can be written to with [toFile](../wiki/api/MinecraftDataType.md#tofile). |
 | `json` | `string` | The source string this should be deserialized from. |
 
 #### Returns
@@ -410,11 +410,11 @@ An instance of the MinecraftDataType child provided.
 
 **`Remarks`**
 
-Creates an instace of a MinecraftDataType child from a source string, used in [fromFile](../wiki/MinecraftDataType#fromfile).
+Creates an instace of a MinecraftDataType child from a source string, used in [fromFile](../wiki/api/MinecraftDataType.md#fromfile).
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/MinecraftDataType).[deserialize](../wiki/MinecraftDataType#deserialize)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[deserialize](../wiki/api/MinecraftDataType.md#deserialize)
 
 #### Defined in
 
@@ -437,7 +437,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `create` | (`filePath`: `string`, `template`: `any`) => `T` | The child of MinecraftDataType to create. |
-| `file` | [`File`](../wiki/Exports#file) | The [File](../wiki/Exports#file) object used to deserialize into this object. |
+| `file` | [`File`](../wiki/api/Home.md#file) | The [File](../wiki/api/Home.md#file) object used to deserialize into this object. |
 
 #### Returns
 
@@ -447,11 +447,11 @@ An instance of the MinecraftDataType child provided.
 
 **`Remarks`**
 
-Crates an instance of a MinecraftDataTypeChild from a [File](../wiki/Exports#file).
+Crates an instance of a MinecraftDataTypeChild from a [File](../wiki/api/Home.md#file).
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/MinecraftDataType).[fromFile](../wiki/MinecraftDataType#fromfile)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[fromFile](../wiki/api/MinecraftDataType.md#fromfile)
 
 #### Defined in
 
@@ -480,7 +480,7 @@ ___
 
 `T`
 
-The deserialized file as a child of MinecraftDataType, or this object's [createFromTemplate](../wiki/MinecraftDataType#createfromtemplate) default if the file doesn't exist.
+The deserialized file as a child of MinecraftDataType, or this object's [createFromTemplate](../wiki/api/MinecraftDataType.md#createfromtemplate) default if the file doesn't exist.
 
 **`Remarks`**
 
@@ -488,7 +488,7 @@ Creates a MinecraftDataType object from a filepath, or a template if that filepa
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/MinecraftDataType).[fromPathOrTemplate](../wiki/MinecraftDataType#frompathortemplate)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[fromPathOrTemplate](../wiki/api/MinecraftDataType.md#frompathortemplate)
 
 #### Defined in
 

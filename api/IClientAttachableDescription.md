@@ -2,7 +2,7 @@
 
 ## Hierarchy
 
-- [`IClientEntityDescription`](../wiki/IClientEntityDescription)
+- [`IClientEntityDescription`](../wiki/api/IClientEntityDescription.md)
 
   ↳ **`IClientAttachableDescription`**
 
@@ -10,23 +10,23 @@
 
 ### Properties
 
-- [animation\_controllers](../wiki/IClientAttachableDescription#animation_controllers)
-- [animations](../wiki/IClientAttachableDescription#animations)
-- [enable\_attachables](../wiki/IClientAttachableDescription#enable_attachables)
-- [geometry](../wiki/IClientAttachableDescription#geometry)
-- [held\_item\_ignores\_lightning](../wiki/IClientAttachableDescription#held_item_ignores_lightning)
-- [hide\_armor](../wiki/IClientAttachableDescription#hide_armor)
-- [identifier](../wiki/IClientAttachableDescription#identifier)
-- [item](../wiki/IClientAttachableDescription#item)
-- [materials](../wiki/IClientAttachableDescription#materials)
-- [min\_engine\_version](../wiki/IClientAttachableDescription#min_engine_version)
-- [particle\_effects](../wiki/IClientAttachableDescription#particle_effects)
-- [particle\_emitters](../wiki/IClientAttachableDescription#particle_emitters)
-- [render\_controllers](../wiki/IClientAttachableDescription#render_controllers)
-- [scripts](../wiki/IClientAttachableDescription#scripts)
-- [sound\_effects](../wiki/IClientAttachableDescription#sound_effects)
-- [spawn\_egg](../wiki/IClientAttachableDescription#spawn_egg)
-- [textures](../wiki/IClientAttachableDescription#textures)
+- [animation\_controllers](../wiki/api/IClientAttachableDescription.md#animation_controllers)
+- [animations](../wiki/api/IClientAttachableDescription.md#animations)
+- [enable\_attachables](../wiki/api/IClientAttachableDescription.md#enable_attachables)
+- [geometry](../wiki/api/IClientAttachableDescription.md#geometry)
+- [held\_item\_ignores\_lightning](../wiki/api/IClientAttachableDescription.md#held_item_ignores_lightning)
+- [hide\_armor](../wiki/api/IClientAttachableDescription.md#hide_armor)
+- [identifier](../wiki/api/IClientAttachableDescription.md#identifier)
+- [item](../wiki/api/IClientAttachableDescription.md#item)
+- [materials](../wiki/api/IClientAttachableDescription.md#materials)
+- [min\_engine\_version](../wiki/api/IClientAttachableDescription.md#min_engine_version)
+- [particle\_effects](../wiki/api/IClientAttachableDescription.md#particle_effects)
+- [particle\_emitters](../wiki/api/IClientAttachableDescription.md#particle_emitters)
+- [render\_controllers](../wiki/api/IClientAttachableDescription.md#render_controllers)
+- [scripts](../wiki/api/IClientAttachableDescription.md#scripts)
+- [sound\_effects](../wiki/api/IClientAttachableDescription.md#sound_effects)
+- [spawn\_egg](../wiki/api/IClientAttachableDescription.md#spawn_egg)
+- [textures](../wiki/api/IClientAttachableDescription.md#textures)
 
 ## Properties
 
@@ -36,7 +36,7 @@
 
 #### Inherited from
 
-[IClientEntityDescription](../wiki/IClientEntityDescription).[animation_controllers](../wiki/IClientEntityDescription#animation_controllers)
+[IClientEntityDescription](../wiki/api/IClientEntityDescription.md).[animation_controllers](../wiki/api/IClientEntityDescription.md#animation_controllers)
 
 #### Defined in
 
@@ -50,7 +50,7 @@ ___
 
 #### Inherited from
 
-[IClientEntityDescription](../wiki/IClientEntityDescription).[animations](../wiki/IClientEntityDescription#animations)
+[IClientEntityDescription](../wiki/api/IClientEntityDescription.md).[animations](../wiki/api/IClientEntityDescription.md#animations)
 
 #### Defined in
 
@@ -64,7 +64,7 @@ ___
 
 #### Inherited from
 
-[IClientEntityDescription](../wiki/IClientEntityDescription).[enable_attachables](../wiki/IClientEntityDescription#enable_attachables)
+[IClientEntityDescription](../wiki/api/IClientEntityDescription.md).[enable_attachables](../wiki/api/IClientEntityDescription.md#enable_attachables)
 
 #### Defined in
 
@@ -78,7 +78,7 @@ ___
 
 #### Inherited from
 
-[IClientEntityDescription](../wiki/IClientEntityDescription).[geometry](../wiki/IClientEntityDescription#geometry)
+[IClientEntityDescription](../wiki/api/IClientEntityDescription.md).[geometry](../wiki/api/IClientEntityDescription.md#geometry)
 
 #### Defined in
 
@@ -92,7 +92,7 @@ ___
 
 #### Inherited from
 
-[IClientEntityDescription](../wiki/IClientEntityDescription).[held_item_ignores_lightning](../wiki/IClientEntityDescription#held_item_ignores_lightning)
+[IClientEntityDescription](../wiki/api/IClientEntityDescription.md).[held_item_ignores_lightning](../wiki/api/IClientEntityDescription.md#held_item_ignores_lightning)
 
 #### Defined in
 
@@ -106,7 +106,7 @@ ___
 
 #### Inherited from
 
-[IClientEntityDescription](../wiki/IClientEntityDescription).[hide_armor](../wiki/IClientEntityDescription#hide_armor)
+[IClientEntityDescription](../wiki/api/IClientEntityDescription.md).[hide_armor](../wiki/api/IClientEntityDescription.md#hide_armor)
 
 #### Defined in
 
@@ -120,7 +120,7 @@ ___
 
 #### Inherited from
 
-[IClientEntityDescription](../wiki/IClientEntityDescription).[identifier](../wiki/IClientEntityDescription#identifier)
+[IClientEntityDescription](../wiki/api/IClientEntityDescription.md).[identifier](../wiki/api/IClientEntityDescription.md#identifier)
 
 #### Defined in
 
@@ -134,7 +134,7 @@ ___
 
 #### Index signature
 
-▪ [key: [`Identifier`](../wiki/Exports#identifier)]: `string`
+▪ [key: [`Identifier`](../wiki/api/Home.md#identifier)]: `string`
 
 #### Defined in
 
@@ -148,7 +148,7 @@ ___
 
 #### Inherited from
 
-[IClientEntityDescription](../wiki/IClientEntityDescription).[materials](../wiki/IClientEntityDescription#materials)
+[IClientEntityDescription](../wiki/api/IClientEntityDescription.md).[materials](../wiki/api/IClientEntityDescription.md#materials)
 
 #### Defined in
 
@@ -162,7 +162,7 @@ ___
 
 #### Inherited from
 
-[IClientEntityDescription](../wiki/IClientEntityDescription).[min_engine_version](../wiki/IClientEntityDescription#min_engine_version)
+[IClientEntityDescription](../wiki/api/IClientEntityDescription.md).[min_engine_version](../wiki/api/IClientEntityDescription.md#min_engine_version)
 
 #### Defined in
 
@@ -176,7 +176,7 @@ ___
 
 #### Inherited from
 
-[IClientEntityDescription](../wiki/IClientEntityDescription).[particle_effects](../wiki/IClientEntityDescription#particle_effects)
+[IClientEntityDescription](../wiki/api/IClientEntityDescription.md).[particle_effects](../wiki/api/IClientEntityDescription.md#particle_effects)
 
 #### Defined in
 
@@ -190,7 +190,7 @@ ___
 
 #### Inherited from
 
-[IClientEntityDescription](../wiki/IClientEntityDescription).[particle_emitters](../wiki/IClientEntityDescription#particle_emitters)
+[IClientEntityDescription](../wiki/api/IClientEntityDescription.md).[particle_emitters](../wiki/api/IClientEntityDescription.md#particle_emitters)
 
 #### Defined in
 
@@ -200,11 +200,11 @@ ___
 
 ### render\_controllers
 
-• `Optional` **render\_controllers**: [`MolangOption`](../wiki/Exports#molangoption)[]
+• `Optional` **render\_controllers**: [`MolangOption`](../wiki/api/Home.md#molangoption)[]
 
 #### Inherited from
 
-[IClientEntityDescription](../wiki/IClientEntityDescription).[render_controllers](../wiki/IClientEntityDescription#render_controllers)
+[IClientEntityDescription](../wiki/api/IClientEntityDescription.md).[render_controllers](../wiki/api/IClientEntityDescription.md#render_controllers)
 
 #### Defined in
 
@@ -214,11 +214,11 @@ ___
 
 ### scripts
 
-• `Optional` **scripts**: [`IClientEntityScripts`](../wiki/IClientEntityScripts)
+• `Optional` **scripts**: [`IClientEntityScripts`](../wiki/api/IClientEntityScripts.md)
 
 #### Inherited from
 
-[IClientEntityDescription](../wiki/IClientEntityDescription).[scripts](../wiki/IClientEntityDescription#scripts)
+[IClientEntityDescription](../wiki/api/IClientEntityDescription.md).[scripts](../wiki/api/IClientEntityDescription.md#scripts)
 
 #### Defined in
 
@@ -232,7 +232,7 @@ ___
 
 #### Inherited from
 
-[IClientEntityDescription](../wiki/IClientEntityDescription).[sound_effects](../wiki/IClientEntityDescription#sound_effects)
+[IClientEntityDescription](../wiki/api/IClientEntityDescription.md).[sound_effects](../wiki/api/IClientEntityDescription.md#sound_effects)
 
 #### Defined in
 
@@ -242,11 +242,11 @@ ___
 
 ### spawn\_egg
 
-• `Optional` **spawn\_egg**: [`IClientEntitySpawnEgg`](../wiki/IClientEntitySpawnEgg)
+• `Optional` **spawn\_egg**: [`IClientEntitySpawnEgg`](../wiki/api/IClientEntitySpawnEgg.md)
 
 #### Inherited from
 
-[IClientEntityDescription](../wiki/IClientEntityDescription).[spawn_egg](../wiki/IClientEntityDescription#spawn_egg)
+[IClientEntityDescription](../wiki/api/IClientEntityDescription.md).[spawn_egg](../wiki/api/IClientEntityDescription.md#spawn_egg)
 
 #### Defined in
 
@@ -260,7 +260,7 @@ ___
 
 #### Inherited from
 
-[IClientEntityDescription](../wiki/IClientEntityDescription).[textures](../wiki/IClientEntityDescription#textures)
+[IClientEntityDescription](../wiki/api/IClientEntityDescription.md).[textures](../wiki/api/IClientEntityDescription.md#textures)
 
 #### Defined in
 

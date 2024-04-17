@@ -4,14 +4,14 @@
 
 ### Properties
 
-- [inflate](../wiki/IClientGeometryCube#inflate)
-- [mirror](../wiki/IClientGeometryCube#mirror)
-- [origin](../wiki/IClientGeometryCube#origin)
-- [pivot](../wiki/IClientGeometryCube#pivot)
-- [reset](../wiki/IClientGeometryCube#reset)
-- [rotation](../wiki/IClientGeometryCube#rotation)
-- [size](../wiki/IClientGeometryCube#size)
-- [uv](../wiki/IClientGeometryCube#uv)
+- [inflate](../wiki/api/IClientGeometryCube.md#inflate)
+- [mirror](../wiki/api/IClientGeometryCube.md#mirror)
+- [origin](../wiki/api/IClientGeometryCube.md#origin)
+- [pivot](../wiki/api/IClientGeometryCube.md#pivot)
+- [reset](../wiki/api/IClientGeometryCube.md#reset)
+- [rotation](../wiki/api/IClientGeometryCube.md#rotation)
+- [size](../wiki/api/IClientGeometryCube.md#size)
+- [uv](../wiki/api/IClientGeometryCube.md#uv)
 
 ## Properties
 
@@ -37,7 +37,7 @@ ___
 
 ### origin
 
-• `Optional` **origin**: [`MolangTripleArray`](../wiki/Exports#molangtriplearray)
+• `Optional` **origin**: [`MolangTripleArray`](../wiki/api/Home.md#molangtriplearray)
 
 #### Defined in
 
@@ -47,7 +47,7 @@ ___
 
 ### pivot
 
-• `Optional` **pivot**: [`MolangTripleArray`](../wiki/Exports#molangtriplearray)
+• `Optional` **pivot**: [`MolangTripleArray`](../wiki/api/Home.md#molangtriplearray)
 
 #### Defined in
 
@@ -67,7 +67,7 @@ ___
 
 ### rotation
 
-• `Optional` **rotation**: [`MolangTripleArray`](../wiki/Exports#molangtriplearray)
+• `Optional` **rotation**: [`MolangTripleArray`](../wiki/api/Home.md#molangtriplearray)
 
 #### Defined in
 
@@ -77,7 +77,7 @@ ___
 
 ### size
 
-• `Optional` **size**: [`MolangTripleArray`](../wiki/Exports#molangtriplearray)
+• `Optional` **size**: [`MolangTripleArray`](../wiki/api/Home.md#molangtriplearray)
 
 #### Defined in
 
@@ -87,7 +87,7 @@ ___
 
 ### uv
 
-• `Optional` **uv**: [`MolangDoubleArray`](../wiki/Exports#molangdoublearray)
+• `Optional` **uv**: [`MolangDoubleArray`](../wiki/api/Home.md#molangdoublearray)
 
 #### Defined in
 

@@ -6,66 +6,66 @@ The parent class for all Minecraft data types, i.e. MinecraftServerClient.
 
 ## Hierarchy
 
-- [`MinecraftDataType`](../wiki/MinecraftDataType)
+- [`MinecraftDataType`](../wiki/api/MinecraftDataType.md)
 
   ↳ **`ServerBlock`**
 
 ## Implements
 
-- [`IServerBlock`](../wiki/IServerBlock)
+- [`IServerBlock`](../wiki/api/IServerBlock.md)
 
 ## Table of contents
 
 ### Constructors
 
-- [constructor](../wiki/ServerBlock#constructor)
+- [constructor](../wiki/api/ServerBlock.md#constructor)
 
 ### Properties
 
-- [filePath](../wiki/ServerBlock#filepath)
-- [format\_version](../wiki/ServerBlock#format_version)
-- [minecraft:block](../wiki/ServerBlock#minecraft:block)
+- [filePath](../wiki/api/ServerBlock.md#filepath)
+- [format\_version](../wiki/api/ServerBlock.md#format_version)
+- [minecraft:block](../wiki/api/ServerBlock.md#minecraft:block)
 
 ### Accessors
 
-- [DirectoryPath](../wiki/ServerBlock#directorypath)
+- [DirectoryPath](../wiki/api/ServerBlock.md#directorypath)
 
 ### Methods
 
-- [replacer](../wiki/ServerBlock#replacer)
-- [serialize](../wiki/ServerBlock#serialize)
-- [setDisplayData](../wiki/ServerBlock#setdisplaydata)
-- [setExplosionResistance](../wiki/ServerBlock#setexplosionresistance)
-- [setFriction](../wiki/ServerBlock#setfriction)
-- [setLightEmission](../wiki/ServerBlock#setlightemission)
-- [setLootTable](../wiki/ServerBlock#setloottable)
-- [toFile](../wiki/ServerBlock#tofile)
-- [createFilePath](../wiki/ServerBlock#createfilepath)
-- [createFromTemplate](../wiki/ServerBlock#createfromtemplate)
-- [deserialize](../wiki/ServerBlock#deserialize)
-- [fromFile](../wiki/ServerBlock#fromfile)
-- [fromPathOrTemplate](../wiki/ServerBlock#frompathortemplate)
+- [replacer](../wiki/api/ServerBlock.md#replacer)
+- [serialize](../wiki/api/ServerBlock.md#serialize)
+- [setDisplayData](../wiki/api/ServerBlock.md#setdisplaydata)
+- [setExplosionResistance](../wiki/api/ServerBlock.md#setexplosionresistance)
+- [setFriction](../wiki/api/ServerBlock.md#setfriction)
+- [setLightEmission](../wiki/api/ServerBlock.md#setlightemission)
+- [setLootTable](../wiki/api/ServerBlock.md#setloottable)
+- [toFile](../wiki/api/ServerBlock.md#tofile)
+- [createFilePath](../wiki/api/ServerBlock.md#createfilepath)
+- [createFromTemplate](../wiki/api/ServerBlock.md#createfromtemplate)
+- [deserialize](../wiki/api/ServerBlock.md#deserialize)
+- [fromFile](../wiki/api/ServerBlock.md#fromfile)
+- [fromPathOrTemplate](../wiki/api/ServerBlock.md#frompathortemplate)
 
 ## Constructors
 
 ### constructor
 
-• **new ServerBlock**(`filepath`, `template`): [`ServerBlock`](../wiki/ServerBlock)
+• **new ServerBlock**(`filepath`, `template`): [`ServerBlock`](../wiki/api/ServerBlock.md)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `filepath` | `string` |
-| `template` | [`IServerBlock`](../wiki/IServerBlock) |
+| `template` | [`IServerBlock`](../wiki/api/IServerBlock.md) |
 
 #### Returns
 
-[`ServerBlock`](../wiki/ServerBlock)
+[`ServerBlock`](../wiki/api/ServerBlock.md)
 
 #### Overrides
 
-[MinecraftDataType](../wiki/MinecraftDataType).[constructor](../wiki/MinecraftDataType#constructor)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[constructor](../wiki/api/MinecraftDataType.md#constructor)
 
 #### Defined in
 
@@ -79,7 +79,7 @@ The parent class for all Minecraft data types, i.e. MinecraftServerClient.
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/MinecraftDataType).[filePath](../wiki/MinecraftDataType#filepath)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[filePath](../wiki/api/MinecraftDataType.md#filepath)
 
 #### Defined in
 
@@ -93,7 +93,7 @@ ___
 
 #### Implementation of
 
-[IServerBlock](../wiki/IServerBlock).[format_version](../wiki/IServerBlock#format_version)
+[IServerBlock](../wiki/api/IServerBlock.md).[format_version](../wiki/api/IServerBlock.md#format_version)
 
 #### Defined in
 
@@ -109,13 +109,13 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `components` | [`IServerBlockComponents`](../wiki/IServerBlockComponents) |
-| `description` | [`IServerBlockDescription`](../wiki/IServerBlockDescription) |
-| `permutations?` | \{ `components`: [`IServerBlockComponents`](../wiki/IServerBlockComponents) ; `condition`: `string`  }[] |
+| `components` | [`IServerBlockComponents`](../wiki/api/IServerBlockComponents.md) |
+| `description` | [`IServerBlockDescription`](../wiki/api/IServerBlockDescription.md) |
+| `permutations?` | \{ `components`: [`IServerBlockComponents`](../wiki/api/IServerBlockComponents.md) ; `condition`: `string`  }[] |
 
 #### Implementation of
 
-[IServerBlock](../wiki/IServerBlock).[minecraft:block](../wiki/IServerBlock#minecraft:block)
+[IServerBlock](../wiki/api/IServerBlock.md).[minecraft:block](../wiki/api/IServerBlock.md#minecraft:block)
 
 #### Defined in
 
@@ -162,7 +162,7 @@ MinecraftDataType.DirectoryPath
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/MinecraftDataType).[replacer](../wiki/MinecraftDataType#replacer)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[replacer](../wiki/api/MinecraftDataType.md#replacer)
 
 #### Defined in
 
@@ -186,7 +186,7 @@ Serializes this object to a string.
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/MinecraftDataType).[serialize](../wiki/MinecraftDataType#serialize)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[serialize](../wiki/api/MinecraftDataType.md#serialize)
 
 #### Defined in
 
@@ -202,7 +202,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `name` | [`NameData`](../wiki/NameData) |
+| `name` | [`NameData`](../wiki/api/NameData.md) |
 
 #### Returns
 
@@ -296,7 +296,7 @@ ___
 
 ### toFile
 
-▸ **toFile**(`handleExisting?`): [`File`](../wiki/Exports#file)
+▸ **toFile**(`handleExisting?`): [`File`](../wiki/api/Home.md#file)
 
 #### Parameters
 
@@ -306,17 +306,17 @@ ___
 
 #### Returns
 
-[`File`](../wiki/Exports#file)
+[`File`](../wiki/api/Home.md#file)
 
-A [File](../wiki/Exports#file) object with this MinecraftDataType's filepath, and this object serialized as the file contents.
+A [File](../wiki/api/Home.md#file) object with this MinecraftDataType's filepath, and this object serialized as the file contents.
 
 **`Remarks`**
 
-Creates a [File](../wiki/Exports#file) object from this MinecraftDataType.
+Creates a [File](../wiki/api/Home.md#file) object from this MinecraftDataType.
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/MinecraftDataType).[toFile](../wiki/MinecraftDataType#tofile)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[toFile](../wiki/api/MinecraftDataType.md#tofile)
 
 #### Defined in
 
@@ -332,7 +332,7 @@ ___
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `nameData` | [`NameData`](../wiki/NameData) | The namedata to use when creating the filepath. |
+| `nameData` | [`NameData`](../wiki/api/NameData.md) | The namedata to use when creating the filepath. |
 
 #### Returns
 
@@ -342,11 +342,11 @@ The filepath as a string.
 
 **`Remarks`**
 
-Creates a filepath for this object type from a [NameData](../wiki/NameData).
+Creates a filepath for this object type from a [NameData](../wiki/api/NameData.md).
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/MinecraftDataType).[createFilePath](../wiki/MinecraftDataType#createfilepath)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[createFilePath](../wiki/api/MinecraftDataType.md#createfilepath)
 
 #### Defined in
 
@@ -356,27 +356,27 @@ ___
 
 ### createFromTemplate
 
-▸ **createFromTemplate**(`nameData`): [`ServerBlock`](../wiki/ServerBlock)
+▸ **createFromTemplate**(`nameData`): [`ServerBlock`](../wiki/api/ServerBlock.md)
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `nameData` | [`NameData`](../wiki/NameData) | The namedata to use for identifiers and the filepath. |
+| `nameData` | [`NameData`](../wiki/api/NameData.md) | The namedata to use for identifiers and the filepath. |
 
 #### Returns
 
-[`ServerBlock`](../wiki/ServerBlock)
+[`ServerBlock`](../wiki/api/ServerBlock.md)
 
 An instance of this data type.
 
 **`Remarks`**
 
-Creates a new instance of the data type using reasonable defaults from a [NameData](../wiki/NameData).
+Creates a new instance of the data type using reasonable defaults from a [NameData](../wiki/api/NameData.md).
 
 #### Overrides
 
-[MinecraftDataType](../wiki/MinecraftDataType).[createFromTemplate](../wiki/MinecraftDataType#createfromtemplate)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[createFromTemplate](../wiki/api/MinecraftDataType.md#createfromtemplate)
 
 #### Defined in
 
@@ -399,7 +399,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `create` | (`filePath`: `string`, `template`: `any`) => `T` | The child of MinecraftDataType to create. |
-| `filepath` | `string` | The filepath the MinecraftDataType can be written to with [toFile](../wiki/MinecraftDataType#tofile). |
+| `filepath` | `string` | The filepath the MinecraftDataType can be written to with [toFile](../wiki/api/MinecraftDataType.md#tofile). |
 | `json` | `string` | The source string this should be deserialized from. |
 
 #### Returns
@@ -410,11 +410,11 @@ An instance of the MinecraftDataType child provided.
 
 **`Remarks`**
 
-Creates an instace of a MinecraftDataType child from a source string, used in [fromFile](../wiki/MinecraftDataType#fromfile).
+Creates an instace of a MinecraftDataType child from a source string, used in [fromFile](../wiki/api/MinecraftDataType.md#fromfile).
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/MinecraftDataType).[deserialize](../wiki/MinecraftDataType#deserialize)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[deserialize](../wiki/api/MinecraftDataType.md#deserialize)
 
 #### Defined in
 
@@ -437,7 +437,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `create` | (`filePath`: `string`, `template`: `any`) => `T` | The child of MinecraftDataType to create. |
-| `file` | [`File`](../wiki/Exports#file) | The [File](../wiki/Exports#file) object used to deserialize into this object. |
+| `file` | [`File`](../wiki/api/Home.md#file) | The [File](../wiki/api/Home.md#file) object used to deserialize into this object. |
 
 #### Returns
 
@@ -447,11 +447,11 @@ An instance of the MinecraftDataType child provided.
 
 **`Remarks`**
 
-Crates an instance of a MinecraftDataTypeChild from a [File](../wiki/Exports#file).
+Crates an instance of a MinecraftDataTypeChild from a [File](../wiki/api/Home.md#file).
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/MinecraftDataType).[fromFile](../wiki/MinecraftDataType#fromfile)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[fromFile](../wiki/api/MinecraftDataType.md#fromfile)
 
 #### Defined in
 
@@ -480,7 +480,7 @@ ___
 
 `T`
 
-The deserialized file as a child of MinecraftDataType, or this object's [createFromTemplate](../wiki/MinecraftDataType#createfromtemplate) default if the file doesn't exist.
+The deserialized file as a child of MinecraftDataType, or this object's [createFromTemplate](../wiki/api/MinecraftDataType.md#createfromtemplate) default if the file doesn't exist.
 
 **`Remarks`**
 
@@ -488,7 +488,7 @@ Creates a MinecraftDataType object from a filepath, or a template if that filepa
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/MinecraftDataType).[fromPathOrTemplate](../wiki/MinecraftDataType#frompathortemplate)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[fromPathOrTemplate](../wiki/api/MinecraftDataType.md#frompathortemplate)
 
 #### Defined in
 

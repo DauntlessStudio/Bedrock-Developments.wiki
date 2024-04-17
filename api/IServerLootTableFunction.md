@@ -8,7 +8,7 @@
 
 ### Properties
 
-- [function](../wiki/IServerLootTableFunction#function)
+- [function](../wiki/api/IServerLootTableFunction.md#function)
 
 ## Properties
 

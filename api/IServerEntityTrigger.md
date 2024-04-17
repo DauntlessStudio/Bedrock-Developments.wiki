@@ -4,9 +4,9 @@
 
 ### Properties
 
-- [event](../wiki/IServerEntityTrigger#event)
-- [filters](../wiki/IServerEntityTrigger#filters)
-- [target](../wiki/IServerEntityTrigger#target)
+- [event](../wiki/api/IServerEntityTrigger.md#event)
+- [filters](../wiki/api/IServerEntityTrigger.md#filters)
+- [target](../wiki/api/IServerEntityTrigger.md#target)
 
 ## Properties
 
@@ -22,7 +22,7 @@ ___
 
 ### filters
 
-• `Optional` **filters**: [`IServerEntityFilters`](../wiki/IServerEntityFilters)
+• `Optional` **filters**: [`IServerEntityFilters`](../wiki/api/IServerEntityFilters.md)
 
 #### Defined in
 
@@ -32,7 +32,7 @@ ___
 
 ### target
 
-• `Optional` **target**: [`ServerEntityTarget`](../wiki/Exports#serverentitytarget)
+• `Optional` **target**: [`ServerEntityTarget`](../wiki/api/Home.md#serverentitytarget)
 
 #### Defined in
 

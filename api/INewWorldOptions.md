@@ -4,11 +4,11 @@
 
 ### Properties
 
-- [behavior\_pack\_manifest\_path](../wiki/INewWorldOptions#behavior_pack_manifest_path)
-- [flatworld](../wiki/INewWorldOptions#flatworld)
-- [gamemode](../wiki/INewWorldOptions#gamemode)
-- [resource\_pack\_manifest\_path](../wiki/INewWorldOptions#resource_pack_manifest_path)
-- [testworld](../wiki/INewWorldOptions#testworld)
+- [behavior\_pack\_manifest\_path](../wiki/api/INewWorldOptions.md#behavior_pack_manifest_path)
+- [flatworld](../wiki/api/INewWorldOptions.md#flatworld)
+- [gamemode](../wiki/api/INewWorldOptions.md#gamemode)
+- [resource\_pack\_manifest\_path](../wiki/api/INewWorldOptions.md#resource_pack_manifest_path)
+- [testworld](../wiki/api/INewWorldOptions.md#testworld)
 
 ## Properties
 

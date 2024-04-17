@@ -4,17 +4,17 @@
 
 ### Properties
 
-- [anim\_time\_update](../wiki/IClientAnimationAnim#anim_time_update)
-- [animation\_length](../wiki/IClientAnimationAnim#animation_length)
-- [blend\_weight](../wiki/IClientAnimationAnim#blend_weight)
-- [bones](../wiki/IClientAnimationAnim#bones)
-- [loop](../wiki/IClientAnimationAnim#loop)
-- [loop\_delay](../wiki/IClientAnimationAnim#loop_delay)
-- [override\_previous\_animation](../wiki/IClientAnimationAnim#override_previous_animation)
-- [particle\_effects](../wiki/IClientAnimationAnim#particle_effects)
-- [sound\_effects](../wiki/IClientAnimationAnim#sound_effects)
-- [start\_delay](../wiki/IClientAnimationAnim#start_delay)
-- [timeline](../wiki/IClientAnimationAnim#timeline)
+- [anim\_time\_update](../wiki/api/IClientAnimationAnim.md#anim_time_update)
+- [animation\_length](../wiki/api/IClientAnimationAnim.md#animation_length)
+- [blend\_weight](../wiki/api/IClientAnimationAnim.md#blend_weight)
+- [bones](../wiki/api/IClientAnimationAnim.md#bones)
+- [loop](../wiki/api/IClientAnimationAnim.md#loop)
+- [loop\_delay](../wiki/api/IClientAnimationAnim.md#loop_delay)
+- [override\_previous\_animation](../wiki/api/IClientAnimationAnim.md#override_previous_animation)
+- [particle\_effects](../wiki/api/IClientAnimationAnim.md#particle_effects)
+- [sound\_effects](../wiki/api/IClientAnimationAnim.md#sound_effects)
+- [start\_delay](../wiki/api/IClientAnimationAnim.md#start_delay)
+- [timeline](../wiki/api/IClientAnimationAnim.md#timeline)
 
 ## Properties
 
@@ -54,7 +54,7 @@ ___
 
 #### Index signature
 
-▪ [key: `string`]: [`IClientAnimationBone`](../wiki/IClientAnimationBone)
+▪ [key: `string`]: [`IClientAnimationBone`](../wiki/api/IClientAnimationBone.md)
 
 #### Defined in
 
@@ -98,7 +98,7 @@ ___
 
 #### Index signature
 
-▪ [key: \`$\{number}\`]: [`IClientACParticleEffects`](../wiki/IClientACParticleEffects)
+▪ [key: \`$\{number}\`]: [`IClientACParticleEffects`](../wiki/api/IClientACParticleEffects.md)
 
 #### Defined in
 
@@ -112,7 +112,7 @@ ___
 
 #### Index signature
 
-▪ [key: \`$\{number}\`]: [`IClientACSoundEffects`](../wiki/IClientACSoundEffects)
+▪ [key: \`$\{number}\`]: [`IClientACSoundEffects`](../wiki/api/IClientACSoundEffects.md)
 
 #### Defined in
 

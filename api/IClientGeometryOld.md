@@ -4,18 +4,18 @@
 
 ### Properties
 
-- [bones](../wiki/IClientGeometryOld#bones)
-- [textureheight](../wiki/IClientGeometryOld#textureheight)
-- [texturewidth](../wiki/IClientGeometryOld#texturewidth)
-- [visible\_bounds\_height](../wiki/IClientGeometryOld#visible_bounds_height)
-- [visible\_bounds\_offset](../wiki/IClientGeometryOld#visible_bounds_offset)
-- [visible\_bounds\_width](../wiki/IClientGeometryOld#visible_bounds_width)
+- [bones](../wiki/api/IClientGeometryOld.md#bones)
+- [textureheight](../wiki/api/IClientGeometryOld.md#textureheight)
+- [texturewidth](../wiki/api/IClientGeometryOld.md#texturewidth)
+- [visible\_bounds\_height](../wiki/api/IClientGeometryOld.md#visible_bounds_height)
+- [visible\_bounds\_offset](../wiki/api/IClientGeometryOld.md#visible_bounds_offset)
+- [visible\_bounds\_width](../wiki/api/IClientGeometryOld.md#visible_bounds_width)
 
 ## Properties
 
 ### bones
 
-• **bones**: [`IClientGeometryBone`](../wiki/IClientGeometryBone)[]
+• **bones**: [`IClientGeometryBone`](../wiki/api/IClientGeometryBone.md)[]
 
 #### Defined in
 
@@ -55,7 +55,7 @@ ___
 
 ### visible\_bounds\_offset
 
-• **visible\_bounds\_offset**: [`MolangTripleArray`](../wiki/Exports#molangtriplearray)
+• **visible\_bounds\_offset**: [`MolangTripleArray`](../wiki/api/Home.md#molangtriplearray)
 
 #### Defined in
 

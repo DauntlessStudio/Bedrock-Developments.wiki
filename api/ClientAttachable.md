@@ -6,68 +6,68 @@ The parent class for all Minecraft data types, i.e. MinecraftServerClient.
 
 ## Hierarchy
 
-- [`MinecraftDataType`](../wiki/MinecraftDataType)
+- [`MinecraftDataType`](../wiki/api/MinecraftDataType.md)
 
   ↳ **`ClientAttachable`**
 
 ## Implements
 
-- [`IClientAttachable`](../wiki/IClientAttachable)
+- [`IClientAttachable`](../wiki/api/IClientAttachable.md)
 
 ## Table of contents
 
 ### Constructors
 
-- [constructor](../wiki/ClientAttachable#constructor)
+- [constructor](../wiki/api/ClientAttachable.md#constructor)
 
 ### Properties
 
-- [filePath](../wiki/ClientAttachable#filepath)
-- [format\_version](../wiki/ClientAttachable#format_version)
-- [minecraft:attachable](../wiki/ClientAttachable#minecraft:attachable)
+- [filePath](../wiki/api/ClientAttachable.md#filepath)
+- [format\_version](../wiki/api/ClientAttachable.md#format_version)
+- [minecraft:attachable](../wiki/api/ClientAttachable.md#minecraft:attachable)
 
 ### Accessors
 
-- [DirectoryPath](../wiki/ClientAttachable#directorypath)
+- [DirectoryPath](../wiki/api/ClientAttachable.md#directorypath)
 
 ### Methods
 
-- [addAnimateScript](../wiki/ClientAttachable#addanimatescript)
-- [addAnimation](../wiki/ClientAttachable#addanimation)
-- [addGeometry](../wiki/ClientAttachable#addgeometry)
-- [addInitializeVariable](../wiki/ClientAttachable#addinitializevariable)
-- [addMaterials](../wiki/ClientAttachable#addmaterials)
-- [addPreAnimationVariable](../wiki/ClientAttachable#addpreanimationvariable)
-- [addRenderController](../wiki/ClientAttachable#addrendercontroller)
-- [replacer](../wiki/ClientAttachable#replacer)
-- [serialize](../wiki/ClientAttachable#serialize)
-- [toFile](../wiki/ClientAttachable#tofile)
-- [createFilePath](../wiki/ClientAttachable#createfilepath)
-- [createFromTemplate](../wiki/ClientAttachable#createfromtemplate)
-- [deserialize](../wiki/ClientAttachable#deserialize)
-- [fromFile](../wiki/ClientAttachable#fromfile)
-- [fromPathOrTemplate](../wiki/ClientAttachable#frompathortemplate)
+- [addAnimateScript](../wiki/api/ClientAttachable.md#addanimatescript)
+- [addAnimation](../wiki/api/ClientAttachable.md#addanimation)
+- [addGeometry](../wiki/api/ClientAttachable.md#addgeometry)
+- [addInitializeVariable](../wiki/api/ClientAttachable.md#addinitializevariable)
+- [addMaterials](../wiki/api/ClientAttachable.md#addmaterials)
+- [addPreAnimationVariable](../wiki/api/ClientAttachable.md#addpreanimationvariable)
+- [addRenderController](../wiki/api/ClientAttachable.md#addrendercontroller)
+- [replacer](../wiki/api/ClientAttachable.md#replacer)
+- [serialize](../wiki/api/ClientAttachable.md#serialize)
+- [toFile](../wiki/api/ClientAttachable.md#tofile)
+- [createFilePath](../wiki/api/ClientAttachable.md#createfilepath)
+- [createFromTemplate](../wiki/api/ClientAttachable.md#createfromtemplate)
+- [deserialize](../wiki/api/ClientAttachable.md#deserialize)
+- [fromFile](../wiki/api/ClientAttachable.md#fromfile)
+- [fromPathOrTemplate](../wiki/api/ClientAttachable.md#frompathortemplate)
 
 ## Constructors
 
 ### constructor
 
-• **new ClientAttachable**(`filepath`, `template`): [`ClientAttachable`](../wiki/ClientAttachable)
+• **new ClientAttachable**(`filepath`, `template`): [`ClientAttachable`](../wiki/api/ClientAttachable.md)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `filepath` | `string` |
-| `template` | [`IClientAttachable`](../wiki/IClientAttachable) |
+| `template` | [`IClientAttachable`](../wiki/api/IClientAttachable.md) |
 
 #### Returns
 
-[`ClientAttachable`](../wiki/ClientAttachable)
+[`ClientAttachable`](../wiki/api/ClientAttachable.md)
 
 #### Overrides
 
-[MinecraftDataType](../wiki/MinecraftDataType).[constructor](../wiki/MinecraftDataType#constructor)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[constructor](../wiki/api/MinecraftDataType.md#constructor)
 
 #### Defined in
 
@@ -81,7 +81,7 @@ The parent class for all Minecraft data types, i.e. MinecraftServerClient.
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/MinecraftDataType).[filePath](../wiki/MinecraftDataType#filepath)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[filePath](../wiki/api/MinecraftDataType.md#filepath)
 
 #### Defined in
 
@@ -95,7 +95,7 @@ ___
 
 #### Implementation of
 
-[IClientAttachable](../wiki/IClientAttachable).[format_version](../wiki/IClientAttachable#format_version)
+[IClientAttachable](../wiki/api/IClientAttachable.md).[format_version](../wiki/api/IClientAttachable.md#format_version)
 
 #### Defined in
 
@@ -111,11 +111,11 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `description` | [`IClientAttachableDescription`](../wiki/IClientAttachableDescription) |
+| `description` | [`IClientAttachableDescription`](../wiki/api/IClientAttachableDescription.md) |
 
 #### Implementation of
 
-[IClientAttachable](../wiki/IClientAttachable).[minecraft:attachable](../wiki/IClientAttachable#minecraft:attachable)
+[IClientAttachable](../wiki/api/IClientAttachable.md).[minecraft:attachable](../wiki/api/IClientAttachable.md#minecraft:attachable)
 
 #### Defined in
 
@@ -273,7 +273,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `...render_controllers` | [`MolangOption`](../wiki/Exports#molangoption)[] |
+| `...render_controllers` | [`MolangOption`](../wiki/api/Home.md#molangoption)[] |
 
 #### Returns
 
@@ -302,7 +302,7 @@ ___
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/MinecraftDataType).[replacer](../wiki/MinecraftDataType#replacer)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[replacer](../wiki/api/MinecraftDataType.md#replacer)
 
 #### Defined in
 
@@ -326,7 +326,7 @@ Serializes this object to a string.
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/MinecraftDataType).[serialize](../wiki/MinecraftDataType#serialize)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[serialize](../wiki/api/MinecraftDataType.md#serialize)
 
 #### Defined in
 
@@ -336,7 +336,7 @@ ___
 
 ### toFile
 
-▸ **toFile**(`handleExisting?`): [`File`](../wiki/Exports#file)
+▸ **toFile**(`handleExisting?`): [`File`](../wiki/api/Home.md#file)
 
 #### Parameters
 
@@ -346,17 +346,17 @@ ___
 
 #### Returns
 
-[`File`](../wiki/Exports#file)
+[`File`](../wiki/api/Home.md#file)
 
-A [File](../wiki/Exports#file) object with this MinecraftDataType's filepath, and this object serialized as the file contents.
+A [File](../wiki/api/Home.md#file) object with this MinecraftDataType's filepath, and this object serialized as the file contents.
 
 **`Remarks`**
 
-Creates a [File](../wiki/Exports#file) object from this MinecraftDataType.
+Creates a [File](../wiki/api/Home.md#file) object from this MinecraftDataType.
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/MinecraftDataType).[toFile](../wiki/MinecraftDataType#tofile)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[toFile](../wiki/api/MinecraftDataType.md#tofile)
 
 #### Defined in
 
@@ -372,7 +372,7 @@ ___
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `nameData` | [`NameData`](../wiki/NameData) | The namedata to use when creating the filepath. |
+| `nameData` | [`NameData`](../wiki/api/NameData.md) | The namedata to use when creating the filepath. |
 
 #### Returns
 
@@ -382,11 +382,11 @@ The filepath as a string.
 
 **`Remarks`**
 
-Creates a filepath for this object type from a [NameData](../wiki/NameData).
+Creates a filepath for this object type from a [NameData](../wiki/api/NameData.md).
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/MinecraftDataType).[createFilePath](../wiki/MinecraftDataType#createfilepath)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[createFilePath](../wiki/api/MinecraftDataType.md#createfilepath)
 
 #### Defined in
 
@@ -396,27 +396,27 @@ ___
 
 ### createFromTemplate
 
-▸ **createFromTemplate**(`nameData`): [`ClientAttachable`](../wiki/ClientAttachable)
+▸ **createFromTemplate**(`nameData`): [`ClientAttachable`](../wiki/api/ClientAttachable.md)
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `nameData` | [`NameData`](../wiki/NameData) | The namedata to use for identifiers and the filepath. |
+| `nameData` | [`NameData`](../wiki/api/NameData.md) | The namedata to use for identifiers and the filepath. |
 
 #### Returns
 
-[`ClientAttachable`](../wiki/ClientAttachable)
+[`ClientAttachable`](../wiki/api/ClientAttachable.md)
 
 An instance of this data type.
 
 **`Remarks`**
 
-Creates a new instance of the data type using reasonable defaults from a [NameData](../wiki/NameData).
+Creates a new instance of the data type using reasonable defaults from a [NameData](../wiki/api/NameData.md).
 
 #### Overrides
 
-[MinecraftDataType](../wiki/MinecraftDataType).[createFromTemplate](../wiki/MinecraftDataType#createfromtemplate)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[createFromTemplate](../wiki/api/MinecraftDataType.md#createfromtemplate)
 
 #### Defined in
 
@@ -439,7 +439,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `create` | (`filePath`: `string`, `template`: `any`) => `T` | The child of MinecraftDataType to create. |
-| `filepath` | `string` | The filepath the MinecraftDataType can be written to with [toFile](../wiki/MinecraftDataType#tofile). |
+| `filepath` | `string` | The filepath the MinecraftDataType can be written to with [toFile](../wiki/api/MinecraftDataType.md#tofile). |
 | `json` | `string` | The source string this should be deserialized from. |
 
 #### Returns
@@ -450,11 +450,11 @@ An instance of the MinecraftDataType child provided.
 
 **`Remarks`**
 
-Creates an instace of a MinecraftDataType child from a source string, used in [fromFile](../wiki/MinecraftDataType#fromfile).
+Creates an instace of a MinecraftDataType child from a source string, used in [fromFile](../wiki/api/MinecraftDataType.md#fromfile).
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/MinecraftDataType).[deserialize](../wiki/MinecraftDataType#deserialize)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[deserialize](../wiki/api/MinecraftDataType.md#deserialize)
 
 #### Defined in
 
@@ -477,7 +477,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `create` | (`filePath`: `string`, `template`: `any`) => `T` | The child of MinecraftDataType to create. |
-| `file` | [`File`](../wiki/Exports#file) | The [File](../wiki/Exports#file) object used to deserialize into this object. |
+| `file` | [`File`](../wiki/api/Home.md#file) | The [File](../wiki/api/Home.md#file) object used to deserialize into this object. |
 
 #### Returns
 
@@ -487,11 +487,11 @@ An instance of the MinecraftDataType child provided.
 
 **`Remarks`**
 
-Crates an instance of a MinecraftDataTypeChild from a [File](../wiki/Exports#file).
+Crates an instance of a MinecraftDataTypeChild from a [File](../wiki/api/Home.md#file).
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/MinecraftDataType).[fromFile](../wiki/MinecraftDataType#fromfile)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[fromFile](../wiki/api/MinecraftDataType.md#fromfile)
 
 #### Defined in
 
@@ -520,7 +520,7 @@ ___
 
 `T`
 
-The deserialized file as a child of MinecraftDataType, or this object's [createFromTemplate](../wiki/MinecraftDataType#createfromtemplate) default if the file doesn't exist.
+The deserialized file as a child of MinecraftDataType, or this object's [createFromTemplate](../wiki/api/MinecraftDataType.md#createfromtemplate) default if the file doesn't exist.
 
 **`Remarks`**
 
@@ -528,7 +528,7 @@ Creates a MinecraftDataType object from a filepath, or a template if that filepa
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/MinecraftDataType).[fromPathOrTemplate](../wiki/MinecraftDataType#frompathortemplate)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[fromPathOrTemplate](../wiki/api/MinecraftDataType.md#frompathortemplate)
 
 #### Defined in
 

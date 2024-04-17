@@ -4,14 +4,14 @@
 
 ### Properties
 
-- [components](../wiki/IServerItemItem#components)
-- [description](../wiki/IServerItemItem#description)
+- [components](../wiki/api/IServerItemItem.md#components)
+- [description](../wiki/api/IServerItemItem.md#description)
 
 ## Properties
 
 ### components
 
-• **components**: [`IServerItemComponents`](../wiki/IServerItemComponents)
+• **components**: [`IServerItemComponents`](../wiki/api/IServerItemComponents.md)
 
 #### Defined in
 
@@ -21,7 +21,7 @@ ___
 
 ### description
 
-• **description**: [`IServerItemDescription`](../wiki/IServerItemDescription)
+• **description**: [`IServerItemDescription`](../wiki/api/IServerItemDescription.md)
 
 #### Defined in
 

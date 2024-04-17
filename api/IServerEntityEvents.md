@@ -2,4 +2,4 @@
 
 ## Indexable
 
-▪ [key: `string`]: [`IServerEntityEvent`](../wiki/IServerEntityEvent)
+▪ [key: `string`]: [`IServerEntityEvent`](../wiki/api/IServerEntityEvent.md)

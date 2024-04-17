@@ -4,9 +4,9 @@
 
 ### Properties
 
-- [material\_instance](../wiki/IClientGeometryPerFaceUV#material_instance)
-- [uv](../wiki/IClientGeometryPerFaceUV#uv)
-- [uv\_size](../wiki/IClientGeometryPerFaceUV#uv_size)
+- [material\_instance](../wiki/api/IClientGeometryPerFaceUV.md#material_instance)
+- [uv](../wiki/api/IClientGeometryPerFaceUV.md#uv)
+- [uv\_size](../wiki/api/IClientGeometryPerFaceUV.md#uv_size)
 
 ## Properties
 
@@ -22,7 +22,7 @@ ___
 
 ### uv
 
-• **uv**: [`MolangDoubleArray`](../wiki/Exports#molangdoublearray)
+• **uv**: [`MolangDoubleArray`](../wiki/api/Home.md#molangdoublearray)
 
 #### Defined in
 
@@ -32,7 +32,7 @@ ___
 
 ### uv\_size
 
-• **uv\_size**: [`MolangDoubleArray`](../wiki/Exports#molangdoublearray)
+• **uv\_size**: [`MolangDoubleArray`](../wiki/api/Home.md#molangdoublearray)
 
 #### Defined in
 

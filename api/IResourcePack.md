@@ -10,10 +10,10 @@
 
 ### Properties
 
-- [directory](../wiki/IResourcePack#directory)
-- [name](../wiki/IResourcePack#name)
-- [type](../wiki/IResourcePack#type)
-- [uuid](../wiki/IResourcePack#uuid)
+- [directory](../wiki/api/IResourcePack.md#directory)
+- [name](../wiki/api/IResourcePack.md#name)
+- [type](../wiki/api/IResourcePack.md#type)
+- [uuid](../wiki/api/IResourcePack.md#uuid)
 
 ## Properties
 

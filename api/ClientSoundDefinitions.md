@@ -6,64 +6,64 @@ The parent class for all Minecraft data types, i.e. MinecraftServerClient.
 
 ## Hierarchy
 
-- [`MinecraftDataType`](../wiki/MinecraftDataType)
+- [`MinecraftDataType`](../wiki/api/MinecraftDataType.md)
 
   ↳ **`ClientSoundDefinitions`**
 
 ## Implements
 
-- [`IClientSoundDefinitions`](../wiki/IClientSoundDefinitions)
+- [`IClientSoundDefinitions`](../wiki/api/IClientSoundDefinitions.md)
 
 ## Table of contents
 
 ### Constructors
 
-- [constructor](../wiki/ClientSoundDefinitions#constructor)
+- [constructor](../wiki/api/ClientSoundDefinitions.md#constructor)
 
 ### Properties
 
-- [filePath](../wiki/ClientSoundDefinitions#filepath)
-- [format\_version](../wiki/ClientSoundDefinitions#format_version)
-- [sound\_definitions](../wiki/ClientSoundDefinitions#sound_definitions)
+- [filePath](../wiki/api/ClientSoundDefinitions.md#filepath)
+- [format\_version](../wiki/api/ClientSoundDefinitions.md#format_version)
+- [sound\_definitions](../wiki/api/ClientSoundDefinitions.md#sound_definitions)
 
 ### Accessors
 
-- [DirectoryPath](../wiki/ClientSoundDefinitions#directorypath)
+- [DirectoryPath](../wiki/api/ClientSoundDefinitions.md#directorypath)
 
 ### Methods
 
-- [addSound](../wiki/ClientSoundDefinitions#addsound)
-- [convertSoundsToObjects](../wiki/ClientSoundDefinitions#convertsoundstoobjects)
-- [replacer](../wiki/ClientSoundDefinitions#replacer)
-- [serialize](../wiki/ClientSoundDefinitions#serialize)
-- [toFile](../wiki/ClientSoundDefinitions#tofile)
-- [createFilePath](../wiki/ClientSoundDefinitions#createfilepath)
-- [createFromTemplate](../wiki/ClientSoundDefinitions#createfromtemplate)
-- [deserialize](../wiki/ClientSoundDefinitions#deserialize)
-- [fileWithAddedSound](../wiki/ClientSoundDefinitions#filewithaddedsound)
-- [fromFile](../wiki/ClientSoundDefinitions#fromfile)
-- [fromPathOrTemplate](../wiki/ClientSoundDefinitions#frompathortemplate)
+- [addSound](../wiki/api/ClientSoundDefinitions.md#addsound)
+- [convertSoundsToObjects](../wiki/api/ClientSoundDefinitions.md#convertsoundstoobjects)
+- [replacer](../wiki/api/ClientSoundDefinitions.md#replacer)
+- [serialize](../wiki/api/ClientSoundDefinitions.md#serialize)
+- [toFile](../wiki/api/ClientSoundDefinitions.md#tofile)
+- [createFilePath](../wiki/api/ClientSoundDefinitions.md#createfilepath)
+- [createFromTemplate](../wiki/api/ClientSoundDefinitions.md#createfromtemplate)
+- [deserialize](../wiki/api/ClientSoundDefinitions.md#deserialize)
+- [fileWithAddedSound](../wiki/api/ClientSoundDefinitions.md#filewithaddedsound)
+- [fromFile](../wiki/api/ClientSoundDefinitions.md#fromfile)
+- [fromPathOrTemplate](../wiki/api/ClientSoundDefinitions.md#frompathortemplate)
 
 ## Constructors
 
 ### constructor
 
-• **new ClientSoundDefinitions**(`filepath`, `template`): [`ClientSoundDefinitions`](../wiki/ClientSoundDefinitions)
+• **new ClientSoundDefinitions**(`filepath`, `template`): [`ClientSoundDefinitions`](../wiki/api/ClientSoundDefinitions.md)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `filepath` | `string` |
-| `template` | [`IClientSoundDefinitions`](../wiki/IClientSoundDefinitions) |
+| `template` | [`IClientSoundDefinitions`](../wiki/api/IClientSoundDefinitions.md) |
 
 #### Returns
 
-[`ClientSoundDefinitions`](../wiki/ClientSoundDefinitions)
+[`ClientSoundDefinitions`](../wiki/api/ClientSoundDefinitions.md)
 
 #### Overrides
 
-[MinecraftDataType](../wiki/MinecraftDataType).[constructor](../wiki/MinecraftDataType#constructor)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[constructor](../wiki/api/MinecraftDataType.md#constructor)
 
 #### Defined in
 
@@ -77,7 +77,7 @@ The parent class for all Minecraft data types, i.e. MinecraftServerClient.
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/MinecraftDataType).[filePath](../wiki/MinecraftDataType#filepath)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[filePath](../wiki/api/MinecraftDataType.md#filepath)
 
 #### Defined in
 
@@ -91,7 +91,7 @@ ___
 
 #### Implementation of
 
-[IClientSoundDefinitions](../wiki/IClientSoundDefinitions).[format_version](../wiki/IClientSoundDefinitions#format_version)
+[IClientSoundDefinitions](../wiki/api/IClientSoundDefinitions.md).[format_version](../wiki/api/IClientSoundDefinitions.md#format_version)
 
 #### Defined in
 
@@ -105,11 +105,11 @@ ___
 
 #### Index signature
 
-▪ [key: `string`]: [`IClientSoundDefinition`](../wiki/IClientSoundDefinition)
+▪ [key: `string`]: [`IClientSoundDefinition`](../wiki/api/IClientSoundDefinition.md)
 
 #### Implementation of
 
-[IClientSoundDefinitions](../wiki/IClientSoundDefinitions).[sound_definitions](../wiki/IClientSoundDefinitions#sound_definitions)
+[IClientSoundDefinitions](../wiki/api/IClientSoundDefinitions.md).[sound_definitions](../wiki/api/IClientSoundDefinitions.md#sound_definitions)
 
 #### Defined in
 
@@ -148,7 +148,7 @@ MinecraftDataType.DirectoryPath
 | Name | Type |
 | :------ | :------ |
 | `name` | `string` |
-| `sound` | [`IClientSoundDefinition`](../wiki/IClientSoundDefinition) |
+| `sound` | [`IClientSoundDefinition`](../wiki/api/IClientSoundDefinition.md) |
 
 #### Returns
 
@@ -191,7 +191,7 @@ ___
 
 #### Overrides
 
-[MinecraftDataType](../wiki/MinecraftDataType).[replacer](../wiki/MinecraftDataType#replacer)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[replacer](../wiki/api/MinecraftDataType.md#replacer)
 
 #### Defined in
 
@@ -215,7 +215,7 @@ Serializes this object to a string.
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/MinecraftDataType).[serialize](../wiki/MinecraftDataType#serialize)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[serialize](../wiki/api/MinecraftDataType.md#serialize)
 
 #### Defined in
 
@@ -225,21 +225,21 @@ ___
 
 ### toFile
 
-▸ **toFile**(): [`File`](../wiki/Exports#file)
+▸ **toFile**(): [`File`](../wiki/api/Home.md#file)
 
 #### Returns
 
-[`File`](../wiki/Exports#file)
+[`File`](../wiki/api/Home.md#file)
 
-A [File](../wiki/Exports#file) object with this MinecraftDataType's filepath, and this object serialized as the file contents.
+A [File](../wiki/api/Home.md#file) object with this MinecraftDataType's filepath, and this object serialized as the file contents.
 
 **`Remarks`**
 
-Creates a [File](../wiki/Exports#file) object from this MinecraftDataType.
+Creates a [File](../wiki/api/Home.md#file) object from this MinecraftDataType.
 
 #### Overrides
 
-[MinecraftDataType](../wiki/MinecraftDataType).[toFile](../wiki/MinecraftDataType#tofile)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[toFile](../wiki/api/MinecraftDataType.md#tofile)
 
 #### Defined in
 
@@ -259,11 +259,11 @@ The filepath as a string.
 
 **`Remarks`**
 
-Creates a filepath for this object type from a [NameData](../wiki/NameData).
+Creates a filepath for this object type from a [NameData](../wiki/api/NameData.md).
 
 #### Overrides
 
-[MinecraftDataType](../wiki/MinecraftDataType).[createFilePath](../wiki/MinecraftDataType#createfilepath)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[createFilePath](../wiki/api/MinecraftDataType.md#createfilepath)
 
 #### Defined in
 
@@ -273,21 +273,21 @@ ___
 
 ### createFromTemplate
 
-▸ **createFromTemplate**(): [`ClientSoundDefinitions`](../wiki/ClientSoundDefinitions)
+▸ **createFromTemplate**(): [`ClientSoundDefinitions`](../wiki/api/ClientSoundDefinitions.md)
 
 #### Returns
 
-[`ClientSoundDefinitions`](../wiki/ClientSoundDefinitions)
+[`ClientSoundDefinitions`](../wiki/api/ClientSoundDefinitions.md)
 
 An instance of this data type.
 
 **`Remarks`**
 
-Creates a new instance of the data type using reasonable defaults from a [NameData](../wiki/NameData).
+Creates a new instance of the data type using reasonable defaults from a [NameData](../wiki/api/NameData.md).
 
 #### Overrides
 
-[MinecraftDataType](../wiki/MinecraftDataType).[createFromTemplate](../wiki/MinecraftDataType#createfromtemplate)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[createFromTemplate](../wiki/api/MinecraftDataType.md#createfromtemplate)
 
 #### Defined in
 
@@ -310,7 +310,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `create` | (`filePath`: `string`, `template`: `any`) => `T` | The child of MinecraftDataType to create. |
-| `filepath` | `string` | The filepath the MinecraftDataType can be written to with [toFile](../wiki/MinecraftDataType#tofile). |
+| `filepath` | `string` | The filepath the MinecraftDataType can be written to with [toFile](../wiki/api/MinecraftDataType.md#tofile). |
 | `json` | `string` | The source string this should be deserialized from. |
 
 #### Returns
@@ -321,11 +321,11 @@ An instance of the MinecraftDataType child provided.
 
 **`Remarks`**
 
-Creates an instace of a MinecraftDataType child from a source string, used in [fromFile](../wiki/MinecraftDataType#fromfile).
+Creates an instace of a MinecraftDataType child from a source string, used in [fromFile](../wiki/api/MinecraftDataType.md#fromfile).
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/MinecraftDataType).[deserialize](../wiki/MinecraftDataType#deserialize)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[deserialize](../wiki/api/MinecraftDataType.md#deserialize)
 
 #### Defined in
 
@@ -335,18 +335,18 @@ ___
 
 ### fileWithAddedSound
 
-▸ **fileWithAddedSound**(`name`, `sound`): [`File`](../wiki/Exports#file)
+▸ **fileWithAddedSound**(`name`, `sound`): [`File`](../wiki/api/Home.md#file)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `name` | `string` |
-| `sound` | [`IClientSoundDefinition`](../wiki/IClientSoundDefinition) |
+| `sound` | [`IClientSoundDefinition`](../wiki/api/IClientSoundDefinition.md) |
 
 #### Returns
 
-[`File`](../wiki/Exports#file)
+[`File`](../wiki/api/Home.md#file)
 
 #### Defined in
 
@@ -369,7 +369,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `create` | (`filePath`: `string`, `template`: `any`) => `T` | The child of MinecraftDataType to create. |
-| `file` | [`File`](../wiki/Exports#file) | The [File](../wiki/Exports#file) object used to deserialize into this object. |
+| `file` | [`File`](../wiki/api/Home.md#file) | The [File](../wiki/api/Home.md#file) object used to deserialize into this object. |
 
 #### Returns
 
@@ -379,11 +379,11 @@ An instance of the MinecraftDataType child provided.
 
 **`Remarks`**
 
-Crates an instance of a MinecraftDataTypeChild from a [File](../wiki/Exports#file).
+Crates an instance of a MinecraftDataTypeChild from a [File](../wiki/api/Home.md#file).
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/MinecraftDataType).[fromFile](../wiki/MinecraftDataType#fromfile)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[fromFile](../wiki/api/MinecraftDataType.md#fromfile)
 
 #### Defined in
 
@@ -412,7 +412,7 @@ ___
 
 `T`
 
-The deserialized file as a child of MinecraftDataType, or this object's [createFromTemplate](../wiki/MinecraftDataType#createfromtemplate) default if the file doesn't exist.
+The deserialized file as a child of MinecraftDataType, or this object's [createFromTemplate](../wiki/api/MinecraftDataType.md#createfromtemplate) default if the file doesn't exist.
 
 **`Remarks`**
 
@@ -420,7 +420,7 @@ Creates a MinecraftDataType object from a filepath, or a template if that filepa
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/MinecraftDataType).[fromPathOrTemplate](../wiki/MinecraftDataType#frompathortemplate)
+[MinecraftDataType](../wiki/api/MinecraftDataType.md).[fromPathOrTemplate](../wiki/api/MinecraftDataType.md#frompathortemplate)
 
 #### Defined in
 

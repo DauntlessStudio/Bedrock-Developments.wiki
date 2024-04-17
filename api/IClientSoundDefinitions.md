@@ -2,14 +2,14 @@
 
 ## Implemented by
 
-- [`ClientSoundDefinitions`](../wiki/ClientSoundDefinitions)
+- [`ClientSoundDefinitions`](../wiki/api/ClientSoundDefinitions.md)
 
 ## Table of contents
 
 ### Properties
 
-- [format\_version](../wiki/IClientSoundDefinitions#format_version)
-- [sound\_definitions](../wiki/IClientSoundDefinitions#sound_definitions)
+- [format\_version](../wiki/api/IClientSoundDefinitions.md#format_version)
+- [sound\_definitions](../wiki/api/IClientSoundDefinitions.md#sound_definitions)
 
 ## Properties
 
@@ -29,7 +29,7 @@ ___
 
 #### Index signature
 
-▪ [key: `string`]: [`IClientSoundDefinition`](../wiki/IClientSoundDefinition)
+▪ [key: `string`]: [`IClientSoundDefinition`](../wiki/api/IClientSoundDefinition.md)
 
 #### Defined in
 

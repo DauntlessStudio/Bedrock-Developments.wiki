@@ -8,18 +8,18 @@
 
 ### Properties
 
-- [minecraft:cooldown](../wiki/IServerItemComponents#minecraft:cooldown)
-- [minecraft:display\_name](../wiki/IServerItemComponents#minecraft:display_name)
-- [minecraft:durability](../wiki/IServerItemComponents#minecraft:durability)
-- [minecraft:enchantable](../wiki/IServerItemComponents#minecraft:enchantable)
-- [minecraft:food](../wiki/IServerItemComponents#minecraft:food)
-- [minecraft:icon](../wiki/IServerItemComponents#minecraft:icon)
-- [minecraft:interact\_button](../wiki/IServerItemComponents#minecraft:interact_button)
-- [minecraft:max\_stack\_size](../wiki/IServerItemComponents#minecraft:max_stack_size)
-- [minecraft:repairable](../wiki/IServerItemComponents#minecraft:repairable)
-- [minecraft:tags](../wiki/IServerItemComponents#minecraft:tags)
-- [minecraft:use\_modifiers](../wiki/IServerItemComponents#minecraft:use_modifiers)
-- [minecraft:wearable](../wiki/IServerItemComponents#minecraft:wearable)
+- [minecraft:cooldown](../wiki/api/IServerItemComponents.md#minecraft:cooldown)
+- [minecraft:display\_name](../wiki/api/IServerItemComponents.md#minecraft:display_name)
+- [minecraft:durability](../wiki/api/IServerItemComponents.md#minecraft:durability)
+- [minecraft:enchantable](../wiki/api/IServerItemComponents.md#minecraft:enchantable)
+- [minecraft:food](../wiki/api/IServerItemComponents.md#minecraft:food)
+- [minecraft:icon](../wiki/api/IServerItemComponents.md#minecraft:icon)
+- [minecraft:interact\_button](../wiki/api/IServerItemComponents.md#minecraft:interact_button)
+- [minecraft:max\_stack\_size](../wiki/api/IServerItemComponents.md#minecraft:max_stack_size)
+- [minecraft:repairable](../wiki/api/IServerItemComponents.md#minecraft:repairable)
+- [minecraft:tags](../wiki/api/IServerItemComponents.md#minecraft:tags)
+- [minecraft:use\_modifiers](../wiki/api/IServerItemComponents.md#minecraft:use_modifiers)
+- [minecraft:wearable](../wiki/api/IServerItemComponents.md#minecraft:wearable)
 
 ## Properties
 
@@ -213,7 +213,7 @@ ___
 | :------ | :------ |
 | `dispensable?` | `boolean` |
 | `protection` | `number` |
-| `slot` | [`SlotOptions`](../wiki/Exports#slotoptions) |
+| `slot` | [`SlotOptions`](../wiki/api/Home.md#slotoptions) |
 
 #### Defined in
 
