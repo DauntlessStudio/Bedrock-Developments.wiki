@@ -40,7 +40,7 @@ Creates a list of files from the filepattern. Note that if no files match the fi
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:208](https://github.com/DauntlessStudio/Bedrock-Developments/blob/f7a2297/ts/app/types/minecraft.ts#L208)
+[ts/app/types/minecraft.ts:208](https://github.com/DauntlessStudio/Bedrock-Developments/blob/ebc67af/ts/app/types/minecraft.ts#L208)
 
 ## Properties
 
@@ -54,7 +54,7 @@ The mcfunction files handled by this class instance, as an array of [File](../wi
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:202](https://github.com/DauntlessStudio/Bedrock-Developments/blob/f7a2297/ts/app/types/minecraft.ts#L202)
+[ts/app/types/minecraft.ts:202](https://github.com/DauntlessStudio/Bedrock-Developments/blob/ebc67af/ts/app/types/minecraft.ts#L202)
 
 ## Methods
 
@@ -82,4 +82,4 @@ Adds commands and optional comments.
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:222](https://github.com/DauntlessStudio/Bedrock-Developments/blob/f7a2297/ts/app/types/minecraft.ts#L222)
+[ts/app/types/minecraft.ts:222](https://github.com/DauntlessStudio/Bedrock-Developments/blob/ebc67af/ts/app/types/minecraft.ts#L222)
