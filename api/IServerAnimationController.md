@@ -2,14 +2,14 @@
 
 ## Implemented by
 
-- [`ServerAnimationController`](../wiki/api/ServerAnimationController.md)
+- [`ServerAnimationController`](../wiki/ServerAnimationController)
 
 ## Table of contents
 
 ### Properties
 
-- [animation\_controllers](../wiki/api/IServerAnimationController.md#animation_controllers)
-- [format\_version](../wiki/api/IServerAnimationController.md#format_version)
+- [animation\_controllers](../wiki/IServerAnimationController#animation_controllers)
+- [format\_version](../wiki/IServerAnimationController#format_version)
 
 ## Properties
 
@@ -19,11 +19,11 @@
 
 #### Index signature
 
-▪ [key: [`ServerACName`](../wiki/api/Home.md#serveracname)]: [`IServerAC`](../wiki/api/IServerAC.md)
+▪ [key: [`ServerACName`](../wiki/API#serveracname)]: [`IServerAC`](../wiki/IServerAC)
 
 #### Defined in
 
-[ts/app/types/server/animation_controller.ts:10](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/animation_controller.ts#L10)
+[ts/app/types/server/animation_controller.ts:10](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/animation_controller.ts#L10)
 
 ___
 
@@ -33,4 +33,4 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/animation_controller.ts:9](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/animation_controller.ts#L9)
+[ts/app/types/server/animation_controller.ts:9](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/animation_controller.ts#L9)

@@ -6,70 +6,70 @@ The parent class for all Minecraft data types, i.e. MinecraftServerClient.
 
 ## Hierarchy
 
-- [`MinecraftDataType`](../wiki/api/MinecraftDataType.md)
+- [`MinecraftDataType`](../wiki/MinecraftDataType)
 
   ↳ **`ClientTerrainTexture`**
 
 ## Implements
 
-- [`IClientTerrainTexture`](../wiki/api/IClientTerrainTexture.md)
+- [`IClientTerrainTexture`](../wiki/IClientTerrainTexture)
 
 ## Table of contents
 
 ### Constructors
 
-- [constructor](../wiki/api/ClientTerrainTexture.md#constructor)
+- [constructor](../wiki/ClientTerrainTexture#constructor)
 
 ### Properties
 
-- [filePath](../wiki/api/ClientTerrainTexture.md#filepath)
-- [num\_mip\_levels](../wiki/api/ClientTerrainTexture.md#num_mip_levels)
-- [padding](../wiki/api/ClientTerrainTexture.md#padding)
-- [resource\_pack\_name](../wiki/api/ClientTerrainTexture.md#resource_pack_name)
-- [texture\_data](../wiki/api/ClientTerrainTexture.md#texture_data)
-- [texture\_name](../wiki/api/ClientTerrainTexture.md#texture_name)
+- [filePath](../wiki/ClientTerrainTexture#filepath)
+- [num\_mip\_levels](../wiki/ClientTerrainTexture#num_mip_levels)
+- [padding](../wiki/ClientTerrainTexture#padding)
+- [resource\_pack\_name](../wiki/ClientTerrainTexture#resource_pack_name)
+- [texture\_data](../wiki/ClientTerrainTexture#texture_data)
+- [texture\_name](../wiki/ClientTerrainTexture#texture_name)
 
 ### Accessors
 
-- [DirectoryPath](../wiki/api/ClientTerrainTexture.md#directorypath)
+- [DirectoryPath](../wiki/ClientTerrainTexture#directorypath)
 
 ### Methods
 
-- [addTexture](../wiki/api/ClientTerrainTexture.md#addtexture)
-- [replacer](../wiki/api/ClientTerrainTexture.md#replacer)
-- [serialize](../wiki/api/ClientTerrainTexture.md#serialize)
-- [toFile](../wiki/api/ClientTerrainTexture.md#tofile)
-- [createFilePath](../wiki/api/ClientTerrainTexture.md#createfilepath)
-- [createFromTemplate](../wiki/api/ClientTerrainTexture.md#createfromtemplate)
-- [deserialize](../wiki/api/ClientTerrainTexture.md#deserialize)
-- [fileWithAddedTexture](../wiki/api/ClientTerrainTexture.md#filewithaddedtexture)
-- [fromFile](../wiki/api/ClientTerrainTexture.md#fromfile)
-- [fromPathOrTemplate](../wiki/api/ClientTerrainTexture.md#frompathortemplate)
+- [addTexture](../wiki/ClientTerrainTexture#addtexture)
+- [replacer](../wiki/ClientTerrainTexture#replacer)
+- [serialize](../wiki/ClientTerrainTexture#serialize)
+- [toFile](../wiki/ClientTerrainTexture#tofile)
+- [createFilePath](../wiki/ClientTerrainTexture#createfilepath)
+- [createFromTemplate](../wiki/ClientTerrainTexture#createfromtemplate)
+- [deserialize](../wiki/ClientTerrainTexture#deserialize)
+- [fileWithAddedTexture](../wiki/ClientTerrainTexture#filewithaddedtexture)
+- [fromFile](../wiki/ClientTerrainTexture#fromfile)
+- [fromPathOrTemplate](../wiki/ClientTerrainTexture#frompathortemplate)
 
 ## Constructors
 
 ### constructor
 
-• **new ClientTerrainTexture**(`filepath`, `template`): [`ClientTerrainTexture`](../wiki/api/ClientTerrainTexture.md)
+• **new ClientTerrainTexture**(`filepath`, `template`): [`ClientTerrainTexture`](../wiki/ClientTerrainTexture)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `filepath` | `string` |
-| `template` | [`IClientTerrainTexture`](../wiki/api/IClientTerrainTexture.md) |
+| `template` | [`IClientTerrainTexture`](../wiki/IClientTerrainTexture) |
 
 #### Returns
 
-[`ClientTerrainTexture`](../wiki/api/ClientTerrainTexture.md)
+[`ClientTerrainTexture`](../wiki/ClientTerrainTexture)
 
 #### Overrides
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[constructor](../wiki/api/MinecraftDataType.md#constructor)
+[MinecraftDataType](../wiki/MinecraftDataType).[constructor](../wiki/MinecraftDataType#constructor)
 
 #### Defined in
 
-[ts/app/types/client/terrain_texture.ts:32](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/terrain_texture.ts#L32)
+[ts/app/types/client/terrain_texture.ts:32](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/terrain_texture.ts#L32)
 
 ## Properties
 
@@ -79,11 +79,11 @@ The parent class for all Minecraft data types, i.e. MinecraftServerClient.
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[filePath](../wiki/api/MinecraftDataType.md#filepath)
+[MinecraftDataType](../wiki/MinecraftDataType).[filePath](../wiki/MinecraftDataType#filepath)
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:23](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L23)
+[ts/app/types/minecraft.ts:23](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/minecraft.ts#L23)
 
 ___
 
@@ -93,11 +93,11 @@ ___
 
 #### Implementation of
 
-[IClientTerrainTexture](../wiki/api/IClientTerrainTexture.md).[num_mip_levels](../wiki/api/IClientTerrainTexture.md#num_mip_levels)
+[IClientTerrainTexture](../wiki/IClientTerrainTexture).[num_mip_levels](../wiki/IClientTerrainTexture#num_mip_levels)
 
 #### Defined in
 
-[ts/app/types/client/terrain_texture.ts:18](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/terrain_texture.ts#L18)
+[ts/app/types/client/terrain_texture.ts:18](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/terrain_texture.ts#L18)
 
 ___
 
@@ -107,11 +107,11 @@ ___
 
 #### Implementation of
 
-[IClientTerrainTexture](../wiki/api/IClientTerrainTexture.md).[padding](../wiki/api/IClientTerrainTexture.md#padding)
+[IClientTerrainTexture](../wiki/IClientTerrainTexture).[padding](../wiki/IClientTerrainTexture#padding)
 
 #### Defined in
 
-[ts/app/types/client/terrain_texture.ts:19](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/terrain_texture.ts#L19)
+[ts/app/types/client/terrain_texture.ts:19](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/terrain_texture.ts#L19)
 
 ___
 
@@ -121,11 +121,11 @@ ___
 
 #### Implementation of
 
-[IClientTerrainTexture](../wiki/api/IClientTerrainTexture.md).[resource_pack_name](../wiki/api/IClientTerrainTexture.md#resource_pack_name)
+[IClientTerrainTexture](../wiki/IClientTerrainTexture).[resource_pack_name](../wiki/IClientTerrainTexture#resource_pack_name)
 
 #### Defined in
 
-[ts/app/types/client/terrain_texture.ts:20](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/terrain_texture.ts#L20)
+[ts/app/types/client/terrain_texture.ts:20](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/terrain_texture.ts#L20)
 
 ___
 
@@ -139,11 +139,11 @@ ___
 
 #### Implementation of
 
-[IClientTerrainTexture](../wiki/api/IClientTerrainTexture.md).[texture_data](../wiki/api/IClientTerrainTexture.md#texture_data)
+[IClientTerrainTexture](../wiki/IClientTerrainTexture).[texture_data](../wiki/IClientTerrainTexture#texture_data)
 
 #### Defined in
 
-[ts/app/types/client/terrain_texture.ts:22](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/terrain_texture.ts#L22)
+[ts/app/types/client/terrain_texture.ts:22](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/terrain_texture.ts#L22)
 
 ___
 
@@ -153,11 +153,11 @@ ___
 
 #### Implementation of
 
-[IClientTerrainTexture](../wiki/api/IClientTerrainTexture.md).[texture_name](../wiki/api/IClientTerrainTexture.md#texture_name)
+[IClientTerrainTexture](../wiki/IClientTerrainTexture).[texture_name](../wiki/IClientTerrainTexture#texture_name)
 
 #### Defined in
 
-[ts/app/types/client/terrain_texture.ts:21](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/terrain_texture.ts#L21)
+[ts/app/types/client/terrain_texture.ts:21](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/terrain_texture.ts#L21)
 
 ## Accessors
 
@@ -179,7 +179,7 @@ MinecraftDataType.DirectoryPath
 
 #### Defined in
 
-[ts/app/types/client/terrain_texture.ts:28](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/terrain_texture.ts#L28)
+[ts/app/types/client/terrain_texture.ts:28](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/terrain_texture.ts#L28)
 
 ## Methods
 
@@ -200,7 +200,7 @@ MinecraftDataType.DirectoryPath
 
 #### Defined in
 
-[ts/app/types/client/terrain_texture.ts:65](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/terrain_texture.ts#L65)
+[ts/app/types/client/terrain_texture.ts:65](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/terrain_texture.ts#L65)
 
 ___
 
@@ -221,11 +221,11 @@ ___
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[replacer](../wiki/api/MinecraftDataType.md#replacer)
+[MinecraftDataType](../wiki/MinecraftDataType).[replacer](../wiki/MinecraftDataType#replacer)
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:72](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L72)
+[ts/app/types/minecraft.ts:72](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/minecraft.ts#L72)
 
 ___
 
@@ -245,35 +245,35 @@ Serializes this object to a string.
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[serialize](../wiki/api/MinecraftDataType.md#serialize)
+[MinecraftDataType](../wiki/MinecraftDataType).[serialize](../wiki/MinecraftDataType#serialize)
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:63](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L63)
+[ts/app/types/minecraft.ts:63](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/minecraft.ts#L63)
 
 ___
 
 ### toFile
 
-▸ **toFile**(): [`File`](../wiki/api/Home.md#file)
+▸ **toFile**(): [`File`](../wiki/API#file)
 
 #### Returns
 
-[`File`](../wiki/api/Home.md#file)
+[`File`](../wiki/API#file)
 
-A [File](../wiki/api/Home.md#file) object with this MinecraftDataType's filepath, and this object serialized as the file contents.
+A [File](../wiki/API#file) object with this MinecraftDataType's filepath, and this object serialized as the file contents.
 
 **`Remarks`**
 
-Creates a [File](../wiki/api/Home.md#file) object from this MinecraftDataType.
+Creates a [File](../wiki/API#file) object from this MinecraftDataType.
 
 #### Overrides
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[toFile](../wiki/api/MinecraftDataType.md#tofile)
+[MinecraftDataType](../wiki/MinecraftDataType).[toFile](../wiki/MinecraftDataType#tofile)
 
 #### Defined in
 
-[ts/app/types/client/terrain_texture.ts:61](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/terrain_texture.ts#L61)
+[ts/app/types/client/terrain_texture.ts:61](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/terrain_texture.ts#L61)
 
 ___
 
@@ -289,39 +289,39 @@ The filepath as a string.
 
 **`Remarks`**
 
-Creates a filepath for this object type from a [NameData](../wiki/api/NameData.md).
+Creates a filepath for this object type from a [NameData](../wiki/NameData).
 
 #### Overrides
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[createFilePath](../wiki/api/MinecraftDataType.md#createfilepath)
+[MinecraftDataType](../wiki/MinecraftDataType).[createFilePath](../wiki/MinecraftDataType#createfilepath)
 
 #### Defined in
 
-[ts/app/types/client/terrain_texture.ts:41](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/terrain_texture.ts#L41)
+[ts/app/types/client/terrain_texture.ts:41](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/terrain_texture.ts#L41)
 
 ___
 
 ### createFromTemplate
 
-▸ **createFromTemplate**(): [`ClientTerrainTexture`](../wiki/api/ClientTerrainTexture.md)
+▸ **createFromTemplate**(): [`ClientTerrainTexture`](../wiki/ClientTerrainTexture)
 
 #### Returns
 
-[`ClientTerrainTexture`](../wiki/api/ClientTerrainTexture.md)
+[`ClientTerrainTexture`](../wiki/ClientTerrainTexture)
 
 An instance of this data type.
 
 **`Remarks`**
 
-Creates a new instance of the data type using reasonable defaults from a [NameData](../wiki/api/NameData.md).
+Creates a new instance of the data type using reasonable defaults from a [NameData](../wiki/NameData).
 
 #### Overrides
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[createFromTemplate](../wiki/api/MinecraftDataType.md#createfromtemplate)
+[MinecraftDataType](../wiki/MinecraftDataType).[createFromTemplate](../wiki/MinecraftDataType#createfromtemplate)
 
 #### Defined in
 
-[ts/app/types/client/terrain_texture.ts:45](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/terrain_texture.ts#L45)
+[ts/app/types/client/terrain_texture.ts:45](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/terrain_texture.ts#L45)
 
 ___
 
@@ -340,7 +340,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `create` | (`filePath`: `string`, `template`: `any`) => `T` | The child of MinecraftDataType to create. |
-| `filepath` | `string` | The filepath the MinecraftDataType can be written to with [toFile](../wiki/api/MinecraftDataType.md#tofile). |
+| `filepath` | `string` | The filepath the MinecraftDataType can be written to with [toFile](../wiki/MinecraftDataType#tofile). |
 | `json` | `string` | The source string this should be deserialized from. |
 
 #### Returns
@@ -351,21 +351,21 @@ An instance of the MinecraftDataType child provided.
 
 **`Remarks`**
 
-Creates an instace of a MinecraftDataType child from a source string, used in [fromFile](../wiki/api/MinecraftDataType.md#fromfile).
+Creates an instace of a MinecraftDataType child from a source string, used in [fromFile](../wiki/MinecraftDataType#fromfile).
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[deserialize](../wiki/api/MinecraftDataType.md#deserialize)
+[MinecraftDataType](../wiki/MinecraftDataType).[deserialize](../wiki/MinecraftDataType#deserialize)
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:83](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L83)
+[ts/app/types/minecraft.ts:83](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/minecraft.ts#L83)
 
 ___
 
 ### fileWithAddedTexture
 
-▸ **fileWithAddedTexture**(`name`, `textures`): [`File`](../wiki/api/Home.md#file)
+▸ **fileWithAddedTexture**(`name`, `textures`): [`File`](../wiki/API#file)
 
 #### Parameters
 
@@ -376,11 +376,11 @@ ___
 
 #### Returns
 
-[`File`](../wiki/api/Home.md#file)
+[`File`](../wiki/API#file)
 
 #### Defined in
 
-[ts/app/types/client/terrain_texture.ts:55](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/terrain_texture.ts#L55)
+[ts/app/types/client/terrain_texture.ts:55](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/terrain_texture.ts#L55)
 
 ___
 
@@ -399,7 +399,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `create` | (`filePath`: `string`, `template`: `any`) => `T` | The child of MinecraftDataType to create. |
-| `file` | [`File`](../wiki/api/Home.md#file) | The [File](../wiki/api/Home.md#file) object used to deserialize into this object. |
+| `file` | [`File`](../wiki/API#file) | The [File](../wiki/API#file) object used to deserialize into this object. |
 
 #### Returns
 
@@ -409,15 +409,15 @@ An instance of the MinecraftDataType child provided.
 
 **`Remarks`**
 
-Crates an instance of a MinecraftDataTypeChild from a [File](../wiki/api/Home.md#file).
+Crates an instance of a MinecraftDataTypeChild from a [File](../wiki/API#file).
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[fromFile](../wiki/api/MinecraftDataType.md#fromfile)
+[MinecraftDataType](../wiki/MinecraftDataType).[fromFile](../wiki/MinecraftDataType#fromfile)
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:108](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L108)
+[ts/app/types/minecraft.ts:108](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/minecraft.ts#L108)
 
 ___
 
@@ -442,7 +442,7 @@ ___
 
 `T`
 
-The deserialized file as a child of MinecraftDataType, or this object's [createFromTemplate](../wiki/api/MinecraftDataType.md#createfromtemplate) default if the file doesn't exist.
+The deserialized file as a child of MinecraftDataType, or this object's [createFromTemplate](../wiki/MinecraftDataType#createfromtemplate) default if the file doesn't exist.
 
 **`Remarks`**
 
@@ -450,8 +450,8 @@ Creates a MinecraftDataType object from a filepath, or a template if that filepa
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[fromPathOrTemplate](../wiki/api/MinecraftDataType.md#frompathortemplate)
+[MinecraftDataType](../wiki/MinecraftDataType).[fromPathOrTemplate](../wiki/MinecraftDataType#frompathortemplate)
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:118](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L118)
+[ts/app/types/minecraft.ts:118](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/minecraft.ts#L118)

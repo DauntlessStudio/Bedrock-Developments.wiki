@@ -2,14 +2,14 @@
 
 ## Implemented by
 
-- [`ServerItem`](../wiki/api/ServerItem.md)
+- [`ServerItem`](../wiki/ServerItem)
 
 ## Table of contents
 
 ### Properties
 
-- [format\_version](../wiki/api/IServerItem.md#format_version)
-- [minecraft:item](../wiki/api/IServerItem.md#minecraft:item)
+- [format\_version](../wiki/IServerItem#format_version)
+- [minecraft:item](../wiki/IServerItem#minecraft:item)
 
 ## Properties
 
@@ -19,14 +19,14 @@
 
 #### Defined in
 
-[ts/app/types/server/item.ts:7](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/item.ts#L7)
+[ts/app/types/server/item.ts:7](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/item.ts#L7)
 
 ___
 
 ### minecraft:item
 
-• **minecraft:item**: [`IServerItemItem`](../wiki/api/IServerItemItem.md)
+• **minecraft:item**: [`IServerItemItem`](../wiki/IServerItemItem)
 
 #### Defined in
 
-[ts/app/types/server/item.ts:8](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/item.ts#L8)
+[ts/app/types/server/item.ts:8](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/item.ts#L8)

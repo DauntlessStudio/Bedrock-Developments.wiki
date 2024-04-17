@@ -2,7 +2,7 @@
 
 ## Hierarchy
 
-- [`IClientEntityDescription`](../wiki/api/IClientEntityDescription.md)
+- [`IClientEntityDescription`](../wiki/IClientEntityDescription)
 
   ↳ **`IClientAttachableDescription`**
 
@@ -10,23 +10,23 @@
 
 ### Properties
 
-- [animation\_controllers](../wiki/api/IClientAttachableDescription.md#animation_controllers)
-- [animations](../wiki/api/IClientAttachableDescription.md#animations)
-- [enable\_attachables](../wiki/api/IClientAttachableDescription.md#enable_attachables)
-- [geometry](../wiki/api/IClientAttachableDescription.md#geometry)
-- [held\_item\_ignores\_lightning](../wiki/api/IClientAttachableDescription.md#held_item_ignores_lightning)
-- [hide\_armor](../wiki/api/IClientAttachableDescription.md#hide_armor)
-- [identifier](../wiki/api/IClientAttachableDescription.md#identifier)
-- [item](../wiki/api/IClientAttachableDescription.md#item)
-- [materials](../wiki/api/IClientAttachableDescription.md#materials)
-- [min\_engine\_version](../wiki/api/IClientAttachableDescription.md#min_engine_version)
-- [particle\_effects](../wiki/api/IClientAttachableDescription.md#particle_effects)
-- [particle\_emitters](../wiki/api/IClientAttachableDescription.md#particle_emitters)
-- [render\_controllers](../wiki/api/IClientAttachableDescription.md#render_controllers)
-- [scripts](../wiki/api/IClientAttachableDescription.md#scripts)
-- [sound\_effects](../wiki/api/IClientAttachableDescription.md#sound_effects)
-- [spawn\_egg](../wiki/api/IClientAttachableDescription.md#spawn_egg)
-- [textures](../wiki/api/IClientAttachableDescription.md#textures)
+- [animation\_controllers](../wiki/IClientAttachableDescription#animation_controllers)
+- [animations](../wiki/IClientAttachableDescription#animations)
+- [enable\_attachables](../wiki/IClientAttachableDescription#enable_attachables)
+- [geometry](../wiki/IClientAttachableDescription#geometry)
+- [held\_item\_ignores\_lightning](../wiki/IClientAttachableDescription#held_item_ignores_lightning)
+- [hide\_armor](../wiki/IClientAttachableDescription#hide_armor)
+- [identifier](../wiki/IClientAttachableDescription#identifier)
+- [item](../wiki/IClientAttachableDescription#item)
+- [materials](../wiki/IClientAttachableDescription#materials)
+- [min\_engine\_version](../wiki/IClientAttachableDescription#min_engine_version)
+- [particle\_effects](../wiki/IClientAttachableDescription#particle_effects)
+- [particle\_emitters](../wiki/IClientAttachableDescription#particle_emitters)
+- [render\_controllers](../wiki/IClientAttachableDescription#render_controllers)
+- [scripts](../wiki/IClientAttachableDescription#scripts)
+- [sound\_effects](../wiki/IClientAttachableDescription#sound_effects)
+- [spawn\_egg](../wiki/IClientAttachableDescription#spawn_egg)
+- [textures](../wiki/IClientAttachableDescription#textures)
 
 ## Properties
 
@@ -36,11 +36,11 @@
 
 #### Inherited from
 
-[IClientEntityDescription](../wiki/api/IClientEntityDescription.md).[animation_controllers](../wiki/api/IClientEntityDescription.md#animation_controllers)
+[IClientEntityDescription](../wiki/IClientEntityDescription).[animation_controllers](../wiki/IClientEntityDescription#animation_controllers)
 
 #### Defined in
 
-[ts/app/types/client/entity.ts:24](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/entity.ts#L24)
+[ts/app/types/client/entity.ts:24](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/entity.ts#L24)
 
 ___
 
@@ -50,11 +50,11 @@ ___
 
 #### Inherited from
 
-[IClientEntityDescription](../wiki/api/IClientEntityDescription.md).[animations](../wiki/api/IClientEntityDescription.md#animations)
+[IClientEntityDescription](../wiki/IClientEntityDescription).[animations](../wiki/IClientEntityDescription#animations)
 
 #### Defined in
 
-[ts/app/types/client/entity.ts:23](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/entity.ts#L23)
+[ts/app/types/client/entity.ts:23](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/entity.ts#L23)
 
 ___
 
@@ -64,11 +64,11 @@ ___
 
 #### Inherited from
 
-[IClientEntityDescription](../wiki/api/IClientEntityDescription.md).[enable_attachables](../wiki/api/IClientEntityDescription.md#enable_attachables)
+[IClientEntityDescription](../wiki/IClientEntityDescription).[enable_attachables](../wiki/IClientEntityDescription#enable_attachables)
 
 #### Defined in
 
-[ts/app/types/client/entity.ts:27](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/entity.ts#L27)
+[ts/app/types/client/entity.ts:27](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/entity.ts#L27)
 
 ___
 
@@ -78,11 +78,11 @@ ___
 
 #### Inherited from
 
-[IClientEntityDescription](../wiki/api/IClientEntityDescription.md).[geometry](../wiki/api/IClientEntityDescription.md#geometry)
+[IClientEntityDescription](../wiki/IClientEntityDescription).[geometry](../wiki/IClientEntityDescription#geometry)
 
 #### Defined in
 
-[ts/app/types/client/entity.ts:21](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/entity.ts#L21)
+[ts/app/types/client/entity.ts:21](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/entity.ts#L21)
 
 ___
 
@@ -92,11 +92,11 @@ ___
 
 #### Inherited from
 
-[IClientEntityDescription](../wiki/api/IClientEntityDescription.md).[held_item_ignores_lightning](../wiki/api/IClientEntityDescription.md#held_item_ignores_lightning)
+[IClientEntityDescription](../wiki/IClientEntityDescription).[held_item_ignores_lightning](../wiki/IClientEntityDescription#held_item_ignores_lightning)
 
 #### Defined in
 
-[ts/app/types/client/entity.ts:28](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/entity.ts#L28)
+[ts/app/types/client/entity.ts:28](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/entity.ts#L28)
 
 ___
 
@@ -106,11 +106,11 @@ ___
 
 #### Inherited from
 
-[IClientEntityDescription](../wiki/api/IClientEntityDescription.md).[hide_armor](../wiki/api/IClientEntityDescription.md#hide_armor)
+[IClientEntityDescription](../wiki/IClientEntityDescription).[hide_armor](../wiki/IClientEntityDescription#hide_armor)
 
 #### Defined in
 
-[ts/app/types/client/entity.ts:29](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/entity.ts#L29)
+[ts/app/types/client/entity.ts:29](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/entity.ts#L29)
 
 ___
 
@@ -120,11 +120,11 @@ ___
 
 #### Inherited from
 
-[IClientEntityDescription](../wiki/api/IClientEntityDescription.md).[identifier](../wiki/api/IClientEntityDescription.md#identifier)
+[IClientEntityDescription](../wiki/IClientEntityDescription).[identifier](../wiki/IClientEntityDescription#identifier)
 
 #### Defined in
 
-[ts/app/types/client/entity.ts:17](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/entity.ts#L17)
+[ts/app/types/client/entity.ts:17](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/entity.ts#L17)
 
 ___
 
@@ -134,11 +134,11 @@ ___
 
 #### Index signature
 
-▪ [key: [`Identifier`](../wiki/api/Home.md#identifier)]: `string`
+▪ [key: [`Identifier`](../wiki/API#identifier)]: `string`
 
 #### Defined in
 
-[ts/app/types/client/attachable.ts:15](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/attachable.ts#L15)
+[ts/app/types/client/attachable.ts:15](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/attachable.ts#L15)
 
 ___
 
@@ -148,11 +148,11 @@ ___
 
 #### Inherited from
 
-[IClientEntityDescription](../wiki/api/IClientEntityDescription.md).[materials](../wiki/api/IClientEntityDescription.md#materials)
+[IClientEntityDescription](../wiki/IClientEntityDescription).[materials](../wiki/IClientEntityDescription#materials)
 
 #### Defined in
 
-[ts/app/types/client/entity.ts:19](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/entity.ts#L19)
+[ts/app/types/client/entity.ts:19](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/entity.ts#L19)
 
 ___
 
@@ -162,11 +162,11 @@ ___
 
 #### Inherited from
 
-[IClientEntityDescription](../wiki/api/IClientEntityDescription.md).[min_engine_version](../wiki/api/IClientEntityDescription.md#min_engine_version)
+[IClientEntityDescription](../wiki/IClientEntityDescription).[min_engine_version](../wiki/IClientEntityDescription#min_engine_version)
 
 #### Defined in
 
-[ts/app/types/client/entity.ts:18](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/entity.ts#L18)
+[ts/app/types/client/entity.ts:18](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/entity.ts#L18)
 
 ___
 
@@ -176,11 +176,11 @@ ___
 
 #### Inherited from
 
-[IClientEntityDescription](../wiki/api/IClientEntityDescription.md).[particle_effects](../wiki/api/IClientEntityDescription.md#particle_effects)
+[IClientEntityDescription](../wiki/IClientEntityDescription).[particle_effects](../wiki/IClientEntityDescription#particle_effects)
 
 #### Defined in
 
-[ts/app/types/client/entity.ts:30](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/entity.ts#L30)
+[ts/app/types/client/entity.ts:30](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/entity.ts#L30)
 
 ___
 
@@ -190,39 +190,39 @@ ___
 
 #### Inherited from
 
-[IClientEntityDescription](../wiki/api/IClientEntityDescription.md).[particle_emitters](../wiki/api/IClientEntityDescription.md#particle_emitters)
+[IClientEntityDescription](../wiki/IClientEntityDescription).[particle_emitters](../wiki/IClientEntityDescription#particle_emitters)
 
 #### Defined in
 
-[ts/app/types/client/entity.ts:31](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/entity.ts#L31)
+[ts/app/types/client/entity.ts:31](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/entity.ts#L31)
 
 ___
 
 ### render\_controllers
 
-• `Optional` **render\_controllers**: [`MolangOption`](../wiki/api/Home.md#molangoption)[]
+• `Optional` **render\_controllers**: [`MolangOption`](../wiki/API#molangoption)[]
 
 #### Inherited from
 
-[IClientEntityDescription](../wiki/api/IClientEntityDescription.md).[render_controllers](../wiki/api/IClientEntityDescription.md#render_controllers)
+[IClientEntityDescription](../wiki/IClientEntityDescription).[render_controllers](../wiki/IClientEntityDescription#render_controllers)
 
 #### Defined in
 
-[ts/app/types/client/entity.ts:25](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/entity.ts#L25)
+[ts/app/types/client/entity.ts:25](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/entity.ts#L25)
 
 ___
 
 ### scripts
 
-• `Optional` **scripts**: [`IClientEntityScripts`](../wiki/api/IClientEntityScripts.md)
+• `Optional` **scripts**: [`IClientEntityScripts`](../wiki/IClientEntityScripts)
 
 #### Inherited from
 
-[IClientEntityDescription](../wiki/api/IClientEntityDescription.md).[scripts](../wiki/api/IClientEntityDescription.md#scripts)
+[IClientEntityDescription](../wiki/IClientEntityDescription).[scripts](../wiki/IClientEntityDescription#scripts)
 
 #### Defined in
 
-[ts/app/types/client/entity.ts:22](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/entity.ts#L22)
+[ts/app/types/client/entity.ts:22](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/entity.ts#L22)
 
 ___
 
@@ -232,25 +232,25 @@ ___
 
 #### Inherited from
 
-[IClientEntityDescription](../wiki/api/IClientEntityDescription.md).[sound_effects](../wiki/api/IClientEntityDescription.md#sound_effects)
+[IClientEntityDescription](../wiki/IClientEntityDescription).[sound_effects](../wiki/IClientEntityDescription#sound_effects)
 
 #### Defined in
 
-[ts/app/types/client/entity.ts:32](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/entity.ts#L32)
+[ts/app/types/client/entity.ts:32](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/entity.ts#L32)
 
 ___
 
 ### spawn\_egg
 
-• `Optional` **spawn\_egg**: [`IClientEntitySpawnEgg`](../wiki/api/IClientEntitySpawnEgg.md)
+• `Optional` **spawn\_egg**: [`IClientEntitySpawnEgg`](../wiki/IClientEntitySpawnEgg)
 
 #### Inherited from
 
-[IClientEntityDescription](../wiki/api/IClientEntityDescription.md).[spawn_egg](../wiki/api/IClientEntityDescription.md#spawn_egg)
+[IClientEntityDescription](../wiki/IClientEntityDescription).[spawn_egg](../wiki/IClientEntityDescription#spawn_egg)
 
 #### Defined in
 
-[ts/app/types/client/entity.ts:26](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/entity.ts#L26)
+[ts/app/types/client/entity.ts:26](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/entity.ts#L26)
 
 ___
 
@@ -260,8 +260,8 @@ ___
 
 #### Inherited from
 
-[IClientEntityDescription](../wiki/api/IClientEntityDescription.md).[textures](../wiki/api/IClientEntityDescription.md#textures)
+[IClientEntityDescription](../wiki/IClientEntityDescription).[textures](../wiki/IClientEntityDescription#textures)
 
 #### Defined in
 
-[ts/app/types/client/entity.ts:20](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/entity.ts#L20)
+[ts/app/types/client/entity.ts:20](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/entity.ts#L20)

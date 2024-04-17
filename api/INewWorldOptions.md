@@ -4,11 +4,11 @@
 
 ### Properties
 
-- [behavior\_pack\_manifest\_path](../wiki/api/INewWorldOptions.md#behavior_pack_manifest_path)
-- [flatworld](../wiki/api/INewWorldOptions.md#flatworld)
-- [gamemode](../wiki/api/INewWorldOptions.md#gamemode)
-- [resource\_pack\_manifest\_path](../wiki/api/INewWorldOptions.md#resource_pack_manifest_path)
-- [testworld](../wiki/api/INewWorldOptions.md#testworld)
+- [behavior\_pack\_manifest\_path](../wiki/INewWorldOptions#behavior_pack_manifest_path)
+- [flatworld](../wiki/INewWorldOptions#flatworld)
+- [gamemode](../wiki/INewWorldOptions#gamemode)
+- [resource\_pack\_manifest\_path](../wiki/INewWorldOptions#resource_pack_manifest_path)
+- [testworld](../wiki/INewWorldOptions#testworld)
 
 ## Properties
 
@@ -18,7 +18,7 @@
 
 #### Defined in
 
-[ts/app/types/world.ts:34](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/world.ts#L34)
+[ts/app/types/world.ts:34](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/world.ts#L34)
 
 ___
 
@@ -28,7 +28,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/world.ts:37](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/world.ts#L37)
+[ts/app/types/world.ts:37](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/world.ts#L37)
 
 ___
 
@@ -38,7 +38,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/world.ts:36](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/world.ts#L36)
+[ts/app/types/world.ts:36](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/world.ts#L36)
 
 ___
 
@@ -48,7 +48,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/world.ts:35](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/world.ts#L35)
+[ts/app/types/world.ts:35](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/world.ts#L35)
 
 ___
 
@@ -58,4 +58,4 @@ ___
 
 #### Defined in
 
-[ts/app/types/world.ts:38](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/world.ts#L38)
+[ts/app/types/world.ts:38](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/world.ts#L38)

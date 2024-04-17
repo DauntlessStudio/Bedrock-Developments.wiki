@@ -4,11 +4,11 @@
 
 ### Properties
 
-- [domain](../wiki/api/IServerEntityFilters.md#domain)
-- [operator](../wiki/api/IServerEntityFilters.md#operator)
-- [subject](../wiki/api/IServerEntityFilters.md#subject)
-- [test](../wiki/api/IServerEntityFilters.md#test)
-- [value](../wiki/api/IServerEntityFilters.md#value)
+- [domain](../wiki/IServerEntityFilters#domain)
+- [operator](../wiki/IServerEntityFilters#operator)
+- [subject](../wiki/IServerEntityFilters#subject)
+- [test](../wiki/IServerEntityFilters#test)
+- [value](../wiki/IServerEntityFilters#value)
 
 ## Properties
 
@@ -18,7 +18,7 @@
 
 #### Defined in
 
-[ts/app/types/server/entity.ts:178](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/entity.ts#L178)
+[ts/app/types/server/entity.ts:178](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/entity.ts#L178)
 
 ___
 
@@ -28,17 +28,17 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/entity.ts:177](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/entity.ts#L177)
+[ts/app/types/server/entity.ts:177](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/entity.ts#L177)
 
 ___
 
 ### subject
 
-• `Optional` **subject**: [`ServerEntityTarget`](../wiki/api/Home.md#serverentitytarget)
+• `Optional` **subject**: [`ServerEntityTarget`](../wiki/API#serverentitytarget)
 
 #### Defined in
 
-[ts/app/types/server/entity.ts:176](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/entity.ts#L176)
+[ts/app/types/server/entity.ts:176](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/entity.ts#L176)
 
 ___
 
@@ -48,7 +48,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/entity.ts:175](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/entity.ts#L175)
+[ts/app/types/server/entity.ts:175](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/entity.ts#L175)
 
 ___
 
@@ -58,4 +58,4 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/entity.ts:179](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/entity.ts#L179)
+[ts/app/types/server/entity.ts:179](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/entity.ts#L179)

@@ -8,21 +8,21 @@ A class for working with `.mcfunction` files.
 
 ### Constructors
 
-- [constructor](../wiki/api/MCFunction.md#constructor)
+- [constructor](../wiki/MCFunction#constructor)
 
 ### Properties
 
-- [files](../wiki/api/MCFunction.md#files)
+- [files](../wiki/MCFunction#files)
 
 ### Methods
 
-- [addCommand](../wiki/api/MCFunction.md#addcommand)
+- [addCommand](../wiki/MCFunction#addcommand)
 
 ## Constructors
 
 ### constructor
 
-• **new MCFunction**(`filepattern`): [`MCFunction`](../wiki/api/MCFunction.md)
+• **new MCFunction**(`filepattern`): [`MCFunction`](../wiki/MCFunction)
 
 #### Parameters
 
@@ -32,7 +32,7 @@ A class for working with `.mcfunction` files.
 
 #### Returns
 
-[`MCFunction`](../wiki/api/MCFunction.md)
+[`MCFunction`](../wiki/MCFunction)
 
 **`Remarks`**
 
@@ -40,21 +40,21 @@ Creates a list of files from the filepattern. Note that if no files match the fi
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:208](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L208)
+[ts/app/types/minecraft.ts:208](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/minecraft.ts#L208)
 
 ## Properties
 
 ### files
 
-• **files**: [`File`](../wiki/api/Home.md#file)[]
+• **files**: [`File`](../wiki/API#file)[]
 
 **`Remarks`**
 
-The mcfunction files handled by this class instance, as an array of [File](../wiki/api/Home.md#file)s.
+The mcfunction files handled by this class instance, as an array of [File](../wiki/API#file)s.
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:202](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L202)
+[ts/app/types/minecraft.ts:202](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/minecraft.ts#L202)
 
 ## Methods
 
@@ -82,4 +82,4 @@ Adds commands and optional comments.
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:222](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L222)
+[ts/app/types/minecraft.ts:222](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/minecraft.ts#L222)

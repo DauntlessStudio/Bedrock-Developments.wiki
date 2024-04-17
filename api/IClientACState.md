@@ -4,15 +4,15 @@
 
 ### Properties
 
-- [animations](../wiki/api/IClientACState.md#animations)
-- [blend\_transition](../wiki/api/IClientACState.md#blend_transition)
-- [blend\_via\_shortest\_path](../wiki/api/IClientACState.md#blend_via_shortest_path)
-- [on\_entry](../wiki/api/IClientACState.md#on_entry)
-- [on\_exit](../wiki/api/IClientACState.md#on_exit)
-- [particle\_effects](../wiki/api/IClientACState.md#particle_effects)
-- [sound\_effects](../wiki/api/IClientACState.md#sound_effects)
-- [transitions](../wiki/api/IClientACState.md#transitions)
-- [variables](../wiki/api/IClientACState.md#variables)
+- [animations](../wiki/IClientACState#animations)
+- [blend\_transition](../wiki/IClientACState#blend_transition)
+- [blend\_via\_shortest\_path](../wiki/IClientACState#blend_via_shortest_path)
+- [on\_entry](../wiki/IClientACState#on_entry)
+- [on\_exit](../wiki/IClientACState#on_exit)
+- [particle\_effects](../wiki/IClientACState#particle_effects)
+- [sound\_effects](../wiki/IClientACState#sound_effects)
+- [transitions](../wiki/IClientACState#transitions)
+- [variables](../wiki/IClientACState#variables)
 
 ## Properties
 
@@ -22,7 +22,7 @@
 
 #### Defined in
 
-[ts/app/types/client/animation_controller.ts:24](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/animation_controller.ts#L24)
+[ts/app/types/client/animation_controller.ts:24](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/animation_controller.ts#L24)
 
 ___
 
@@ -32,7 +32,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/animation_controller.ts:27](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/animation_controller.ts#L27)
+[ts/app/types/client/animation_controller.ts:27](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/animation_controller.ts#L27)
 
 ___
 
@@ -42,7 +42,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/animation_controller.ts:28](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/animation_controller.ts#L28)
+[ts/app/types/client/animation_controller.ts:28](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/animation_controller.ts#L28)
 
 ___
 
@@ -52,7 +52,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/animation_controller.ts:23](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/animation_controller.ts#L23)
+[ts/app/types/client/animation_controller.ts:23](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/animation_controller.ts#L23)
 
 ___
 
@@ -62,27 +62,27 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/animation_controller.ts:26](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/animation_controller.ts#L26)
+[ts/app/types/client/animation_controller.ts:26](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/animation_controller.ts#L26)
 
 ___
 
 ### particle\_effects
 
-• `Optional` **particle\_effects**: [`IClientACParticleEffects`](../wiki/api/IClientACParticleEffects.md)[]
+• `Optional` **particle\_effects**: [`IClientACParticleEffects`](../wiki/IClientACParticleEffects)[]
 
 #### Defined in
 
-[ts/app/types/client/animation_controller.ts:29](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/animation_controller.ts#L29)
+[ts/app/types/client/animation_controller.ts:29](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/animation_controller.ts#L29)
 
 ___
 
 ### sound\_effects
 
-• `Optional` **sound\_effects**: [`IClientACSoundEffects`](../wiki/api/IClientACSoundEffects.md)[]
+• `Optional` **sound\_effects**: [`IClientACSoundEffects`](../wiki/IClientACSoundEffects)[]
 
 #### Defined in
 
-[ts/app/types/client/animation_controller.ts:30](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/animation_controller.ts#L30)
+[ts/app/types/client/animation_controller.ts:30](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/animation_controller.ts#L30)
 
 ___
 
@@ -92,7 +92,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/animation_controller.ts:25](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/animation_controller.ts#L25)
+[ts/app/types/client/animation_controller.ts:25](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/animation_controller.ts#L25)
 
 ___
 
@@ -102,8 +102,8 @@ ___
 
 #### Index signature
 
-▪ [key: `string`]: [`IClientACSoundVariable`](../wiki/api/IClientACSoundVariable.md)
+▪ [key: `string`]: [`IClientACSoundVariable`](../wiki/IClientACSoundVariable)
 
 #### Defined in
 
-[ts/app/types/client/animation_controller.ts:31](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/animation_controller.ts#L31)
+[ts/app/types/client/animation_controller.ts:31](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/animation_controller.ts#L31)

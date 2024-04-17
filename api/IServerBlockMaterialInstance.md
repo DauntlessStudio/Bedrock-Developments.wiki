@@ -4,10 +4,10 @@
 
 ### Properties
 
-- [ambient\_occlusion](../wiki/api/IServerBlockMaterialInstance.md#ambient_occlusion)
-- [face\_dimming](../wiki/api/IServerBlockMaterialInstance.md#face_dimming)
-- [render\_method](../wiki/api/IServerBlockMaterialInstance.md#render_method)
-- [texture](../wiki/api/IServerBlockMaterialInstance.md#texture)
+- [ambient\_occlusion](../wiki/IServerBlockMaterialInstance#ambient_occlusion)
+- [face\_dimming](../wiki/IServerBlockMaterialInstance#face_dimming)
+- [render\_method](../wiki/IServerBlockMaterialInstance#render_method)
+- [texture](../wiki/IServerBlockMaterialInstance#texture)
 
 ## Properties
 
@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[ts/app/types/server/blocks.ts:96](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/blocks.ts#L96)
+[ts/app/types/server/blocks.ts:96](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/blocks.ts#L96)
 
 ___
 
@@ -27,7 +27,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/blocks.ts:95](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/blocks.ts#L95)
+[ts/app/types/server/blocks.ts:95](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/blocks.ts#L95)
 
 ___
 
@@ -37,7 +37,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/blocks.ts:94](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/blocks.ts#L94)
+[ts/app/types/server/blocks.ts:94](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/blocks.ts#L94)
 
 ___
 
@@ -47,4 +47,4 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/blocks.ts:93](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/blocks.ts#L93)
+[ts/app/types/server/blocks.ts:93](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/blocks.ts#L93)

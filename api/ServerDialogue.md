@@ -6,70 +6,70 @@ The parent class for all Minecraft data types, i.e. MinecraftServerClient.
 
 ## Hierarchy
 
-- [`MinecraftDataType`](../wiki/api/MinecraftDataType.md)
+- [`MinecraftDataType`](../wiki/MinecraftDataType)
 
   ↳ **`ServerDialogue`**
 
 ## Implements
 
-- [`IServerDialogue`](../wiki/api/IServerDialogue.md)
+- [`IServerDialogue`](../wiki/IServerDialogue)
 
 ## Table of contents
 
 ### Constructors
 
-- [constructor](../wiki/api/ServerDialogue.md#constructor)
+- [constructor](../wiki/ServerDialogue#constructor)
 
 ### Properties
 
-- [filePath](../wiki/api/ServerDialogue.md#filepath)
-- [format\_version](../wiki/api/ServerDialogue.md#format_version)
-- [minecraft:npc\_dialogue](../wiki/api/ServerDialogue.md#minecraft:npc_dialogue)
+- [filePath](../wiki/ServerDialogue#filepath)
+- [format\_version](../wiki/ServerDialogue#format_version)
+- [minecraft:npc\_dialogue](../wiki/ServerDialogue#minecraft:npc_dialogue)
 
 ### Accessors
 
-- [DirectoryPath](../wiki/api/ServerDialogue.md#directorypath)
+- [DirectoryPath](../wiki/ServerDialogue#directorypath)
 
 ### Methods
 
-- [addButtonToAllScenes](../wiki/api/ServerDialogue.md#addbuttontoallscenes)
-- [addScene](../wiki/api/ServerDialogue.md#addscene)
-- [addToAllButtonCommands](../wiki/api/ServerDialogue.md#addtoallbuttoncommands)
-- [addToAllCloseCommands](../wiki/api/ServerDialogue.md#addtoallclosecommands)
-- [addToAllOpenCommands](../wiki/api/ServerDialogue.md#addtoallopencommands)
-- [replacer](../wiki/api/ServerDialogue.md#replacer)
-- [serialize](../wiki/api/ServerDialogue.md#serialize)
-- [toFile](../wiki/api/ServerDialogue.md#tofile)
-- [createFilePath](../wiki/api/ServerDialogue.md#createfilepath)
-- [createFromTemplate](../wiki/api/ServerDialogue.md#createfromtemplate)
-- [deserialize](../wiki/api/ServerDialogue.md#deserialize)
-- [fromFile](../wiki/api/ServerDialogue.md#fromfile)
-- [fromPathOrTemplate](../wiki/api/ServerDialogue.md#frompathortemplate)
+- [addButtonToAllScenes](../wiki/ServerDialogue#addbuttontoallscenes)
+- [addScene](../wiki/ServerDialogue#addscene)
+- [addToAllButtonCommands](../wiki/ServerDialogue#addtoallbuttoncommands)
+- [addToAllCloseCommands](../wiki/ServerDialogue#addtoallclosecommands)
+- [addToAllOpenCommands](../wiki/ServerDialogue#addtoallopencommands)
+- [replacer](../wiki/ServerDialogue#replacer)
+- [serialize](../wiki/ServerDialogue#serialize)
+- [toFile](../wiki/ServerDialogue#tofile)
+- [createFilePath](../wiki/ServerDialogue#createfilepath)
+- [createFromTemplate](../wiki/ServerDialogue#createfromtemplate)
+- [deserialize](../wiki/ServerDialogue#deserialize)
+- [fromFile](../wiki/ServerDialogue#fromfile)
+- [fromPathOrTemplate](../wiki/ServerDialogue#frompathortemplate)
 
 ## Constructors
 
 ### constructor
 
-• **new ServerDialogue**(`filepath`, `template`): [`ServerDialogue`](../wiki/api/ServerDialogue.md)
+• **new ServerDialogue**(`filepath`, `template`): [`ServerDialogue`](../wiki/ServerDialogue)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `filepath` | `string` |
-| `template` | [`IServerDialogue`](../wiki/api/IServerDialogue.md) |
+| `template` | [`IServerDialogue`](../wiki/IServerDialogue) |
 
 #### Returns
 
-[`ServerDialogue`](../wiki/api/ServerDialogue.md)
+[`ServerDialogue`](../wiki/ServerDialogue)
 
 #### Overrides
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[constructor](../wiki/api/MinecraftDataType.md#constructor)
+[MinecraftDataType](../wiki/MinecraftDataType).[constructor](../wiki/MinecraftDataType#constructor)
 
 #### Defined in
 
-[ts/app/types/server/dialogue.ts:35](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/dialogue.ts#L35)
+[ts/app/types/server/dialogue.ts:35](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/dialogue.ts#L35)
 
 ## Properties
 
@@ -79,11 +79,11 @@ The parent class for all Minecraft data types, i.e. MinecraftServerClient.
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[filePath](../wiki/api/MinecraftDataType.md#filepath)
+[MinecraftDataType](../wiki/MinecraftDataType).[filePath](../wiki/MinecraftDataType#filepath)
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:23](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L23)
+[ts/app/types/minecraft.ts:23](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/minecraft.ts#L23)
 
 ___
 
@@ -93,11 +93,11 @@ ___
 
 #### Implementation of
 
-[IServerDialogue](../wiki/api/IServerDialogue.md).[format_version](../wiki/api/IServerDialogue.md#format_version)
+[IServerDialogue](../wiki/IServerDialogue).[format_version](../wiki/IServerDialogue#format_version)
 
 #### Defined in
 
-[ts/app/types/server/dialogue.ts:26](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/dialogue.ts#L26)
+[ts/app/types/server/dialogue.ts:26](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/dialogue.ts#L26)
 
 ___
 
@@ -109,15 +109,15 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `scenes` | [`IServerDialogueScene`](../wiki/api/IServerDialogueScene.md)[] |
+| `scenes` | [`IServerDialogueScene`](../wiki/IServerDialogueScene)[] |
 
 #### Implementation of
 
-[IServerDialogue](../wiki/api/IServerDialogue.md).[minecraft:npc_dialogue](../wiki/api/IServerDialogue.md#minecraft:npc_dialogue)
+[IServerDialogue](../wiki/IServerDialogue).[minecraft:npc_dialogue](../wiki/IServerDialogue#minecraft:npc_dialogue)
 
 #### Defined in
 
-[ts/app/types/server/dialogue.ts:27](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/dialogue.ts#L27)
+[ts/app/types/server/dialogue.ts:27](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/dialogue.ts#L27)
 
 ## Accessors
 
@@ -139,7 +139,7 @@ MinecraftDataType.DirectoryPath
 
 #### Defined in
 
-[ts/app/types/server/dialogue.ts:31](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/dialogue.ts#L31)
+[ts/app/types/server/dialogue.ts:31](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/dialogue.ts#L31)
 
 ## Methods
 
@@ -153,7 +153,7 @@ MinecraftDataType.DirectoryPath
 | :------ | :------ |
 | `button` | `Object` |
 | `button.commands` | `string`[] |
-| `button.name` | [`RawMessage`](../wiki/api/RawMessage.md) |
+| `button.name` | [`RawMessage`](../wiki/RawMessage) |
 
 #### Returns
 
@@ -161,7 +161,7 @@ MinecraftDataType.DirectoryPath
 
 #### Defined in
 
-[ts/app/types/server/dialogue.ts:54](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/dialogue.ts#L54)
+[ts/app/types/server/dialogue.ts:54](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/dialogue.ts#L54)
 
 ___
 
@@ -173,7 +173,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `scene` | [`IServerDialogueScene`](../wiki/api/IServerDialogueScene.md) |
+| `scene` | [`IServerDialogueScene`](../wiki/IServerDialogueScene) |
 
 #### Returns
 
@@ -181,7 +181,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/dialogue.ts:50](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/dialogue.ts#L50)
+[ts/app/types/server/dialogue.ts:50](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/dialogue.ts#L50)
 
 ___
 
@@ -201,7 +201,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/dialogue.ts:75](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/dialogue.ts#L75)
+[ts/app/types/server/dialogue.ts:75](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/dialogue.ts#L75)
 
 ___
 
@@ -221,7 +221,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/dialogue.ts:61](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/dialogue.ts#L61)
+[ts/app/types/server/dialogue.ts:61](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/dialogue.ts#L61)
 
 ___
 
@@ -241,7 +241,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/dialogue.ts:68](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/dialogue.ts#L68)
+[ts/app/types/server/dialogue.ts:68](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/dialogue.ts#L68)
 
 ___
 
@@ -262,11 +262,11 @@ ___
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[replacer](../wiki/api/MinecraftDataType.md#replacer)
+[MinecraftDataType](../wiki/MinecraftDataType).[replacer](../wiki/MinecraftDataType#replacer)
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:72](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L72)
+[ts/app/types/minecraft.ts:72](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/minecraft.ts#L72)
 
 ___
 
@@ -286,17 +286,17 @@ Serializes this object to a string.
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[serialize](../wiki/api/MinecraftDataType.md#serialize)
+[MinecraftDataType](../wiki/MinecraftDataType).[serialize](../wiki/MinecraftDataType#serialize)
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:63](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L63)
+[ts/app/types/minecraft.ts:63](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/minecraft.ts#L63)
 
 ___
 
 ### toFile
 
-▸ **toFile**(`handleExisting?`): [`File`](../wiki/api/Home.md#file)
+▸ **toFile**(`handleExisting?`): [`File`](../wiki/API#file)
 
 #### Parameters
 
@@ -306,21 +306,21 @@ ___
 
 #### Returns
 
-[`File`](../wiki/api/Home.md#file)
+[`File`](../wiki/API#file)
 
-A [File](../wiki/api/Home.md#file) object with this MinecraftDataType's filepath, and this object serialized as the file contents.
+A [File](../wiki/API#file) object with this MinecraftDataType's filepath, and this object serialized as the file contents.
 
 **`Remarks`**
 
-Creates a [File](../wiki/api/Home.md#file) object from this MinecraftDataType.
+Creates a [File](../wiki/API#file) object from this MinecraftDataType.
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[toFile](../wiki/api/MinecraftDataType.md#tofile)
+[MinecraftDataType](../wiki/MinecraftDataType).[toFile](../wiki/MinecraftDataType#tofile)
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:98](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L98)
+[ts/app/types/minecraft.ts:98](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/minecraft.ts#L98)
 
 ___
 
@@ -332,7 +332,7 @@ ___
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `nameData` | [`NameData`](../wiki/api/NameData.md) | The namedata to use when creating the filepath. |
+| `nameData` | [`NameData`](../wiki/NameData) | The namedata to use when creating the filepath. |
 
 #### Returns
 
@@ -342,45 +342,45 @@ The filepath as a string.
 
 **`Remarks`**
 
-Creates a filepath for this object type from a [NameData](../wiki/api/NameData.md).
+Creates a filepath for this object type from a [NameData](../wiki/NameData).
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[createFilePath](../wiki/api/MinecraftDataType.md#createfilepath)
+[MinecraftDataType](../wiki/MinecraftDataType).[createFilePath](../wiki/MinecraftDataType#createfilepath)
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:46](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L46)
+[ts/app/types/minecraft.ts:46](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/minecraft.ts#L46)
 
 ___
 
 ### createFromTemplate
 
-▸ **createFromTemplate**(`nameData`): [`ServerDialogue`](../wiki/api/ServerDialogue.md)
+▸ **createFromTemplate**(`nameData`): [`ServerDialogue`](../wiki/ServerDialogue)
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `nameData` | [`NameData`](../wiki/api/NameData.md) | The namedata to use for identifiers and the filepath. |
+| `nameData` | [`NameData`](../wiki/NameData) | The namedata to use for identifiers and the filepath. |
 
 #### Returns
 
-[`ServerDialogue`](../wiki/api/ServerDialogue.md)
+[`ServerDialogue`](../wiki/ServerDialogue)
 
 An instance of this data type.
 
 **`Remarks`**
 
-Creates a new instance of the data type using reasonable defaults from a [NameData](../wiki/api/NameData.md).
+Creates a new instance of the data type using reasonable defaults from a [NameData](../wiki/NameData).
 
 #### Overrides
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[createFromTemplate](../wiki/api/MinecraftDataType.md#createfromtemplate)
+[MinecraftDataType](../wiki/MinecraftDataType).[createFromTemplate](../wiki/MinecraftDataType#createfromtemplate)
 
 #### Defined in
 
-[ts/app/types/server/dialogue.ts:41](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/dialogue.ts#L41)
+[ts/app/types/server/dialogue.ts:41](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/dialogue.ts#L41)
 
 ___
 
@@ -399,7 +399,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `create` | (`filePath`: `string`, `template`: `any`) => `T` | The child of MinecraftDataType to create. |
-| `filepath` | `string` | The filepath the MinecraftDataType can be written to with [toFile](../wiki/api/MinecraftDataType.md#tofile). |
+| `filepath` | `string` | The filepath the MinecraftDataType can be written to with [toFile](../wiki/MinecraftDataType#tofile). |
 | `json` | `string` | The source string this should be deserialized from. |
 
 #### Returns
@@ -410,15 +410,15 @@ An instance of the MinecraftDataType child provided.
 
 **`Remarks`**
 
-Creates an instace of a MinecraftDataType child from a source string, used in [fromFile](../wiki/api/MinecraftDataType.md#fromfile).
+Creates an instace of a MinecraftDataType child from a source string, used in [fromFile](../wiki/MinecraftDataType#fromfile).
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[deserialize](../wiki/api/MinecraftDataType.md#deserialize)
+[MinecraftDataType](../wiki/MinecraftDataType).[deserialize](../wiki/MinecraftDataType#deserialize)
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:83](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L83)
+[ts/app/types/minecraft.ts:83](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/minecraft.ts#L83)
 
 ___
 
@@ -437,7 +437,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `create` | (`filePath`: `string`, `template`: `any`) => `T` | The child of MinecraftDataType to create. |
-| `file` | [`File`](../wiki/api/Home.md#file) | The [File](../wiki/api/Home.md#file) object used to deserialize into this object. |
+| `file` | [`File`](../wiki/API#file) | The [File](../wiki/API#file) object used to deserialize into this object. |
 
 #### Returns
 
@@ -447,15 +447,15 @@ An instance of the MinecraftDataType child provided.
 
 **`Remarks`**
 
-Crates an instance of a MinecraftDataTypeChild from a [File](../wiki/api/Home.md#file).
+Crates an instance of a MinecraftDataTypeChild from a [File](../wiki/API#file).
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[fromFile](../wiki/api/MinecraftDataType.md#fromfile)
+[MinecraftDataType](../wiki/MinecraftDataType).[fromFile](../wiki/MinecraftDataType#fromfile)
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:108](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L108)
+[ts/app/types/minecraft.ts:108](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/minecraft.ts#L108)
 
 ___
 
@@ -480,7 +480,7 @@ ___
 
 `T`
 
-The deserialized file as a child of MinecraftDataType, or this object's [createFromTemplate](../wiki/api/MinecraftDataType.md#createfromtemplate) default if the file doesn't exist.
+The deserialized file as a child of MinecraftDataType, or this object's [createFromTemplate](../wiki/MinecraftDataType#createfromtemplate) default if the file doesn't exist.
 
 **`Remarks`**
 
@@ -488,8 +488,8 @@ Creates a MinecraftDataType object from a filepath, or a template if that filepa
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[fromPathOrTemplate](../wiki/api/MinecraftDataType.md#frompathortemplate)
+[MinecraftDataType](../wiki/MinecraftDataType).[fromPathOrTemplate](../wiki/MinecraftDataType#frompathortemplate)
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:118](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L118)
+[ts/app/types/minecraft.ts:118](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/minecraft.ts#L118)

@@ -4,10 +4,10 @@
 
 ### Properties
 
-- [bind\_to\_actor](../wiki/api/IClientACParticleEffects.md#bind_to_actor)
-- [effect](../wiki/api/IClientACParticleEffects.md#effect)
-- [locator](../wiki/api/IClientACParticleEffects.md#locator)
-- [pre\_effect\_script](../wiki/api/IClientACParticleEffects.md#pre_effect_script)
+- [bind\_to\_actor](../wiki/IClientACParticleEffects#bind_to_actor)
+- [effect](../wiki/IClientACParticleEffects#effect)
+- [locator](../wiki/IClientACParticleEffects#locator)
+- [pre\_effect\_script](../wiki/IClientACParticleEffects#pre_effect_script)
 
 ## Properties
 
@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[ts/app/types/client/animation_controller.ts:37](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/animation_controller.ts#L37)
+[ts/app/types/client/animation_controller.ts:37](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/animation_controller.ts#L37)
 
 ___
 
@@ -27,7 +27,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/animation_controller.ts:38](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/animation_controller.ts#L38)
+[ts/app/types/client/animation_controller.ts:38](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/animation_controller.ts#L38)
 
 ___
 
@@ -37,7 +37,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/animation_controller.ts:39](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/animation_controller.ts#L39)
+[ts/app/types/client/animation_controller.ts:39](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/animation_controller.ts#L39)
 
 ___
 
@@ -47,4 +47,4 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/animation_controller.ts:40](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/animation_controller.ts#L40)
+[ts/app/types/client/animation_controller.ts:40](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/animation_controller.ts#L40)

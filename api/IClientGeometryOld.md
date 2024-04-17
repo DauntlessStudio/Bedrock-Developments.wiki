@@ -4,22 +4,22 @@
 
 ### Properties
 
-- [bones](../wiki/api/IClientGeometryOld.md#bones)
-- [textureheight](../wiki/api/IClientGeometryOld.md#textureheight)
-- [texturewidth](../wiki/api/IClientGeometryOld.md#texturewidth)
-- [visible\_bounds\_height](../wiki/api/IClientGeometryOld.md#visible_bounds_height)
-- [visible\_bounds\_offset](../wiki/api/IClientGeometryOld.md#visible_bounds_offset)
-- [visible\_bounds\_width](../wiki/api/IClientGeometryOld.md#visible_bounds_width)
+- [bones](../wiki/IClientGeometryOld#bones)
+- [textureheight](../wiki/IClientGeometryOld#textureheight)
+- [texturewidth](../wiki/IClientGeometryOld#texturewidth)
+- [visible\_bounds\_height](../wiki/IClientGeometryOld#visible_bounds_height)
+- [visible\_bounds\_offset](../wiki/IClientGeometryOld#visible_bounds_offset)
+- [visible\_bounds\_width](../wiki/IClientGeometryOld#visible_bounds_width)
 
 ## Properties
 
 ### bones
 
-• **bones**: [`IClientGeometryBone`](../wiki/api/IClientGeometryBone.md)[]
+• **bones**: [`IClientGeometryBone`](../wiki/IClientGeometryBone)[]
 
 #### Defined in
 
-[ts/app/types/client/geometry.ts:33](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/geometry.ts#L33)
+[ts/app/types/client/geometry.ts:33](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/geometry.ts#L33)
 
 ___
 
@@ -29,7 +29,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/geometry.ts:29](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/geometry.ts#L29)
+[ts/app/types/client/geometry.ts:29](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/geometry.ts#L29)
 
 ___
 
@@ -39,7 +39,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/geometry.ts:28](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/geometry.ts#L28)
+[ts/app/types/client/geometry.ts:28](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/geometry.ts#L28)
 
 ___
 
@@ -49,17 +49,17 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/geometry.ts:31](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/geometry.ts#L31)
+[ts/app/types/client/geometry.ts:31](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/geometry.ts#L31)
 
 ___
 
 ### visible\_bounds\_offset
 
-• **visible\_bounds\_offset**: [`MolangTripleArray`](../wiki/api/Home.md#molangtriplearray)
+• **visible\_bounds\_offset**: [`MolangTripleArray`](../wiki/API#molangtriplearray)
 
 #### Defined in
 
-[ts/app/types/client/geometry.ts:32](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/geometry.ts#L32)
+[ts/app/types/client/geometry.ts:32](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/geometry.ts#L32)
 
 ___
 
@@ -69,4 +69,4 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/geometry.ts:30](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/geometry.ts#L30)
+[ts/app/types/client/geometry.ts:30](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/geometry.ts#L30)

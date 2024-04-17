@@ -2,14 +2,14 @@
 
 ## Implemented by
 
-- [`ClientEntity`](../wiki/api/ClientEntity.md)
+- [`ClientEntity`](../wiki/ClientEntity)
 
 ## Table of contents
 
 ### Properties
 
-- [format\_version](../wiki/api/IClientEntity.md#format_version)
-- [minecraft:client\_entity](../wiki/api/IClientEntity.md#minecraft:client_entity)
+- [format\_version](../wiki/IClientEntity#format_version)
+- [minecraft:client\_entity](../wiki/IClientEntity#minecraft:client_entity)
 
 ## Properties
 
@@ -19,7 +19,7 @@
 
 #### Defined in
 
-[ts/app/types/client/entity.ts:7](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/entity.ts#L7)
+[ts/app/types/client/entity.ts:7](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/entity.ts#L7)
 
 ___
 
@@ -31,8 +31,8 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `description` | [`IClientEntityDescription`](../wiki/api/IClientEntityDescription.md) |
+| `description` | [`IClientEntityDescription`](../wiki/IClientEntityDescription) |
 
 #### Defined in
 
-[ts/app/types/client/entity.ts:8](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/entity.ts#L8)
+[ts/app/types/client/entity.ts:8](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/entity.ts#L8)

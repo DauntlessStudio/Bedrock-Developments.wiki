@@ -4,20 +4,20 @@
 
 ### Properties
 
-- [position](../wiki/api/IClientAnimationBone.md#position)
-- [relative\_to](../wiki/api/IClientAnimationBone.md#relative_to)
-- [rotation](../wiki/api/IClientAnimationBone.md#rotation)
-- [scale](../wiki/api/IClientAnimationBone.md#scale)
+- [position](../wiki/IClientAnimationBone#position)
+- [relative\_to](../wiki/IClientAnimationBone#relative_to)
+- [rotation](../wiki/IClientAnimationBone#rotation)
+- [scale](../wiki/IClientAnimationBone#scale)
 
 ## Properties
 
 ### position
 
-• `Optional` **position**: [`MolangTripleArray`](../wiki/api/Home.md#molangtriplearray) \| \{ `[key: `${number}`]`: [`MolangTripleArray`](../wiki/api/Home.md#molangtriplearray);  }
+• `Optional` **position**: [`MolangTripleArray`](../wiki/API#molangtriplearray) \| \{ `[key: `${number}`]`: [`MolangTripleArray`](../wiki/API#molangtriplearray);  }
 
 #### Defined in
 
-[ts/app/types/client/animation.ts:42](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/animation.ts#L42)
+[ts/app/types/client/animation.ts:42](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/animation.ts#L42)
 
 ___
 
@@ -33,24 +33,24 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/animation.ts:48](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/animation.ts#L48)
+[ts/app/types/client/animation.ts:48](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/animation.ts#L48)
 
 ___
 
 ### rotation
 
-• `Optional` **rotation**: [`MolangTripleArray`](../wiki/api/Home.md#molangtriplearray) \| \{ `[key: `${number}`]`: [`MolangTripleArray`](../wiki/api/Home.md#molangtriplearray);  }
+• `Optional` **rotation**: [`MolangTripleArray`](../wiki/API#molangtriplearray) \| \{ `[key: `${number}`]`: [`MolangTripleArray`](../wiki/API#molangtriplearray);  }
 
 #### Defined in
 
-[ts/app/types/client/animation.ts:39](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/animation.ts#L39)
+[ts/app/types/client/animation.ts:39](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/animation.ts#L39)
 
 ___
 
 ### scale
 
-• `Optional` **scale**: [`MolangTripleArray`](../wiki/api/Home.md#molangtriplearray) \| \{ `[key: `${number}`]`: [`MolangTripleArray`](../wiki/api/Home.md#molangtriplearray);  }
+• `Optional` **scale**: [`MolangTripleArray`](../wiki/API#molangtriplearray) \| \{ `[key: `${number}`]`: [`MolangTripleArray`](../wiki/API#molangtriplearray);  }
 
 #### Defined in
 
-[ts/app/types/client/animation.ts:45](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/animation.ts#L45)
+[ts/app/types/client/animation.ts:45](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/animation.ts#L45)

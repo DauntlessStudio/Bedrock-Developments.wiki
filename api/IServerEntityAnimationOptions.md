@@ -4,7 +4,7 @@
 
 ### Properties
 
-- [createScriptEntry](../wiki/api/IServerEntityAnimationOptions.md#createscriptentry)
+- [createScriptEntry](../wiki/IServerEntityAnimationOptions#createscriptentry)
 
 ## Properties
 
@@ -14,4 +14,4 @@
 
 #### Defined in
 
-[ts/app/types/server/entity.ts:234](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/entity.ts#L234)
+[ts/app/types/server/entity.ts:234](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/entity.ts#L234)

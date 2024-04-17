@@ -6,67 +6,67 @@ The parent class for all Minecraft data types, i.e. MinecraftServerClient.
 
 ## Hierarchy
 
-- [`MinecraftDataType`](../wiki/api/MinecraftDataType.md)
+- [`MinecraftDataType`](../wiki/MinecraftDataType)
 
   ↳ **`ServerAnimationController`**
 
 ## Implements
 
-- [`IServerAnimationController`](../wiki/api/IServerAnimationController.md)
+- [`IServerAnimationController`](../wiki/IServerAnimationController)
 
 ## Table of contents
 
 ### Constructors
 
-- [constructor](../wiki/api/ServerAnimationController.md#constructor)
+- [constructor](../wiki/ServerAnimationController#constructor)
 
 ### Properties
 
-- [animation\_controllers](../wiki/api/ServerAnimationController.md#animation_controllers)
-- [filePath](../wiki/api/ServerAnimationController.md#filepath)
-- [format\_version](../wiki/api/ServerAnimationController.md#format_version)
+- [animation\_controllers](../wiki/ServerAnimationController#animation_controllers)
+- [filePath](../wiki/ServerAnimationController#filepath)
+- [format\_version](../wiki/ServerAnimationController#format_version)
 
 ### Accessors
 
-- [DirectoryPath](../wiki/api/ServerAnimationController.md#directorypath)
+- [DirectoryPath](../wiki/ServerAnimationController#directorypath)
 
 ### Methods
 
-- [addAnimationController](../wiki/api/ServerAnimationController.md#addanimationcontroller)
-- [addState](../wiki/api/ServerAnimationController.md#addstate)
-- [replacer](../wiki/api/ServerAnimationController.md#replacer)
-- [serialize](../wiki/api/ServerAnimationController.md#serialize)
-- [toFile](../wiki/api/ServerAnimationController.md#tofile)
-- [createFilePath](../wiki/api/ServerAnimationController.md#createfilepath)
-- [createFromTemplate](../wiki/api/ServerAnimationController.md#createfromtemplate)
-- [deserialize](../wiki/api/ServerAnimationController.md#deserialize)
-- [fromFile](../wiki/api/ServerAnimationController.md#fromfile)
-- [fromPathOrTemplate](../wiki/api/ServerAnimationController.md#frompathortemplate)
+- [addAnimationController](../wiki/ServerAnimationController#addanimationcontroller)
+- [addState](../wiki/ServerAnimationController#addstate)
+- [replacer](../wiki/ServerAnimationController#replacer)
+- [serialize](../wiki/ServerAnimationController#serialize)
+- [toFile](../wiki/ServerAnimationController#tofile)
+- [createFilePath](../wiki/ServerAnimationController#createfilepath)
+- [createFromTemplate](../wiki/ServerAnimationController#createfromtemplate)
+- [deserialize](../wiki/ServerAnimationController#deserialize)
+- [fromFile](../wiki/ServerAnimationController#fromfile)
+- [fromPathOrTemplate](../wiki/ServerAnimationController#frompathortemplate)
 
 ## Constructors
 
 ### constructor
 
-• **new ServerAnimationController**(`filepath`, `template`): [`ServerAnimationController`](../wiki/api/ServerAnimationController.md)
+• **new ServerAnimationController**(`filepath`, `template`): [`ServerAnimationController`](../wiki/ServerAnimationController)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `filepath` | `string` |
-| `template` | [`IServerAnimationController`](../wiki/api/IServerAnimationController.md) |
+| `template` | [`IServerAnimationController`](../wiki/IServerAnimationController) |
 
 #### Returns
 
-[`ServerAnimationController`](../wiki/api/ServerAnimationController.md)
+[`ServerAnimationController`](../wiki/ServerAnimationController)
 
 #### Overrides
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[constructor](../wiki/api/MinecraftDataType.md#constructor)
+[MinecraftDataType](../wiki/MinecraftDataType).[constructor](../wiki/MinecraftDataType#constructor)
 
 #### Defined in
 
-[ts/app/types/server/animation_controller.ts:39](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/animation_controller.ts#L39)
+[ts/app/types/server/animation_controller.ts:39](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/animation_controller.ts#L39)
 
 ## Properties
 
@@ -76,15 +76,15 @@ The parent class for all Minecraft data types, i.e. MinecraftServerClient.
 
 #### Index signature
 
-▪ [key: [`ServerACName`](../wiki/api/Home.md#serveracname)]: [`IServerAC`](../wiki/api/IServerAC.md)
+▪ [key: [`ServerACName`](../wiki/API#serveracname)]: [`IServerAC`](../wiki/IServerAC)
 
 #### Implementation of
 
-[IServerAnimationController](../wiki/api/IServerAnimationController.md).[animation_controllers](../wiki/api/IServerAnimationController.md#animation_controllers)
+[IServerAnimationController](../wiki/IServerAnimationController).[animation_controllers](../wiki/IServerAnimationController#animation_controllers)
 
 #### Defined in
 
-[ts/app/types/server/animation_controller.ts:31](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/animation_controller.ts#L31)
+[ts/app/types/server/animation_controller.ts:31](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/animation_controller.ts#L31)
 
 ___
 
@@ -94,11 +94,11 @@ ___
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[filePath](../wiki/api/MinecraftDataType.md#filepath)
+[MinecraftDataType](../wiki/MinecraftDataType).[filePath](../wiki/MinecraftDataType#filepath)
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:23](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L23)
+[ts/app/types/minecraft.ts:23](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/minecraft.ts#L23)
 
 ___
 
@@ -108,11 +108,11 @@ ___
 
 #### Implementation of
 
-[IServerAnimationController](../wiki/api/IServerAnimationController.md).[format_version](../wiki/api/IServerAnimationController.md#format_version)
+[IServerAnimationController](../wiki/IServerAnimationController).[format_version](../wiki/IServerAnimationController#format_version)
 
 #### Defined in
 
-[ts/app/types/server/animation_controller.ts:30](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/animation_controller.ts#L30)
+[ts/app/types/server/animation_controller.ts:30](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/animation_controller.ts#L30)
 
 ## Accessors
 
@@ -134,7 +134,7 @@ MinecraftDataType.DirectoryPath
 
 #### Defined in
 
-[ts/app/types/server/animation_controller.ts:35](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/animation_controller.ts#L35)
+[ts/app/types/server/animation_controller.ts:35](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/animation_controller.ts#L35)
 
 ## Methods
 
@@ -147,7 +147,7 @@ MinecraftDataType.DirectoryPath
 | Name | Type |
 | :------ | :------ |
 | `key` | \`controller.animation.$\{string}\` |
-| `controller?` | [`IServerAC`](../wiki/api/IServerAC.md) |
+| `controller?` | [`IServerAC`](../wiki/IServerAC) |
 
 #### Returns
 
@@ -155,7 +155,7 @@ MinecraftDataType.DirectoryPath
 
 #### Defined in
 
-[ts/app/types/server/animation_controller.ts:52](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/animation_controller.ts#L52)
+[ts/app/types/server/animation_controller.ts:52](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/animation_controller.ts#L52)
 
 ___
 
@@ -169,7 +169,7 @@ ___
 | :------ | :------ |
 | `key` | \`controller.animation.$\{string}\` |
 | `stateName` | `string` |
-| `state` | [`IServerACState`](../wiki/api/IServerACState.md) |
+| `state` | [`IServerACState`](../wiki/IServerACState) |
 
 #### Returns
 
@@ -177,7 +177,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/animation_controller.ts:61](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/animation_controller.ts#L61)
+[ts/app/types/server/animation_controller.ts:61](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/animation_controller.ts#L61)
 
 ___
 
@@ -198,11 +198,11 @@ ___
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[replacer](../wiki/api/MinecraftDataType.md#replacer)
+[MinecraftDataType](../wiki/MinecraftDataType).[replacer](../wiki/MinecraftDataType#replacer)
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:72](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L72)
+[ts/app/types/minecraft.ts:72](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/minecraft.ts#L72)
 
 ___
 
@@ -222,17 +222,17 @@ Serializes this object to a string.
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[serialize](../wiki/api/MinecraftDataType.md#serialize)
+[MinecraftDataType](../wiki/MinecraftDataType).[serialize](../wiki/MinecraftDataType#serialize)
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:63](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L63)
+[ts/app/types/minecraft.ts:63](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/minecraft.ts#L63)
 
 ___
 
 ### toFile
 
-▸ **toFile**(`handleExisting?`): [`File`](../wiki/api/Home.md#file)
+▸ **toFile**(`handleExisting?`): [`File`](../wiki/API#file)
 
 #### Parameters
 
@@ -242,21 +242,21 @@ ___
 
 #### Returns
 
-[`File`](../wiki/api/Home.md#file)
+[`File`](../wiki/API#file)
 
-A [File](../wiki/api/Home.md#file) object with this MinecraftDataType's filepath, and this object serialized as the file contents.
+A [File](../wiki/API#file) object with this MinecraftDataType's filepath, and this object serialized as the file contents.
 
 **`Remarks`**
 
-Creates a [File](../wiki/api/Home.md#file) object from this MinecraftDataType.
+Creates a [File](../wiki/API#file) object from this MinecraftDataType.
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[toFile](../wiki/api/MinecraftDataType.md#tofile)
+[MinecraftDataType](../wiki/MinecraftDataType).[toFile](../wiki/MinecraftDataType#tofile)
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:98](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L98)
+[ts/app/types/minecraft.ts:98](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/minecraft.ts#L98)
 
 ___
 
@@ -268,7 +268,7 @@ ___
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `nameData` | [`NameData`](../wiki/api/NameData.md) | The namedata to use when creating the filepath. |
+| `nameData` | [`NameData`](../wiki/NameData) | The namedata to use when creating the filepath. |
 
 #### Returns
 
@@ -278,45 +278,45 @@ The filepath as a string.
 
 **`Remarks`**
 
-Creates a filepath for this object type from a [NameData](../wiki/api/NameData.md).
+Creates a filepath for this object type from a [NameData](../wiki/NameData).
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[createFilePath](../wiki/api/MinecraftDataType.md#createfilepath)
+[MinecraftDataType](../wiki/MinecraftDataType).[createFilePath](../wiki/MinecraftDataType#createfilepath)
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:46](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L46)
+[ts/app/types/minecraft.ts:46](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/minecraft.ts#L46)
 
 ___
 
 ### createFromTemplate
 
-▸ **createFromTemplate**(`nameData`): [`ServerAnimationController`](../wiki/api/ServerAnimationController.md)
+▸ **createFromTemplate**(`nameData`): [`ServerAnimationController`](../wiki/ServerAnimationController)
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `nameData` | [`NameData`](../wiki/api/NameData.md) | The namedata to use for identifiers and the filepath. |
+| `nameData` | [`NameData`](../wiki/NameData) | The namedata to use for identifiers and the filepath. |
 
 #### Returns
 
-[`ServerAnimationController`](../wiki/api/ServerAnimationController.md)
+[`ServerAnimationController`](../wiki/ServerAnimationController)
 
 An instance of this data type.
 
 **`Remarks`**
 
-Creates a new instance of the data type using reasonable defaults from a [NameData](../wiki/api/NameData.md).
+Creates a new instance of the data type using reasonable defaults from a [NameData](../wiki/NameData).
 
 #### Overrides
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[createFromTemplate](../wiki/api/MinecraftDataType.md#createfromtemplate)
+[MinecraftDataType](../wiki/MinecraftDataType).[createFromTemplate](../wiki/MinecraftDataType#createfromtemplate)
 
 #### Defined in
 
-[ts/app/types/server/animation_controller.ts:45](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/animation_controller.ts#L45)
+[ts/app/types/server/animation_controller.ts:45](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/animation_controller.ts#L45)
 
 ___
 
@@ -335,7 +335,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `create` | (`filePath`: `string`, `template`: `any`) => `T` | The child of MinecraftDataType to create. |
-| `filepath` | `string` | The filepath the MinecraftDataType can be written to with [toFile](../wiki/api/MinecraftDataType.md#tofile). |
+| `filepath` | `string` | The filepath the MinecraftDataType can be written to with [toFile](../wiki/MinecraftDataType#tofile). |
 | `json` | `string` | The source string this should be deserialized from. |
 
 #### Returns
@@ -346,15 +346,15 @@ An instance of the MinecraftDataType child provided.
 
 **`Remarks`**
 
-Creates an instace of a MinecraftDataType child from a source string, used in [fromFile](../wiki/api/MinecraftDataType.md#fromfile).
+Creates an instace of a MinecraftDataType child from a source string, used in [fromFile](../wiki/MinecraftDataType#fromfile).
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[deserialize](../wiki/api/MinecraftDataType.md#deserialize)
+[MinecraftDataType](../wiki/MinecraftDataType).[deserialize](../wiki/MinecraftDataType#deserialize)
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:83](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L83)
+[ts/app/types/minecraft.ts:83](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/minecraft.ts#L83)
 
 ___
 
@@ -373,7 +373,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `create` | (`filePath`: `string`, `template`: `any`) => `T` | The child of MinecraftDataType to create. |
-| `file` | [`File`](../wiki/api/Home.md#file) | The [File](../wiki/api/Home.md#file) object used to deserialize into this object. |
+| `file` | [`File`](../wiki/API#file) | The [File](../wiki/API#file) object used to deserialize into this object. |
 
 #### Returns
 
@@ -383,15 +383,15 @@ An instance of the MinecraftDataType child provided.
 
 **`Remarks`**
 
-Crates an instance of a MinecraftDataTypeChild from a [File](../wiki/api/Home.md#file).
+Crates an instance of a MinecraftDataTypeChild from a [File](../wiki/API#file).
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[fromFile](../wiki/api/MinecraftDataType.md#fromfile)
+[MinecraftDataType](../wiki/MinecraftDataType).[fromFile](../wiki/MinecraftDataType#fromfile)
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:108](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L108)
+[ts/app/types/minecraft.ts:108](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/minecraft.ts#L108)
 
 ___
 
@@ -416,7 +416,7 @@ ___
 
 `T`
 
-The deserialized file as a child of MinecraftDataType, or this object's [createFromTemplate](../wiki/api/MinecraftDataType.md#createfromtemplate) default if the file doesn't exist.
+The deserialized file as a child of MinecraftDataType, or this object's [createFromTemplate](../wiki/MinecraftDataType#createfromtemplate) default if the file doesn't exist.
 
 **`Remarks`**
 
@@ -424,8 +424,8 @@ Creates a MinecraftDataType object from a filepath, or a template if that filepa
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[fromPathOrTemplate](../wiki/api/MinecraftDataType.md#frompathortemplate)
+[MinecraftDataType](../wiki/MinecraftDataType).[fromPathOrTemplate](../wiki/MinecraftDataType#frompathortemplate)
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:118](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L118)
+[ts/app/types/minecraft.ts:118](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/minecraft.ts#L118)

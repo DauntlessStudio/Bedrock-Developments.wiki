@@ -2,15 +2,15 @@
 
 ## Implemented by
 
-- [`ClientItemTexture`](../wiki/api/ClientItemTexture.md)
+- [`ClientItemTexture`](../wiki/ClientItemTexture)
 
 ## Table of contents
 
 ### Properties
 
-- [resource\_pack\_name](../wiki/api/IClientItemTexture.md#resource_pack_name)
-- [texture\_data](../wiki/api/IClientItemTexture.md#texture_data)
-- [texture\_name](../wiki/api/IClientItemTexture.md#texture_name)
+- [resource\_pack\_name](../wiki/IClientItemTexture#resource_pack_name)
+- [texture\_data](../wiki/IClientItemTexture#texture_data)
+- [texture\_name](../wiki/IClientItemTexture#texture_name)
 
 ## Properties
 
@@ -20,7 +20,7 @@
 
 #### Defined in
 
-[ts/app/types/client/item_texture.ts:6](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/item_texture.ts#L6)
+[ts/app/types/client/item_texture.ts:6](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/item_texture.ts#L6)
 
 ___
 
@@ -34,7 +34,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/item_texture.ts:8](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/item_texture.ts#L8)
+[ts/app/types/client/item_texture.ts:8](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/item_texture.ts#L8)
 
 ___
 
@@ -44,4 +44,4 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/item_texture.ts:7](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/item_texture.ts#L7)
+[ts/app/types/client/item_texture.ts:7](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/item_texture.ts#L7)

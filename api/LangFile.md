@@ -8,22 +8,22 @@ A class for working with lang files.
 
 ### Constructors
 
-- [constructor](../wiki/api/LangFile.md#constructor)
+- [constructor](../wiki/LangFile#constructor)
 
 ### Properties
 
-- [files](../wiki/api/LangFile.md#files)
+- [files](../wiki/LangFile#files)
 
 ### Methods
 
-- [addToCategory](../wiki/api/LangFile.md#addtocategory)
-- [addToAllLangs](../wiki/api/LangFile.md#addtoalllangs)
+- [addToCategory](../wiki/LangFile#addtocategory)
+- [addToAllLangs](../wiki/LangFile#addtoalllangs)
 
 ## Constructors
 
 ### constructor
 
-• **new LangFile**(`filepattern`): [`LangFile`](../wiki/api/LangFile.md)
+• **new LangFile**(`filepattern`): [`LangFile`](../wiki/LangFile)
 
 #### Parameters
 
@@ -33,7 +33,7 @@ A class for working with lang files.
 
 #### Returns
 
-[`LangFile`](../wiki/api/LangFile.md)
+[`LangFile`](../wiki/LangFile)
 
 **`Remarks`**
 
@@ -41,21 +41,21 @@ Gets a list of files from a glob pattern. Note that any valid pattern will work 
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:143](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L143)
+[ts/app/types/minecraft.ts:143](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/minecraft.ts#L143)
 
 ## Properties
 
 ### files
 
-• **files**: [`File`](../wiki/api/Home.md#file)[]
+• **files**: [`File`](../wiki/API#file)[]
 
 **`Remarks`**
 
-The lang files handled by this class instance, as an array of [File](../wiki/api/Home.md#file)s.
+The lang files handled by this class instance, as an array of [File](../wiki/API#file)s.
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:137](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L137)
+[ts/app/types/minecraft.ts:137](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/minecraft.ts#L137)
 
 ## Methods
 
@@ -76,17 +76,17 @@ The lang files handled by this class instance, as an array of [File](../wiki/api
 
 **`Remarks`**
 
-Adds an entry to all the `.lang` file in this object's [files](../wiki/api/LangFile.md#files) list.
+Adds an entry to all the `.lang` file in this object's [files](../wiki/LangFile#files) list.
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:169](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L169)
+[ts/app/types/minecraft.ts:169](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/minecraft.ts#L169)
 
 ___
 
 ### addToAllLangs
 
-▸ **addToAllLangs**(`categoryName`, `...entries`): [`LangFile`](../wiki/api/LangFile.md)
+▸ **addToAllLangs**(`categoryName`, `...entries`): [`LangFile`](../wiki/LangFile)
 
 #### Parameters
 
@@ -97,7 +97,7 @@ ___
 
 #### Returns
 
-[`LangFile`](../wiki/api/LangFile.md)
+[`LangFile`](../wiki/LangFile)
 
 A new LangFile object with every `.lang` file in the `RP/texts` directory, having added the entries.
 
@@ -107,4 +107,4 @@ Adds a lang file entry to every `.lang` file in `RP/texts`.
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:158](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L158)
+[ts/app/types/minecraft.ts:158](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/minecraft.ts#L158)

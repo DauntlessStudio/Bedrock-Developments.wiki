@@ -2,14 +2,14 @@
 
 ## Implemented by
 
-- [`ClientSoundDefinitions`](../wiki/api/ClientSoundDefinitions.md)
+- [`ClientSoundDefinitions`](../wiki/ClientSoundDefinitions)
 
 ## Table of contents
 
 ### Properties
 
-- [format\_version](../wiki/api/IClientSoundDefinitions.md#format_version)
-- [sound\_definitions](../wiki/api/IClientSoundDefinitions.md#sound_definitions)
+- [format\_version](../wiki/IClientSoundDefinitions#format_version)
+- [sound\_definitions](../wiki/IClientSoundDefinitions#sound_definitions)
 
 ## Properties
 
@@ -19,7 +19,7 @@
 
 #### Defined in
 
-[ts/app/types/client/sound_definitions.ts:9](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/sound_definitions.ts#L9)
+[ts/app/types/client/sound_definitions.ts:9](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/sound_definitions.ts#L9)
 
 ___
 
@@ -29,8 +29,8 @@ ___
 
 #### Index signature
 
-▪ [key: `string`]: [`IClientSoundDefinition`](../wiki/api/IClientSoundDefinition.md)
+▪ [key: `string`]: [`IClientSoundDefinition`](../wiki/IClientSoundDefinition)
 
 #### Defined in
 
-[ts/app/types/client/sound_definitions.ts:10](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/sound_definitions.ts#L10)
+[ts/app/types/client/sound_definitions.ts:10](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/sound_definitions.ts#L10)

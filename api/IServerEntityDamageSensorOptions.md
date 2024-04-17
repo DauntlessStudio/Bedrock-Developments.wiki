@@ -4,7 +4,7 @@
 
 ### Properties
 
-- [prepend](../wiki/api/IServerEntityDamageSensorOptions.md#prepend)
+- [prepend](../wiki/IServerEntityDamageSensorOptions#prepend)
 
 ## Properties
 
@@ -14,4 +14,4 @@
 
 #### Defined in
 
-[ts/app/types/server/entity.ts:238](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/entity.ts#L238)
+[ts/app/types/server/entity.ts:238](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/entity.ts#L238)

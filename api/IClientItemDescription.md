@@ -4,8 +4,8 @@
 
 ### Properties
 
-- [category](../wiki/api/IClientItemDescription.md#category)
-- [identifier](../wiki/api/IClientItemDescription.md#identifier)
+- [category](../wiki/IClientItemDescription#category)
+- [identifier](../wiki/IClientItemDescription#identifier)
 
 ## Properties
 
@@ -15,7 +15,7 @@
 
 #### Defined in
 
-[ts/app/types/client/item.ts:18](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/item.ts#L18)
+[ts/app/types/client/item.ts:18](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/item.ts#L18)
 
 ___
 
@@ -25,4 +25,4 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/item.ts:17](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/item.ts#L17)
+[ts/app/types/client/item.ts:17](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/item.ts#L17)

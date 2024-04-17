@@ -4,31 +4,31 @@
 
 ### Properties
 
-- [rawtext](../wiki/api/RawMessage.md#rawtext)
-- [score](../wiki/api/RawMessage.md#score)
-- [text](../wiki/api/RawMessage.md#text)
-- [translate](../wiki/api/RawMessage.md#translate)
-- [with](../wiki/api/RawMessage.md#with)
+- [rawtext](../wiki/RawMessage#rawtext)
+- [score](../wiki/RawMessage#score)
+- [text](../wiki/RawMessage#text)
+- [translate](../wiki/RawMessage#translate)
+- [with](../wiki/RawMessage#with)
 
 ## Properties
 
 ### rawtext
 
-• `Optional` **rawtext**: [`RawMessage`](../wiki/api/RawMessage.md)[]
+• `Optional` **rawtext**: [`RawMessage`](../wiki/RawMessage)[]
 
 #### Defined in
 
-[ts/app/types/shared_types.ts:9](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/shared_types.ts#L9)
+[ts/app/types/shared_types.ts:9](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/shared_types.ts#L9)
 
 ___
 
 ### score
 
-• `Optional` **score**: [`RawMessageScore`](../wiki/api/RawMessageScore.md)
+• `Optional` **score**: [`RawMessageScore`](../wiki/RawMessageScore)
 
 #### Defined in
 
-[ts/app/types/shared_types.ts:10](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/shared_types.ts#L10)
+[ts/app/types/shared_types.ts:10](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/shared_types.ts#L10)
 
 ___
 
@@ -38,7 +38,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/shared_types.ts:11](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/shared_types.ts#L11)
+[ts/app/types/shared_types.ts:11](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/shared_types.ts#L11)
 
 ___
 
@@ -48,14 +48,14 @@ ___
 
 #### Defined in
 
-[ts/app/types/shared_types.ts:12](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/shared_types.ts#L12)
+[ts/app/types/shared_types.ts:12](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/shared_types.ts#L12)
 
 ___
 
 ### with
 
-• `Optional` **with**: `string`[] \| [`RawMessage`](../wiki/api/RawMessage.md)
+• `Optional` **with**: `string`[] \| [`RawMessage`](../wiki/RawMessage)
 
 #### Defined in
 
-[ts/app/types/shared_types.ts:13](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/shared_types.ts#L13)
+[ts/app/types/shared_types.ts:13](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/shared_types.ts#L13)

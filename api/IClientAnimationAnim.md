@@ -4,17 +4,17 @@
 
 ### Properties
 
-- [anim\_time\_update](../wiki/api/IClientAnimationAnim.md#anim_time_update)
-- [animation\_length](../wiki/api/IClientAnimationAnim.md#animation_length)
-- [blend\_weight](../wiki/api/IClientAnimationAnim.md#blend_weight)
-- [bones](../wiki/api/IClientAnimationAnim.md#bones)
-- [loop](../wiki/api/IClientAnimationAnim.md#loop)
-- [loop\_delay](../wiki/api/IClientAnimationAnim.md#loop_delay)
-- [override\_previous\_animation](../wiki/api/IClientAnimationAnim.md#override_previous_animation)
-- [particle\_effects](../wiki/api/IClientAnimationAnim.md#particle_effects)
-- [sound\_effects](../wiki/api/IClientAnimationAnim.md#sound_effects)
-- [start\_delay](../wiki/api/IClientAnimationAnim.md#start_delay)
-- [timeline](../wiki/api/IClientAnimationAnim.md#timeline)
+- [anim\_time\_update](../wiki/IClientAnimationAnim#anim_time_update)
+- [animation\_length](../wiki/IClientAnimationAnim#animation_length)
+- [blend\_weight](../wiki/IClientAnimationAnim#blend_weight)
+- [bones](../wiki/IClientAnimationAnim#bones)
+- [loop](../wiki/IClientAnimationAnim#loop)
+- [loop\_delay](../wiki/IClientAnimationAnim#loop_delay)
+- [override\_previous\_animation](../wiki/IClientAnimationAnim#override_previous_animation)
+- [particle\_effects](../wiki/IClientAnimationAnim#particle_effects)
+- [sound\_effects](../wiki/IClientAnimationAnim#sound_effects)
+- [start\_delay](../wiki/IClientAnimationAnim#start_delay)
+- [timeline](../wiki/IClientAnimationAnim#timeline)
 
 ## Properties
 
@@ -24,7 +24,7 @@
 
 #### Defined in
 
-[ts/app/types/client/animation.ts:18](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/animation.ts#L18)
+[ts/app/types/client/animation.ts:18](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/animation.ts#L18)
 
 ___
 
@@ -34,7 +34,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/animation.ts:17](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/animation.ts#L17)
+[ts/app/types/client/animation.ts:17](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/animation.ts#L17)
 
 ___
 
@@ -44,7 +44,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/animation.ts:19](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/animation.ts#L19)
+[ts/app/types/client/animation.ts:19](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/animation.ts#L19)
 
 ___
 
@@ -54,11 +54,11 @@ ___
 
 #### Index signature
 
-▪ [key: `string`]: [`IClientAnimationBone`](../wiki/api/IClientAnimationBone.md)
+▪ [key: `string`]: [`IClientAnimationBone`](../wiki/IClientAnimationBone)
 
 #### Defined in
 
-[ts/app/types/client/animation.ts:33](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/animation.ts#L33)
+[ts/app/types/client/animation.ts:33](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/animation.ts#L33)
 
 ___
 
@@ -68,7 +68,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/animation.ts:20](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/animation.ts#L20)
+[ts/app/types/client/animation.ts:20](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/animation.ts#L20)
 
 ___
 
@@ -78,7 +78,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/animation.ts:21](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/animation.ts#L21)
+[ts/app/types/client/animation.ts:21](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/animation.ts#L21)
 
 ___
 
@@ -88,7 +88,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/animation.ts:23](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/animation.ts#L23)
+[ts/app/types/client/animation.ts:23](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/animation.ts#L23)
 
 ___
 
@@ -98,11 +98,11 @@ ___
 
 #### Index signature
 
-▪ [key: \`$\{number}\`]: [`IClientACParticleEffects`](../wiki/api/IClientACParticleEffects.md)
+▪ [key: \`$\{number}\`]: [`IClientACParticleEffects`](../wiki/IClientACParticleEffects)
 
 #### Defined in
 
-[ts/app/types/client/animation.ts:27](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/animation.ts#L27)
+[ts/app/types/client/animation.ts:27](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/animation.ts#L27)
 
 ___
 
@@ -112,11 +112,11 @@ ___
 
 #### Index signature
 
-▪ [key: \`$\{number}\`]: [`IClientACSoundEffects`](../wiki/api/IClientACSoundEffects.md)
+▪ [key: \`$\{number}\`]: [`IClientACSoundEffects`](../wiki/IClientACSoundEffects)
 
 #### Defined in
 
-[ts/app/types/client/animation.ts:30](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/animation.ts#L30)
+[ts/app/types/client/animation.ts:30](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/animation.ts#L30)
 
 ___
 
@@ -126,7 +126,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/animation.ts:22](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/animation.ts#L22)
+[ts/app/types/client/animation.ts:22](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/animation.ts#L22)
 
 ___
 
@@ -140,4 +140,4 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/animation.ts:24](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/animation.ts#L24)
+[ts/app/types/client/animation.ts:24](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/animation.ts#L24)

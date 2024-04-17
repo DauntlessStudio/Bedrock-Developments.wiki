@@ -2,18 +2,18 @@
 
 ## Implemented by
 
-- [`ClientGeometry`](../wiki/api/ClientGeometry.md)
+- [`ClientGeometry`](../wiki/ClientGeometry)
 
 ## Indexable
 
-▪ [key: [`GeometryName`](../wiki/api/Home.md#geometryname)]: [`IClientGeometryOld`](../wiki/api/IClientGeometryOld.md)
+▪ [key: [`GeometryName`](../wiki/API#geometryname)]: [`IClientGeometryOld`](../wiki/IClientGeometryOld)
 
 ## Table of contents
 
 ### Properties
 
-- [format\_version](../wiki/api/IClientGeometry.md#format_version)
-- [minecraft:geometry](../wiki/api/IClientGeometry.md#minecraft:geometry)
+- [format\_version](../wiki/IClientGeometry#format_version)
+- [minecraft:geometry](../wiki/IClientGeometry#minecraft:geometry)
 
 ## Properties
 
@@ -23,14 +23,14 @@
 
 #### Defined in
 
-[ts/app/types/client/geometry.ts:9](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/geometry.ts#L9)
+[ts/app/types/client/geometry.ts:9](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/geometry.ts#L9)
 
 ___
 
 ### minecraft:geometry
 
-• `Optional` **minecraft:geometry**: [`IClientGeometryNew`](../wiki/api/IClientGeometryNew.md)[]
+• `Optional` **minecraft:geometry**: [`IClientGeometryNew`](../wiki/IClientGeometryNew)[]
 
 #### Defined in
 
-[ts/app/types/client/geometry.ts:10](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/geometry.ts#L10)
+[ts/app/types/client/geometry.ts:10](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/geometry.ts#L10)

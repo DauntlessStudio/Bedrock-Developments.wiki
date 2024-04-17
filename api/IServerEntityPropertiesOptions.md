@@ -4,7 +4,7 @@
 
 ### Properties
 
-- [createEvents](../wiki/api/IServerEntityPropertiesOptions.md#createevents)
+- [createEvents](../wiki/IServerEntityPropertiesOptions#createevents)
 
 ## Properties
 
@@ -14,4 +14,4 @@
 
 #### Defined in
 
-[ts/app/types/server/entity.ts:230](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/entity.ts#L230)
+[ts/app/types/server/entity.ts:230](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/entity.ts#L230)

@@ -2,17 +2,17 @@
 
 ## Implemented by
 
-- [`ClientTerrainTexture`](../wiki/api/ClientTerrainTexture.md)
+- [`ClientTerrainTexture`](../wiki/ClientTerrainTexture)
 
 ## Table of contents
 
 ### Properties
 
-- [num\_mip\_levels](../wiki/api/IClientTerrainTexture.md#num_mip_levels)
-- [padding](../wiki/api/IClientTerrainTexture.md#padding)
-- [resource\_pack\_name](../wiki/api/IClientTerrainTexture.md#resource_pack_name)
-- [texture\_data](../wiki/api/IClientTerrainTexture.md#texture_data)
-- [texture\_name](../wiki/api/IClientTerrainTexture.md#texture_name)
+- [num\_mip\_levels](../wiki/IClientTerrainTexture#num_mip_levels)
+- [padding](../wiki/IClientTerrainTexture#padding)
+- [resource\_pack\_name](../wiki/IClientTerrainTexture#resource_pack_name)
+- [texture\_data](../wiki/IClientTerrainTexture#texture_data)
+- [texture\_name](../wiki/IClientTerrainTexture#texture_name)
 
 ## Properties
 
@@ -22,7 +22,7 @@
 
 #### Defined in
 
-[ts/app/types/client/terrain_texture.ts:6](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/terrain_texture.ts#L6)
+[ts/app/types/client/terrain_texture.ts:6](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/terrain_texture.ts#L6)
 
 ___
 
@@ -32,7 +32,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/terrain_texture.ts:7](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/terrain_texture.ts#L7)
+[ts/app/types/client/terrain_texture.ts:7](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/terrain_texture.ts#L7)
 
 ___
 
@@ -42,7 +42,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/terrain_texture.ts:8](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/terrain_texture.ts#L8)
+[ts/app/types/client/terrain_texture.ts:8](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/terrain_texture.ts#L8)
 
 ___
 
@@ -56,7 +56,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/terrain_texture.ts:10](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/terrain_texture.ts#L10)
+[ts/app/types/client/terrain_texture.ts:10](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/terrain_texture.ts#L10)
 
 ___
 
@@ -66,4 +66,4 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/terrain_texture.ts:9](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/terrain_texture.ts#L9)
+[ts/app/types/client/terrain_texture.ts:9](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/terrain_texture.ts#L9)

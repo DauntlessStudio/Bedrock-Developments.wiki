@@ -4,7 +4,7 @@
 
 ### Properties
 
-- [condition](../wiki/api/IServerLootTableCondition.md#condition)
+- [condition](../wiki/IServerLootTableCondition#condition)
 
 ## Properties
 
@@ -14,4 +14,4 @@
 
 #### Defined in
 
-[ts/app/types/server/loot_table.ts:29](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/loot_table.ts#L29)
+[ts/app/types/server/loot_table.ts:29](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/loot_table.ts#L29)

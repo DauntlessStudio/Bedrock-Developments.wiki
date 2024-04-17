@@ -8,7 +8,7 @@ The format of the bedrock.config.json file.
 
 ### Properties
 
-- [addon\_namespace](../wiki/api/IConfigData.md#addon_namespace)
+- [addon\_namespace](../wiki/IConfigData#addon_namespace)
 
 ## Properties
 
@@ -18,4 +18,4 @@ The format of the bedrock.config.json file.
 
 #### Defined in
 
-[ts/app/utils.ts:150](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/utils.ts#L150)
+[ts/app/utils.ts:150](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/utils.ts#L150)

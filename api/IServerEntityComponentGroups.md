@@ -2,4 +2,4 @@
 
 ## Indexable
 
-▪ [key: `string`]: [`IServerEntityComponents`](../wiki/api/IServerEntityComponents.md)
+▪ [key: `string`]: [`IServerEntityComponents`](../wiki/IServerEntityComponents)

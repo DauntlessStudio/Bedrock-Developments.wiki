@@ -4,10 +4,10 @@
 
 ### Properties
 
-- [base\_color](../wiki/api/IClientEntitySpawnEgg.md#base_color)
-- [overlay\_color](../wiki/api/IClientEntitySpawnEgg.md#overlay_color)
-- [texture](../wiki/api/IClientEntitySpawnEgg.md#texture)
-- [texture\_index](../wiki/api/IClientEntitySpawnEgg.md#texture_index)
+- [base\_color](../wiki/IClientEntitySpawnEgg#base_color)
+- [overlay\_color](../wiki/IClientEntitySpawnEgg#overlay_color)
+- [texture](../wiki/IClientEntitySpawnEgg#texture)
+- [texture\_index](../wiki/IClientEntitySpawnEgg#texture_index)
 
 ## Properties
 
@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[ts/app/types/client/entity.ts:50](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/entity.ts#L50)
+[ts/app/types/client/entity.ts:50](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/entity.ts#L50)
 
 ___
 
@@ -27,7 +27,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/entity.ts:51](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/entity.ts#L51)
+[ts/app/types/client/entity.ts:51](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/entity.ts#L51)
 
 ___
 
@@ -37,7 +37,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/entity.ts:52](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/entity.ts#L52)
+[ts/app/types/client/entity.ts:52](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/entity.ts#L52)
 
 ___
 
@@ -47,4 +47,4 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/entity.ts:53](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/entity.ts#L53)
+[ts/app/types/client/entity.ts:53](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/entity.ts#L53)

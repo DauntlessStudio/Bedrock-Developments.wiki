@@ -4,29 +4,29 @@
 
 ### Properties
 
-- [conditions](../wiki/api/IServerLootTablePool.md#conditions)
-- [entries](../wiki/api/IServerLootTablePool.md#entries)
-- [rolls](../wiki/api/IServerLootTablePool.md#rolls)
+- [conditions](../wiki/IServerLootTablePool#conditions)
+- [entries](../wiki/IServerLootTablePool#entries)
+- [rolls](../wiki/IServerLootTablePool#rolls)
 
 ## Properties
 
 ### conditions
 
-• `Optional` **conditions**: [`IServerLootTableCondition`](../wiki/api/IServerLootTableCondition.md)[]
+• `Optional` **conditions**: [`IServerLootTableCondition`](../wiki/IServerLootTableCondition)[]
 
 #### Defined in
 
-[ts/app/types/server/loot_table.ts:13](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/loot_table.ts#L13)
+[ts/app/types/server/loot_table.ts:13](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/loot_table.ts#L13)
 
 ___
 
 ### entries
 
-• **entries**: [`IServerLootTableEntry`](../wiki/api/IServerLootTableEntry.md)[]
+• **entries**: [`IServerLootTableEntry`](../wiki/IServerLootTableEntry)[]
 
 #### Defined in
 
-[ts/app/types/server/loot_table.ts:12](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/loot_table.ts#L12)
+[ts/app/types/server/loot_table.ts:12](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/loot_table.ts#L12)
 
 ___
 
@@ -36,4 +36,4 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/loot_table.ts:11](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/loot_table.ts#L11)
+[ts/app/types/server/loot_table.ts:11](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/loot_table.ts#L11)

@@ -8,7 +8,7 @@
 
 ### Properties
 
-- [function](../wiki/api/IServerLootTableFunction.md#function)
+- [function](../wiki/IServerLootTableFunction#function)
 
 ## Properties
 
@@ -18,4 +18,4 @@
 
 #### Defined in
 
-[ts/app/types/server/loot_table.ts:24](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/loot_table.ts#L24)
+[ts/app/types/server/loot_table.ts:24](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/loot_table.ts#L24)

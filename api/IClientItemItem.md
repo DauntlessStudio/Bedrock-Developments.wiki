@@ -4,25 +4,25 @@
 
 ### Properties
 
-- [components](../wiki/api/IClientItemItem.md#components)
-- [description](../wiki/api/IClientItemItem.md#description)
+- [components](../wiki/IClientItemItem#components)
+- [description](../wiki/IClientItemItem#description)
 
 ## Properties
 
 ### components
 
-• **components**: [`IClientItemComponents`](../wiki/api/IClientItemComponents.md)
+• **components**: [`IClientItemComponents`](../wiki/IClientItemComponents)
 
 #### Defined in
 
-[ts/app/types/client/item.ts:13](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/item.ts#L13)
+[ts/app/types/client/item.ts:13](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/item.ts#L13)
 
 ___
 
 ### description
 
-• **description**: [`IClientItemDescription`](../wiki/api/IClientItemDescription.md)
+• **description**: [`IClientItemDescription`](../wiki/IClientItemDescription)
 
 #### Defined in
 
-[ts/app/types/client/item.ts:12](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/item.ts#L12)
+[ts/app/types/client/item.ts:12](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/item.ts#L12)

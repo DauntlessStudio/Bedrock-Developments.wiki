@@ -4,32 +4,32 @@
 
 ### Properties
 
-- [buttons](../wiki/api/IServerDialogueScene.md#buttons)
-- [npc\_name](../wiki/api/IServerDialogueScene.md#npc_name)
-- [on\_close\_commands](../wiki/api/IServerDialogueScene.md#on_close_commands)
-- [on\_open\_commands](../wiki/api/IServerDialogueScene.md#on_open_commands)
-- [scene\_tag](../wiki/api/IServerDialogueScene.md#scene_tag)
-- [text](../wiki/api/IServerDialogueScene.md#text)
+- [buttons](../wiki/IServerDialogueScene#buttons)
+- [npc\_name](../wiki/IServerDialogueScene#npc_name)
+- [on\_close\_commands](../wiki/IServerDialogueScene#on_close_commands)
+- [on\_open\_commands](../wiki/IServerDialogueScene#on_open_commands)
+- [scene\_tag](../wiki/IServerDialogueScene#scene_tag)
+- [text](../wiki/IServerDialogueScene#text)
 
 ## Properties
 
 ### buttons
 
-• `Optional` **buttons**: \{ `commands?`: `string`[] ; `name`: [`RawMessage`](../wiki/api/RawMessage.md)  }[]
+• `Optional` **buttons**: \{ `commands?`: `string`[] ; `name`: [`RawMessage`](../wiki/RawMessage)  }[]
 
 #### Defined in
 
-[ts/app/types/server/dialogue.ts:19](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/dialogue.ts#L19)
+[ts/app/types/server/dialogue.ts:19](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/dialogue.ts#L19)
 
 ___
 
 ### npc\_name
 
-• **npc\_name**: [`RawMessage`](../wiki/api/RawMessage.md)
+• **npc\_name**: [`RawMessage`](../wiki/RawMessage)
 
 #### Defined in
 
-[ts/app/types/server/dialogue.ts:14](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/dialogue.ts#L14)
+[ts/app/types/server/dialogue.ts:14](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/dialogue.ts#L14)
 
 ___
 
@@ -39,7 +39,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/dialogue.ts:17](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/dialogue.ts#L17)
+[ts/app/types/server/dialogue.ts:17](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/dialogue.ts#L17)
 
 ___
 
@@ -49,7 +49,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/dialogue.ts:16](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/dialogue.ts#L16)
+[ts/app/types/server/dialogue.ts:16](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/dialogue.ts#L16)
 
 ___
 
@@ -59,14 +59,14 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/dialogue.ts:15](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/dialogue.ts#L15)
+[ts/app/types/server/dialogue.ts:15](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/dialogue.ts#L15)
 
 ___
 
 ### text
 
-• **text**: [`RawMessage`](../wiki/api/RawMessage.md)
+• **text**: [`RawMessage`](../wiki/RawMessage)
 
 #### Defined in
 
-[ts/app/types/server/dialogue.ts:18](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/dialogue.ts#L18)
+[ts/app/types/server/dialogue.ts:18](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/dialogue.ts#L18)

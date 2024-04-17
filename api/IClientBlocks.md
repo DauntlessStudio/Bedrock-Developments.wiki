@@ -2,8 +2,8 @@
 
 ## Implemented by
 
-- [`ClientBlocks`](../wiki/api/ClientBlocks.md)
+- [`ClientBlocks`](../wiki/ClientBlocks)
 
 ## Indexable
 
-▪ [key: [`Identifier`](../wiki/api/Home.md#identifier)]: [`IClientBlocksEntry`](../wiki/api/IClientBlocksEntry.md)
+▪ [key: [`Identifier`](../wiki/API#identifier)]: [`IClientBlocksEntry`](../wiki/IClientBlocksEntry)

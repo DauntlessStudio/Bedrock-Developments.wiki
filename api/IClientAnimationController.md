@@ -2,14 +2,14 @@
 
 ## Implemented by
 
-- [`ClientAnimationController`](../wiki/api/ClientAnimationController.md)
+- [`ClientAnimationController`](../wiki/ClientAnimationController)
 
 ## Table of contents
 
 ### Properties
 
-- [animation\_controllers](../wiki/api/IClientAnimationController.md#animation_controllers)
-- [format\_version](../wiki/api/IClientAnimationController.md#format_version)
+- [animation\_controllers](../wiki/IClientAnimationController#animation_controllers)
+- [format\_version](../wiki/IClientAnimationController#format_version)
 
 ## Properties
 
@@ -19,11 +19,11 @@
 
 #### Index signature
 
-▪ [key: [`ClientACName`](../wiki/api/Home.md#clientacname)]: [`IClientAC`](../wiki/api/IClientAC.md)
+▪ [key: [`ClientACName`](../wiki/API#clientacname)]: [`IClientAC`](../wiki/IClientAC)
 
 #### Defined in
 
-[ts/app/types/client/animation_controller.ts:10](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/animation_controller.ts#L10)
+[ts/app/types/client/animation_controller.ts:10](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/animation_controller.ts#L10)
 
 ___
 
@@ -33,4 +33,4 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/animation_controller.ts:9](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/animation_controller.ts#L9)
+[ts/app/types/client/animation_controller.ts:9](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/animation_controller.ts#L9)

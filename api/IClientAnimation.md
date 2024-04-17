@@ -2,14 +2,14 @@
 
 ## Implemented by
 
-- [`ClientAnimation`](../wiki/api/ClientAnimation.md)
+- [`ClientAnimation`](../wiki/ClientAnimation)
 
 ## Table of contents
 
 ### Properties
 
-- [animations](../wiki/api/IClientAnimation.md#animations)
-- [format\_version](../wiki/api/IClientAnimation.md#format_version)
+- [animations](../wiki/IClientAnimation#animations)
+- [format\_version](../wiki/IClientAnimation#format_version)
 
 ## Properties
 
@@ -19,11 +19,11 @@
 
 #### Index signature
 
-▪ [key: [`ClientAnimationName`](../wiki/api/Home.md#clientanimationname)]: [`IClientAnimationAnim`](../wiki/api/IClientAnimationAnim.md)
+▪ [key: [`ClientAnimationName`](../wiki/API#clientanimationname)]: [`IClientAnimationAnim`](../wiki/IClientAnimationAnim)
 
 #### Defined in
 
-[ts/app/types/client/animation.ts:11](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/animation.ts#L11)
+[ts/app/types/client/animation.ts:11](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/animation.ts#L11)
 
 ___
 
@@ -33,4 +33,4 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/animation.ts:10](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/animation.ts#L10)
+[ts/app/types/client/animation.ts:10](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/animation.ts#L10)

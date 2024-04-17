@@ -2,14 +2,14 @@
 
 ## Implemented by
 
-- [`ClientAttachable`](../wiki/api/ClientAttachable.md)
+- [`ClientAttachable`](../wiki/ClientAttachable)
 
 ## Table of contents
 
 ### Properties
 
-- [format\_version](../wiki/api/IClientAttachable.md#format_version)
-- [minecraft:attachable](../wiki/api/IClientAttachable.md#minecraft:attachable)
+- [format\_version](../wiki/IClientAttachable#format_version)
+- [minecraft:attachable](../wiki/IClientAttachable#minecraft:attachable)
 
 ## Properties
 
@@ -19,7 +19,7 @@
 
 #### Defined in
 
-[ts/app/types/client/attachable.ts:8](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/attachable.ts#L8)
+[ts/app/types/client/attachable.ts:8](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/attachable.ts#L8)
 
 ___
 
@@ -31,8 +31,8 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `description` | [`IClientAttachableDescription`](../wiki/api/IClientAttachableDescription.md) |
+| `description` | [`IClientAttachableDescription`](../wiki/IClientAttachableDescription) |
 
 #### Defined in
 
-[ts/app/types/client/attachable.ts:9](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/attachable.ts#L9)
+[ts/app/types/client/attachable.ts:9](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/attachable.ts#L9)

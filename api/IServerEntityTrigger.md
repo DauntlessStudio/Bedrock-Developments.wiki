@@ -4,9 +4,9 @@
 
 ### Properties
 
-- [event](../wiki/api/IServerEntityTrigger.md#event)
-- [filters](../wiki/api/IServerEntityTrigger.md#filters)
-- [target](../wiki/api/IServerEntityTrigger.md#target)
+- [event](../wiki/IServerEntityTrigger#event)
+- [filters](../wiki/IServerEntityTrigger#filters)
+- [target](../wiki/IServerEntityTrigger#target)
 
 ## Properties
 
@@ -16,24 +16,24 @@
 
 #### Defined in
 
-[ts/app/types/server/entity.ts:193](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/entity.ts#L193)
+[ts/app/types/server/entity.ts:193](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/entity.ts#L193)
 
 ___
 
 ### filters
 
-• `Optional` **filters**: [`IServerEntityFilters`](../wiki/api/IServerEntityFilters.md)
+• `Optional` **filters**: [`IServerEntityFilters`](../wiki/IServerEntityFilters)
 
 #### Defined in
 
-[ts/app/types/server/entity.ts:192](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/entity.ts#L192)
+[ts/app/types/server/entity.ts:192](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/entity.ts#L192)
 
 ___
 
 ### target
 
-• `Optional` **target**: [`ServerEntityTarget`](../wiki/api/Home.md#serverentitytarget)
+• `Optional` **target**: [`ServerEntityTarget`](../wiki/API#serverentitytarget)
 
 #### Defined in
 
-[ts/app/types/server/entity.ts:194](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/entity.ts#L194)
+[ts/app/types/server/entity.ts:194](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/entity.ts#L194)

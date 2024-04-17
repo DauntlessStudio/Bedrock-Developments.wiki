@@ -4,35 +4,35 @@
 
 ### Constructors
 
-- [constructor](../wiki/api/MinecraftWorld.md#constructor)
+- [constructor](../wiki/MinecraftWorld#constructor)
 
 ### Properties
 
-- [filePath](../wiki/api/MinecraftWorld.md#filepath)
+- [filePath](../wiki/MinecraftWorld#filepath)
 
 ### Accessors
 
-- [BehaviorPacks](../wiki/api/MinecraftWorld.md#behaviorpacks)
-- [LevelDat](../wiki/api/MinecraftWorld.md#leveldat)
-- [Name](../wiki/api/MinecraftWorld.md#name)
-- [ResourcePacks](../wiki/api/MinecraftWorld.md#resourcepacks)
+- [BehaviorPacks](../wiki/MinecraftWorld#behaviorpacks)
+- [LevelDat](../wiki/MinecraftWorld#leveldat)
+- [Name](../wiki/MinecraftWorld#name)
+- [ResourcePacks](../wiki/MinecraftWorld#resourcepacks)
 
 ### Methods
 
-- [addManifest](../wiki/api/MinecraftWorld.md#addmanifest)
-- [addPack](../wiki/api/MinecraftWorld.md#addpack)
-- [exportWorld](../wiki/api/MinecraftWorld.md#exportworld)
-- [getPacks](../wiki/api/MinecraftWorld.md#getpacks)
-- [setLevelDat](../wiki/api/MinecraftWorld.md#setleveldat)
-- [create](../wiki/api/MinecraftWorld.md#create)
-- [getAllWorlds](../wiki/api/MinecraftWorld.md#getallworlds)
-- [getPackFromManifest](../wiki/api/MinecraftWorld.md#getpackfrommanifest)
+- [addManifest](../wiki/MinecraftWorld#addmanifest)
+- [addPack](../wiki/MinecraftWorld#addpack)
+- [exportWorld](../wiki/MinecraftWorld#exportworld)
+- [getPacks](../wiki/MinecraftWorld#getpacks)
+- [setLevelDat](../wiki/MinecraftWorld#setleveldat)
+- [create](../wiki/MinecraftWorld#create)
+- [getAllWorlds](../wiki/MinecraftWorld#getallworlds)
+- [getPackFromManifest](../wiki/MinecraftWorld#getpackfrommanifest)
 
 ## Constructors
 
 ### constructor
 
-• **new MinecraftWorld**(`filePath`): [`MinecraftWorld`](../wiki/api/MinecraftWorld.md)
+• **new MinecraftWorld**(`filePath`): [`MinecraftWorld`](../wiki/MinecraftWorld)
 
 #### Parameters
 
@@ -42,11 +42,11 @@
 
 #### Returns
 
-[`MinecraftWorld`](../wiki/api/MinecraftWorld.md)
+[`MinecraftWorld`](../wiki/MinecraftWorld)
 
 #### Defined in
 
-[ts/app/types/world.ts:80](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/world.ts#L80)
+[ts/app/types/world.ts:80](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/world.ts#L80)
 
 ## Properties
 
@@ -56,21 +56,21 @@
 
 #### Defined in
 
-[ts/app/types/world.ts:57](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/world.ts#L57)
+[ts/app/types/world.ts:57](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/world.ts#L57)
 
 ## Accessors
 
 ### BehaviorPacks
 
-• `get` **BehaviorPacks**(): [`IBehaviorPack`](../wiki/api/IBehaviorPack.md)[]
+• `get` **BehaviorPacks**(): [`IBehaviorPack`](../wiki/IBehaviorPack)[]
 
 #### Returns
 
-[`IBehaviorPack`](../wiki/api/IBehaviorPack.md)[]
+[`IBehaviorPack`](../wiki/IBehaviorPack)[]
 
 #### Defined in
 
-[ts/app/types/world.ts:60](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/world.ts#L60)
+[ts/app/types/world.ts:60](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/world.ts#L60)
 
 ___
 
@@ -84,7 +84,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/world.ts:74](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/world.ts#L74)
+[ts/app/types/world.ts:74](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/world.ts#L74)
 
 ___
 
@@ -98,21 +98,21 @@ ___
 
 #### Defined in
 
-[ts/app/types/world.ts:70](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/world.ts#L70)
+[ts/app/types/world.ts:70](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/world.ts#L70)
 
 ___
 
 ### ResourcePacks
 
-• `get` **ResourcePacks**(): [`IResourcePack`](../wiki/api/IResourcePack.md)[]
+• `get` **ResourcePacks**(): [`IResourcePack`](../wiki/IResourcePack)[]
 
 #### Returns
 
-[`IResourcePack`](../wiki/api/IResourcePack.md)[]
+[`IResourcePack`](../wiki/IResourcePack)[]
 
 #### Defined in
 
-[ts/app/types/world.ts:65](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/world.ts#L65)
+[ts/app/types/world.ts:65](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/world.ts#L65)
 
 ## Methods
 
@@ -126,7 +126,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/world.ts:240](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/world.ts#L240)
+[ts/app/types/world.ts:240](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/world.ts#L240)
 
 ___
 
@@ -138,7 +138,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `pack` | [`IBehaviorPack`](../wiki/api/IBehaviorPack.md) \| [`IResourcePack`](../wiki/api/IResourcePack.md) |
+| `pack` | [`IBehaviorPack`](../wiki/IBehaviorPack) \| [`IResourcePack`](../wiki/IResourcePack) |
 
 #### Returns
 
@@ -146,7 +146,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/world.ts:214](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/world.ts#L214)
+[ts/app/types/world.ts:214](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/world.ts#L214)
 
 ___
 
@@ -167,7 +167,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/world.ts:143](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/world.ts#L143)
+[ts/app/types/world.ts:143](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/world.ts#L143)
 
 ___
 
@@ -193,7 +193,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/world.ts:180](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/world.ts#L180)
+[ts/app/types/world.ts:180](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/world.ts#L180)
 
 ___
 
@@ -213,48 +213,48 @@ ___
 
 #### Defined in
 
-[ts/app/types/world.ts:274](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/world.ts#L274)
+[ts/app/types/world.ts:274](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/world.ts#L274)
 
 ___
 
 ### create
 
-▸ **create**(`worldName`, `options`): `Promise`\<[`MinecraftWorld`](../wiki/api/MinecraftWorld.md)\>
+▸ **create**(`worldName`, `options`): `Promise`\<[`MinecraftWorld`](../wiki/MinecraftWorld)\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `worldName` | `string` |
-| `options` | [`INewWorldOptions`](../wiki/api/INewWorldOptions.md) |
+| `options` | [`INewWorldOptions`](../wiki/INewWorldOptions) |
 
 #### Returns
 
-`Promise`\<[`MinecraftWorld`](../wiki/api/MinecraftWorld.md)\>
+`Promise`\<[`MinecraftWorld`](../wiki/MinecraftWorld)\>
 
 #### Defined in
 
-[ts/app/types/world.ts:84](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/world.ts#L84)
+[ts/app/types/world.ts:84](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/world.ts#L84)
 
 ___
 
 ### getAllWorlds
 
-▸ **getAllWorlds**(): [`MinecraftWorld`](../wiki/api/MinecraftWorld.md)[]
+▸ **getAllWorlds**(): [`MinecraftWorld`](../wiki/MinecraftWorld)[]
 
 #### Returns
 
-[`MinecraftWorld`](../wiki/api/MinecraftWorld.md)[]
+[`MinecraftWorld`](../wiki/MinecraftWorld)[]
 
 #### Defined in
 
-[ts/app/types/world.ts:132](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/world.ts#L132)
+[ts/app/types/world.ts:132](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/world.ts#L132)
 
 ___
 
 ### getPackFromManifest
 
-▸ **getPackFromManifest**(`filepath`): [`IBehaviorPack`](../wiki/api/IBehaviorPack.md) \| [`IResourcePack`](../wiki/api/IResourcePack.md)
+▸ **getPackFromManifest**(`filepath`): [`IBehaviorPack`](../wiki/IBehaviorPack) \| [`IResourcePack`](../wiki/IResourcePack)
 
 #### Parameters
 
@@ -264,8 +264,8 @@ ___
 
 #### Returns
 
-[`IBehaviorPack`](../wiki/api/IBehaviorPack.md) \| [`IResourcePack`](../wiki/api/IResourcePack.md)
+[`IBehaviorPack`](../wiki/IBehaviorPack) \| [`IResourcePack`](../wiki/IResourcePack)
 
 #### Defined in
 
-[ts/app/types/world.ts:197](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/world.ts#L197)
+[ts/app/types/world.ts:197](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/world.ts#L197)

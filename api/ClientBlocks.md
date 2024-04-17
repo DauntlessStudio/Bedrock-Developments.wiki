@@ -6,69 +6,69 @@ The parent class for all Minecraft data types, i.e. MinecraftServerClient.
 
 ## Hierarchy
 
-- [`MinecraftDataType`](../wiki/api/MinecraftDataType.md)
+- [`MinecraftDataType`](../wiki/MinecraftDataType)
 
   ↳ **`ClientBlocks`**
 
 ## Implements
 
-- [`IClientBlocks`](../wiki/api/IClientBlocks.md)
+- [`IClientBlocks`](../wiki/IClientBlocks)
 
 ## Indexable
 
-▪ [key: [`Identifier`](../wiki/api/Home.md#identifier)]: [`IClientBlocksEntry`](../wiki/api/IClientBlocksEntry.md)
+▪ [key: [`Identifier`](../wiki/API#identifier)]: [`IClientBlocksEntry`](../wiki/IClientBlocksEntry)
 
 ## Table of contents
 
 ### Constructors
 
-- [constructor](../wiki/api/ClientBlocks.md#constructor)
+- [constructor](../wiki/ClientBlocks#constructor)
 
 ### Properties
 
-- [filePath](../wiki/api/ClientBlocks.md#filepath)
+- [filePath](../wiki/ClientBlocks#filepath)
 
 ### Accessors
 
-- [DirectoryPath](../wiki/api/ClientBlocks.md#directorypath)
+- [DirectoryPath](../wiki/ClientBlocks#directorypath)
 
 ### Methods
 
-- [addBlock](../wiki/api/ClientBlocks.md#addblock)
-- [replacer](../wiki/api/ClientBlocks.md#replacer)
-- [serialize](../wiki/api/ClientBlocks.md#serialize)
-- [toFile](../wiki/api/ClientBlocks.md#tofile)
-- [createFilePath](../wiki/api/ClientBlocks.md#createfilepath)
-- [createFromTemplate](../wiki/api/ClientBlocks.md#createfromtemplate)
-- [deserialize](../wiki/api/ClientBlocks.md#deserialize)
-- [fileWithAddedBlock](../wiki/api/ClientBlocks.md#filewithaddedblock)
-- [fromFile](../wiki/api/ClientBlocks.md#fromfile)
-- [fromPathOrTemplate](../wiki/api/ClientBlocks.md#frompathortemplate)
+- [addBlock](../wiki/ClientBlocks#addblock)
+- [replacer](../wiki/ClientBlocks#replacer)
+- [serialize](../wiki/ClientBlocks#serialize)
+- [toFile](../wiki/ClientBlocks#tofile)
+- [createFilePath](../wiki/ClientBlocks#createfilepath)
+- [createFromTemplate](../wiki/ClientBlocks#createfromtemplate)
+- [deserialize](../wiki/ClientBlocks#deserialize)
+- [fileWithAddedBlock](../wiki/ClientBlocks#filewithaddedblock)
+- [fromFile](../wiki/ClientBlocks#fromfile)
+- [fromPathOrTemplate](../wiki/ClientBlocks#frompathortemplate)
 
 ## Constructors
 
 ### constructor
 
-• **new ClientBlocks**(`filepath`, `template`): [`ClientBlocks`](../wiki/api/ClientBlocks.md)
+• **new ClientBlocks**(`filepath`, `template`): [`ClientBlocks`](../wiki/ClientBlocks)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `filepath` | `string` |
-| `template` | [`IClientBlocks`](../wiki/api/IClientBlocks.md) |
+| `template` | [`IClientBlocks`](../wiki/IClientBlocks) |
 
 #### Returns
 
-[`ClientBlocks`](../wiki/api/ClientBlocks.md)
+[`ClientBlocks`](../wiki/ClientBlocks)
 
 #### Overrides
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[constructor](../wiki/api/MinecraftDataType.md#constructor)
+[MinecraftDataType](../wiki/MinecraftDataType).[constructor](../wiki/MinecraftDataType#constructor)
 
 #### Defined in
 
-[ts/app/types/client/blocks.ts:48](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/blocks.ts#L48)
+[ts/app/types/client/blocks.ts:48](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/blocks.ts#L48)
 
 ## Properties
 
@@ -78,11 +78,11 @@ The parent class for all Minecraft data types, i.e. MinecraftServerClient.
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[filePath](../wiki/api/MinecraftDataType.md#filepath)
+[MinecraftDataType](../wiki/MinecraftDataType).[filePath](../wiki/MinecraftDataType#filepath)
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:23](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L23)
+[ts/app/types/minecraft.ts:23](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/minecraft.ts#L23)
 
 ## Accessors
 
@@ -104,7 +104,7 @@ MinecraftDataType.DirectoryPath
 
 #### Defined in
 
-[ts/app/types/client/blocks.ts:44](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/blocks.ts#L44)
+[ts/app/types/client/blocks.ts:44](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/blocks.ts#L44)
 
 ## Methods
 
@@ -117,7 +117,7 @@ MinecraftDataType.DirectoryPath
 | Name | Type |
 | :------ | :------ |
 | `name` | \`$\{string}:$\{string}\` |
-| `block` | [`IClientBlocksEntry`](../wiki/api/IClientBlocksEntry.md) |
+| `block` | [`IClientBlocksEntry`](../wiki/IClientBlocksEntry) |
 
 #### Returns
 
@@ -125,7 +125,7 @@ MinecraftDataType.DirectoryPath
 
 #### Defined in
 
-[ts/app/types/client/blocks.ts:73](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/blocks.ts#L73)
+[ts/app/types/client/blocks.ts:73](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/blocks.ts#L73)
 
 ___
 
@@ -146,11 +146,11 @@ ___
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[replacer](../wiki/api/MinecraftDataType.md#replacer)
+[MinecraftDataType](../wiki/MinecraftDataType).[replacer](../wiki/MinecraftDataType#replacer)
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:72](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L72)
+[ts/app/types/minecraft.ts:72](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/minecraft.ts#L72)
 
 ___
 
@@ -170,35 +170,35 @@ Serializes this object to a string.
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[serialize](../wiki/api/MinecraftDataType.md#serialize)
+[MinecraftDataType](../wiki/MinecraftDataType).[serialize](../wiki/MinecraftDataType#serialize)
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:63](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L63)
+[ts/app/types/minecraft.ts:63](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/minecraft.ts#L63)
 
 ___
 
 ### toFile
 
-▸ **toFile**(): [`File`](../wiki/api/Home.md#file)
+▸ **toFile**(): [`File`](../wiki/API#file)
 
 #### Returns
 
-[`File`](../wiki/api/Home.md#file)
+[`File`](../wiki/API#file)
 
-A [File](../wiki/api/Home.md#file) object with this MinecraftDataType's filepath, and this object serialized as the file contents.
+A [File](../wiki/API#file) object with this MinecraftDataType's filepath, and this object serialized as the file contents.
 
 **`Remarks`**
 
-Creates a [File](../wiki/api/Home.md#file) object from this MinecraftDataType.
+Creates a [File](../wiki/API#file) object from this MinecraftDataType.
 
 #### Overrides
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[toFile](../wiki/api/MinecraftDataType.md#tofile)
+[MinecraftDataType](../wiki/MinecraftDataType).[toFile](../wiki/MinecraftDataType#tofile)
 
 #### Defined in
 
-[ts/app/types/client/blocks.ts:69](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/blocks.ts#L69)
+[ts/app/types/client/blocks.ts:69](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/blocks.ts#L69)
 
 ___
 
@@ -214,39 +214,39 @@ The filepath as a string.
 
 **`Remarks`**
 
-Creates a filepath for this object type from a [NameData](../wiki/api/NameData.md).
+Creates a filepath for this object type from a [NameData](../wiki/NameData).
 
 #### Overrides
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[createFilePath](../wiki/api/MinecraftDataType.md#createfilepath)
+[MinecraftDataType](../wiki/MinecraftDataType).[createFilePath](../wiki/MinecraftDataType#createfilepath)
 
 #### Defined in
 
-[ts/app/types/client/blocks.ts:55](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/blocks.ts#L55)
+[ts/app/types/client/blocks.ts:55](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/blocks.ts#L55)
 
 ___
 
 ### createFromTemplate
 
-▸ **createFromTemplate**(): [`ClientBlocks`](../wiki/api/ClientBlocks.md)
+▸ **createFromTemplate**(): [`ClientBlocks`](../wiki/ClientBlocks)
 
 #### Returns
 
-[`ClientBlocks`](../wiki/api/ClientBlocks.md)
+[`ClientBlocks`](../wiki/ClientBlocks)
 
 An instance of this data type.
 
 **`Remarks`**
 
-Creates a new instance of the data type using reasonable defaults from a [NameData](../wiki/api/NameData.md).
+Creates a new instance of the data type using reasonable defaults from a [NameData](../wiki/NameData).
 
 #### Overrides
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[createFromTemplate](../wiki/api/MinecraftDataType.md#createfromtemplate)
+[MinecraftDataType](../wiki/MinecraftDataType).[createFromTemplate](../wiki/MinecraftDataType#createfromtemplate)
 
 #### Defined in
 
-[ts/app/types/client/blocks.ts:59](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/blocks.ts#L59)
+[ts/app/types/client/blocks.ts:59](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/blocks.ts#L59)
 
 ___
 
@@ -265,7 +265,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `create` | (`filePath`: `string`, `template`: `any`) => `T` | The child of MinecraftDataType to create. |
-| `filepath` | `string` | The filepath the MinecraftDataType can be written to with [toFile](../wiki/api/MinecraftDataType.md#tofile). |
+| `filepath` | `string` | The filepath the MinecraftDataType can be written to with [toFile](../wiki/MinecraftDataType#tofile). |
 | `json` | `string` | The source string this should be deserialized from. |
 
 #### Returns
@@ -276,36 +276,36 @@ An instance of the MinecraftDataType child provided.
 
 **`Remarks`**
 
-Creates an instace of a MinecraftDataType child from a source string, used in [fromFile](../wiki/api/MinecraftDataType.md#fromfile).
+Creates an instace of a MinecraftDataType child from a source string, used in [fromFile](../wiki/MinecraftDataType#fromfile).
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[deserialize](../wiki/api/MinecraftDataType.md#deserialize)
+[MinecraftDataType](../wiki/MinecraftDataType).[deserialize](../wiki/MinecraftDataType#deserialize)
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:83](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L83)
+[ts/app/types/minecraft.ts:83](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/minecraft.ts#L83)
 
 ___
 
 ### fileWithAddedBlock
 
-▸ **fileWithAddedBlock**(`name`, `block`): [`File`](../wiki/api/Home.md#file)
+▸ **fileWithAddedBlock**(`name`, `block`): [`File`](../wiki/API#file)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `name` | \`$\{string}:$\{string}\` |
-| `block` | [`IClientBlocksEntry`](../wiki/api/IClientBlocksEntry.md) |
+| `block` | [`IClientBlocksEntry`](../wiki/IClientBlocksEntry) |
 
 #### Returns
 
-[`File`](../wiki/api/Home.md#file)
+[`File`](../wiki/API#file)
 
 #### Defined in
 
-[ts/app/types/client/blocks.ts:63](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/blocks.ts#L63)
+[ts/app/types/client/blocks.ts:63](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/blocks.ts#L63)
 
 ___
 
@@ -324,7 +324,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `create` | (`filePath`: `string`, `template`: `any`) => `T` | The child of MinecraftDataType to create. |
-| `file` | [`File`](../wiki/api/Home.md#file) | The [File](../wiki/api/Home.md#file) object used to deserialize into this object. |
+| `file` | [`File`](../wiki/API#file) | The [File](../wiki/API#file) object used to deserialize into this object. |
 
 #### Returns
 
@@ -334,15 +334,15 @@ An instance of the MinecraftDataType child provided.
 
 **`Remarks`**
 
-Crates an instance of a MinecraftDataTypeChild from a [File](../wiki/api/Home.md#file).
+Crates an instance of a MinecraftDataTypeChild from a [File](../wiki/API#file).
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[fromFile](../wiki/api/MinecraftDataType.md#fromfile)
+[MinecraftDataType](../wiki/MinecraftDataType).[fromFile](../wiki/MinecraftDataType#fromfile)
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:108](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L108)
+[ts/app/types/minecraft.ts:108](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/minecraft.ts#L108)
 
 ___
 
@@ -367,7 +367,7 @@ ___
 
 `T`
 
-The deserialized file as a child of MinecraftDataType, or this object's [createFromTemplate](../wiki/api/MinecraftDataType.md#createfromtemplate) default if the file doesn't exist.
+The deserialized file as a child of MinecraftDataType, or this object's [createFromTemplate](../wiki/MinecraftDataType#createfromtemplate) default if the file doesn't exist.
 
 **`Remarks`**
 
@@ -375,8 +375,8 @@ Creates a MinecraftDataType object from a filepath, or a template if that filepa
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[fromPathOrTemplate](../wiki/api/MinecraftDataType.md#frompathortemplate)
+[MinecraftDataType](../wiki/MinecraftDataType).[fromPathOrTemplate](../wiki/MinecraftDataType#frompathortemplate)
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:118](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L118)
+[ts/app/types/minecraft.ts:118](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/minecraft.ts#L118)

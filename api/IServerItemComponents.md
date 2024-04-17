@@ -8,18 +8,18 @@
 
 ### Properties
 
-- [minecraft:cooldown](../wiki/api/IServerItemComponents.md#minecraft:cooldown)
-- [minecraft:display\_name](../wiki/api/IServerItemComponents.md#minecraft:display_name)
-- [minecraft:durability](../wiki/api/IServerItemComponents.md#minecraft:durability)
-- [minecraft:enchantable](../wiki/api/IServerItemComponents.md#minecraft:enchantable)
-- [minecraft:food](../wiki/api/IServerItemComponents.md#minecraft:food)
-- [minecraft:icon](../wiki/api/IServerItemComponents.md#minecraft:icon)
-- [minecraft:interact\_button](../wiki/api/IServerItemComponents.md#minecraft:interact_button)
-- [minecraft:max\_stack\_size](../wiki/api/IServerItemComponents.md#minecraft:max_stack_size)
-- [minecraft:repairable](../wiki/api/IServerItemComponents.md#minecraft:repairable)
-- [minecraft:tags](../wiki/api/IServerItemComponents.md#minecraft:tags)
-- [minecraft:use\_modifiers](../wiki/api/IServerItemComponents.md#minecraft:use_modifiers)
-- [minecraft:wearable](../wiki/api/IServerItemComponents.md#minecraft:wearable)
+- [minecraft:cooldown](../wiki/IServerItemComponents#minecraft:cooldown)
+- [minecraft:display\_name](../wiki/IServerItemComponents#minecraft:display_name)
+- [minecraft:durability](../wiki/IServerItemComponents#minecraft:durability)
+- [minecraft:enchantable](../wiki/IServerItemComponents#minecraft:enchantable)
+- [minecraft:food](../wiki/IServerItemComponents#minecraft:food)
+- [minecraft:icon](../wiki/IServerItemComponents#minecraft:icon)
+- [minecraft:interact\_button](../wiki/IServerItemComponents#minecraft:interact_button)
+- [minecraft:max\_stack\_size](../wiki/IServerItemComponents#minecraft:max_stack_size)
+- [minecraft:repairable](../wiki/IServerItemComponents#minecraft:repairable)
+- [minecraft:tags](../wiki/IServerItemComponents#minecraft:tags)
+- [minecraft:use\_modifiers](../wiki/IServerItemComponents#minecraft:use_modifiers)
+- [minecraft:wearable](../wiki/IServerItemComponents#minecraft:wearable)
 
 ## Properties
 
@@ -36,7 +36,7 @@
 
 #### Defined in
 
-[ts/app/types/server/item.ts:84](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/item.ts#L84)
+[ts/app/types/server/item.ts:84](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/item.ts#L84)
 
 ___
 
@@ -52,7 +52,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/item.ts:31](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/item.ts#L31)
+[ts/app/types/server/item.ts:31](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/item.ts#L31)
 
 ___
 
@@ -71,7 +71,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/item.ts:39](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/item.ts#L39)
+[ts/app/types/server/item.ts:39](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/item.ts#L39)
 
 ___
 
@@ -88,7 +88,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/item.ts:74](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/item.ts#L74)
+[ts/app/types/server/item.ts:74](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/item.ts#L74)
 
 ___
 
@@ -107,7 +107,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/item.ts:47](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/item.ts#L47)
+[ts/app/types/server/item.ts:47](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/item.ts#L47)
 
 ___
 
@@ -123,7 +123,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/item.ts:27](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/item.ts#L27)
+[ts/app/types/server/item.ts:27](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/item.ts#L27)
 
 ___
 
@@ -133,7 +133,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/item.ts:54](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/item.ts#L54)
+[ts/app/types/server/item.ts:54](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/item.ts#L54)
 
 ___
 
@@ -149,7 +149,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/item.ts:56](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/item.ts#L56)
+[ts/app/types/server/item.ts:56](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/item.ts#L56)
 
 ___
 
@@ -166,7 +166,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/item.ts:60](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/item.ts#L60)
+[ts/app/types/server/item.ts:60](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/item.ts#L60)
 
 ___
 
@@ -182,7 +182,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/item.ts:35](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/item.ts#L35)
+[ts/app/types/server/item.ts:35](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/item.ts#L35)
 
 ___
 
@@ -199,7 +199,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/item.ts:79](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/item.ts#L79)
+[ts/app/types/server/item.ts:79](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/item.ts#L79)
 
 ___
 
@@ -213,8 +213,8 @@ ___
 | :------ | :------ |
 | `dispensable?` | `boolean` |
 | `protection` | `number` |
-| `slot` | [`SlotOptions`](../wiki/api/Home.md#slotoptions) |
+| `slot` | [`SlotOptions`](../wiki/API#slotoptions) |
 
 #### Defined in
 
-[ts/app/types/server/item.ts:68](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/item.ts#L68)
+[ts/app/types/server/item.ts:68](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/item.ts#L68)

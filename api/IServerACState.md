@@ -4,10 +4,10 @@
 
 ### Properties
 
-- [animations](../wiki/api/IServerACState.md#animations)
-- [on\_entry](../wiki/api/IServerACState.md#on_entry)
-- [on\_exit](../wiki/api/IServerACState.md#on_exit)
-- [transitions](../wiki/api/IServerACState.md#transitions)
+- [animations](../wiki/IServerACState#animations)
+- [on\_entry](../wiki/IServerACState#on_entry)
+- [on\_exit](../wiki/IServerACState#on_exit)
+- [transitions](../wiki/IServerACState#transitions)
 
 ## Properties
 
@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[ts/app/types/server/animation_controller.ts:24](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/animation_controller.ts#L24)
+[ts/app/types/server/animation_controller.ts:24](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/animation_controller.ts#L24)
 
 ___
 
@@ -27,7 +27,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/animation_controller.ts:23](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/animation_controller.ts#L23)
+[ts/app/types/server/animation_controller.ts:23](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/animation_controller.ts#L23)
 
 ___
 
@@ -37,7 +37,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/animation_controller.ts:26](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/animation_controller.ts#L26)
+[ts/app/types/server/animation_controller.ts:26](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/animation_controller.ts#L26)
 
 ___
 
@@ -47,4 +47,4 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/animation_controller.ts:25](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/animation_controller.ts#L25)
+[ts/app/types/server/animation_controller.ts:25](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/animation_controller.ts#L25)

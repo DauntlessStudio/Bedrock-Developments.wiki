@@ -4,11 +4,11 @@
 
 ### Properties
 
-- [\_\_use\_legacy\_max\_distance](../wiki/api/IClientSoundDefinition.md#__use_legacy_max_distance)
-- [category](../wiki/api/IClientSoundDefinition.md#category)
-- [max\_distance](../wiki/api/IClientSoundDefinition.md#max_distance)
-- [min\_distance](../wiki/api/IClientSoundDefinition.md#min_distance)
-- [sounds](../wiki/api/IClientSoundDefinition.md#sounds)
+- [\_\_use\_legacy\_max\_distance](../wiki/IClientSoundDefinition#__use_legacy_max_distance)
+- [category](../wiki/IClientSoundDefinition#category)
+- [max\_distance](../wiki/IClientSoundDefinition#max_distance)
+- [min\_distance](../wiki/IClientSoundDefinition#min_distance)
+- [sounds](../wiki/IClientSoundDefinition#sounds)
 
 ## Properties
 
@@ -18,17 +18,17 @@
 
 #### Defined in
 
-[ts/app/types/client/sound_definitions.ts:18](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/sound_definitions.ts#L18)
+[ts/app/types/client/sound_definitions.ts:18](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/sound_definitions.ts#L18)
 
 ___
 
 ### category
 
-• `Optional` **category**: [`ClientSoundCategory`](../wiki/api/Home.md#clientsoundcategory)
+• `Optional` **category**: [`ClientSoundCategory`](../wiki/API#clientsoundcategory)
 
 #### Defined in
 
-[ts/app/types/client/sound_definitions.ts:16](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/sound_definitions.ts#L16)
+[ts/app/types/client/sound_definitions.ts:16](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/sound_definitions.ts#L16)
 
 ___
 
@@ -38,7 +38,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/sound_definitions.ts:20](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/sound_definitions.ts#L20)
+[ts/app/types/client/sound_definitions.ts:20](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/sound_definitions.ts#L20)
 
 ___
 
@@ -48,14 +48,14 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/sound_definitions.ts:19](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/sound_definitions.ts#L19)
+[ts/app/types/client/sound_definitions.ts:19](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/sound_definitions.ts#L19)
 
 ___
 
 ### sounds
 
-• **sounds**: (`string` \| [`IClientSoundDefinitionSound`](../wiki/api/IClientSoundDefinitionSound.md))[]
+• **sounds**: (`string` \| [`IClientSoundDefinitionSound`](../wiki/IClientSoundDefinitionSound))[]
 
 #### Defined in
 
-[ts/app/types/client/sound_definitions.ts:17](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/sound_definitions.ts#L17)
+[ts/app/types/client/sound_definitions.ts:17](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/sound_definitions.ts#L17)

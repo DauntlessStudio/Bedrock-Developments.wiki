@@ -2,14 +2,14 @@
 
 ## Implemented by
 
-- [`ServerBlock`](../wiki/api/ServerBlock.md)
+- [`ServerBlock`](../wiki/ServerBlock)
 
 ## Table of contents
 
 ### Properties
 
-- [format\_version](../wiki/api/IServerBlock.md#format_version)
-- [minecraft:block](../wiki/api/IServerBlock.md#minecraft:block)
+- [format\_version](../wiki/IServerBlock#format_version)
+- [minecraft:block](../wiki/IServerBlock#minecraft:block)
 
 ## Properties
 
@@ -19,7 +19,7 @@
 
 #### Defined in
 
-[ts/app/types/server/blocks.ts:8](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/blocks.ts#L8)
+[ts/app/types/server/blocks.ts:8](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/blocks.ts#L8)
 
 ___
 
@@ -31,10 +31,10 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `components` | [`IServerBlockComponents`](../wiki/api/IServerBlockComponents.md) |
-| `description` | [`IServerBlockDescription`](../wiki/api/IServerBlockDescription.md) |
-| `permutations?` | \{ `components`: [`IServerBlockComponents`](../wiki/api/IServerBlockComponents.md) ; `condition`: `string`  }[] |
+| `components` | [`IServerBlockComponents`](../wiki/IServerBlockComponents) |
+| `description` | [`IServerBlockDescription`](../wiki/IServerBlockDescription) |
+| `permutations?` | \{ `components`: [`IServerBlockComponents`](../wiki/IServerBlockComponents) ; `condition`: `string`  }[] |
 
 #### Defined in
 
-[ts/app/types/server/blocks.ts:9](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/blocks.ts#L9)
+[ts/app/types/server/blocks.ts:9](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/blocks.ts#L9)

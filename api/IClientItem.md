@@ -2,14 +2,14 @@
 
 ## Implemented by
 
-- [`ClientItem`](../wiki/api/ClientItem.md)
+- [`ClientItem`](../wiki/ClientItem)
 
 ## Table of contents
 
 ### Properties
 
-- [format\_version](../wiki/api/IClientItem.md#format_version)
-- [minecraft:item](../wiki/api/IClientItem.md#minecraft:item)
+- [format\_version](../wiki/IClientItem#format_version)
+- [minecraft:item](../wiki/IClientItem#minecraft:item)
 
 ## Properties
 
@@ -19,14 +19,14 @@
 
 #### Defined in
 
-[ts/app/types/client/item.ts:7](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/item.ts#L7)
+[ts/app/types/client/item.ts:7](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/item.ts#L7)
 
 ___
 
 ### minecraft:item
 
-• **minecraft:item**: [`IClientItemItem`](../wiki/api/IClientItemItem.md)
+• **minecraft:item**: [`IClientItemItem`](../wiki/IClientItemItem)
 
 #### Defined in
 
-[ts/app/types/client/item.ts:8](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/item.ts#L8)
+[ts/app/types/client/item.ts:8](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/item.ts#L8)

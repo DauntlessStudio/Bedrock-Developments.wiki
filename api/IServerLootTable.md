@@ -2,20 +2,20 @@
 
 ## Implemented by
 
-- [`ServerLootTable`](../wiki/api/ServerLootTable.md)
+- [`ServerLootTable`](../wiki/ServerLootTable)
 
 ## Table of contents
 
 ### Properties
 
-- [pools](../wiki/api/IServerLootTable.md#pools)
+- [pools](../wiki/IServerLootTable#pools)
 
 ## Properties
 
 ### pools
 
-• **pools**: [`IServerLootTablePool`](../wiki/api/IServerLootTablePool.md)[]
+• **pools**: [`IServerLootTablePool`](../wiki/IServerLootTablePool)[]
 
 #### Defined in
 
-[ts/app/types/server/loot_table.ts:7](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/loot_table.ts#L7)
+[ts/app/types/server/loot_table.ts:7](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/loot_table.ts#L7)

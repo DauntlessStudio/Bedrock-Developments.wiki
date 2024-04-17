@@ -1,3 +1,3 @@
 ## bedrock-development
 
-- [Home](../wiki/Home)
+- [Home](../wiki/API)

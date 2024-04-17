@@ -4,8 +4,8 @@
 
 ### Properties
 
-- [input](../wiki/api/IClientACSoundVariable.md#input)
-- [remape\_curve](../wiki/api/IClientACSoundVariable.md#remape_curve)
+- [input](../wiki/IClientACSoundVariable#input)
+- [remape\_curve](../wiki/IClientACSoundVariable#remape_curve)
 
 ## Properties
 
@@ -15,7 +15,7 @@
 
 #### Defined in
 
-[ts/app/types/client/animation_controller.ts:48](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/animation_controller.ts#L48)
+[ts/app/types/client/animation_controller.ts:48](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/animation_controller.ts#L48)
 
 ___
 
@@ -25,4 +25,4 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/animation_controller.ts:49](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/animation_controller.ts#L49)
+[ts/app/types/client/animation_controller.ts:49](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/animation_controller.ts#L49)

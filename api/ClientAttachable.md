@@ -6,72 +6,72 @@ The parent class for all Minecraft data types, i.e. MinecraftServerClient.
 
 ## Hierarchy
 
-- [`MinecraftDataType`](../wiki/api/MinecraftDataType.md)
+- [`MinecraftDataType`](../wiki/MinecraftDataType)
 
   ↳ **`ClientAttachable`**
 
 ## Implements
 
-- [`IClientAttachable`](../wiki/api/IClientAttachable.md)
+- [`IClientAttachable`](../wiki/IClientAttachable)
 
 ## Table of contents
 
 ### Constructors
 
-- [constructor](../wiki/api/ClientAttachable.md#constructor)
+- [constructor](../wiki/ClientAttachable#constructor)
 
 ### Properties
 
-- [filePath](../wiki/api/ClientAttachable.md#filepath)
-- [format\_version](../wiki/api/ClientAttachable.md#format_version)
-- [minecraft:attachable](../wiki/api/ClientAttachable.md#minecraft:attachable)
+- [filePath](../wiki/ClientAttachable#filepath)
+- [format\_version](../wiki/ClientAttachable#format_version)
+- [minecraft:attachable](../wiki/ClientAttachable#minecraft:attachable)
 
 ### Accessors
 
-- [DirectoryPath](../wiki/api/ClientAttachable.md#directorypath)
+- [DirectoryPath](../wiki/ClientAttachable#directorypath)
 
 ### Methods
 
-- [addAnimateScript](../wiki/api/ClientAttachable.md#addanimatescript)
-- [addAnimation](../wiki/api/ClientAttachable.md#addanimation)
-- [addGeometry](../wiki/api/ClientAttachable.md#addgeometry)
-- [addInitializeVariable](../wiki/api/ClientAttachable.md#addinitializevariable)
-- [addMaterials](../wiki/api/ClientAttachable.md#addmaterials)
-- [addPreAnimationVariable](../wiki/api/ClientAttachable.md#addpreanimationvariable)
-- [addRenderController](../wiki/api/ClientAttachable.md#addrendercontroller)
-- [replacer](../wiki/api/ClientAttachable.md#replacer)
-- [serialize](../wiki/api/ClientAttachable.md#serialize)
-- [toFile](../wiki/api/ClientAttachable.md#tofile)
-- [createFilePath](../wiki/api/ClientAttachable.md#createfilepath)
-- [createFromTemplate](../wiki/api/ClientAttachable.md#createfromtemplate)
-- [deserialize](../wiki/api/ClientAttachable.md#deserialize)
-- [fromFile](../wiki/api/ClientAttachable.md#fromfile)
-- [fromPathOrTemplate](../wiki/api/ClientAttachable.md#frompathortemplate)
+- [addAnimateScript](../wiki/ClientAttachable#addanimatescript)
+- [addAnimation](../wiki/ClientAttachable#addanimation)
+- [addGeometry](../wiki/ClientAttachable#addgeometry)
+- [addInitializeVariable](../wiki/ClientAttachable#addinitializevariable)
+- [addMaterials](../wiki/ClientAttachable#addmaterials)
+- [addPreAnimationVariable](../wiki/ClientAttachable#addpreanimationvariable)
+- [addRenderController](../wiki/ClientAttachable#addrendercontroller)
+- [replacer](../wiki/ClientAttachable#replacer)
+- [serialize](../wiki/ClientAttachable#serialize)
+- [toFile](../wiki/ClientAttachable#tofile)
+- [createFilePath](../wiki/ClientAttachable#createfilepath)
+- [createFromTemplate](../wiki/ClientAttachable#createfromtemplate)
+- [deserialize](../wiki/ClientAttachable#deserialize)
+- [fromFile](../wiki/ClientAttachable#fromfile)
+- [fromPathOrTemplate](../wiki/ClientAttachable#frompathortemplate)
 
 ## Constructors
 
 ### constructor
 
-• **new ClientAttachable**(`filepath`, `template`): [`ClientAttachable`](../wiki/api/ClientAttachable.md)
+• **new ClientAttachable**(`filepath`, `template`): [`ClientAttachable`](../wiki/ClientAttachable)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `filepath` | `string` |
-| `template` | [`IClientAttachable`](../wiki/api/IClientAttachable.md) |
+| `template` | [`IClientAttachable`](../wiki/IClientAttachable) |
 
 #### Returns
 
-[`ClientAttachable`](../wiki/api/ClientAttachable.md)
+[`ClientAttachable`](../wiki/ClientAttachable)
 
 #### Overrides
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[constructor](../wiki/api/MinecraftDataType.md#constructor)
+[MinecraftDataType](../wiki/MinecraftDataType).[constructor](../wiki/MinecraftDataType#constructor)
 
 #### Defined in
 
-[ts/app/types/client/attachable.ts:30](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/attachable.ts#L30)
+[ts/app/types/client/attachable.ts:30](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/attachable.ts#L30)
 
 ## Properties
 
@@ -81,11 +81,11 @@ The parent class for all Minecraft data types, i.e. MinecraftServerClient.
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[filePath](../wiki/api/MinecraftDataType.md#filepath)
+[MinecraftDataType](../wiki/MinecraftDataType).[filePath](../wiki/MinecraftDataType#filepath)
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:23](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L23)
+[ts/app/types/minecraft.ts:23](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/minecraft.ts#L23)
 
 ___
 
@@ -95,11 +95,11 @@ ___
 
 #### Implementation of
 
-[IClientAttachable](../wiki/api/IClientAttachable.md).[format_version](../wiki/api/IClientAttachable.md#format_version)
+[IClientAttachable](../wiki/IClientAttachable).[format_version](../wiki/IClientAttachable#format_version)
 
 #### Defined in
 
-[ts/app/types/client/attachable.ts:21](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/attachable.ts#L21)
+[ts/app/types/client/attachable.ts:21](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/attachable.ts#L21)
 
 ___
 
@@ -111,15 +111,15 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `description` | [`IClientAttachableDescription`](../wiki/api/IClientAttachableDescription.md) |
+| `description` | [`IClientAttachableDescription`](../wiki/IClientAttachableDescription) |
 
 #### Implementation of
 
-[IClientAttachable](../wiki/api/IClientAttachable.md).[minecraft:attachable](../wiki/api/IClientAttachable.md#minecraft:attachable)
+[IClientAttachable](../wiki/IClientAttachable).[minecraft:attachable](../wiki/IClientAttachable#minecraft:attachable)
 
 #### Defined in
 
-[ts/app/types/client/attachable.ts:22](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/attachable.ts#L22)
+[ts/app/types/client/attachable.ts:22](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/attachable.ts#L22)
 
 ## Accessors
 
@@ -141,7 +141,7 @@ MinecraftDataType.DirectoryPath
 
 #### Defined in
 
-[ts/app/types/client/attachable.ts:26](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/attachable.ts#L26)
+[ts/app/types/client/attachable.ts:26](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/attachable.ts#L26)
 
 ## Methods
 
@@ -161,7 +161,7 @@ MinecraftDataType.DirectoryPath
 
 #### Defined in
 
-[ts/app/types/client/attachable.ts:119](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/attachable.ts#L119)
+[ts/app/types/client/attachable.ts:119](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/attachable.ts#L119)
 
 ___
 
@@ -181,7 +181,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/attachable.ts:112](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/attachable.ts#L112)
+[ts/app/types/client/attachable.ts:112](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/attachable.ts#L112)
 
 ___
 
@@ -201,7 +201,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/attachable.ts:95](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/attachable.ts#L95)
+[ts/app/types/client/attachable.ts:95](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/attachable.ts#L95)
 
 ___
 
@@ -221,7 +221,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/attachable.ts:66](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/attachable.ts#L66)
+[ts/app/types/client/attachable.ts:66](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/attachable.ts#L66)
 
 ___
 
@@ -241,7 +241,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/attachable.ts:88](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/attachable.ts#L88)
+[ts/app/types/client/attachable.ts:88](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/attachable.ts#L88)
 
 ___
 
@@ -261,7 +261,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/attachable.ts:77](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/attachable.ts#L77)
+[ts/app/types/client/attachable.ts:77](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/attachable.ts#L77)
 
 ___
 
@@ -273,7 +273,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `...render_controllers` | [`MolangOption`](../wiki/api/Home.md#molangoption)[] |
+| `...render_controllers` | [`MolangOption`](../wiki/API#molangoption)[] |
 
 #### Returns
 
@@ -281,7 +281,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/attachable.ts:102](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/attachable.ts#L102)
+[ts/app/types/client/attachable.ts:102](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/attachable.ts#L102)
 
 ___
 
@@ -302,11 +302,11 @@ ___
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[replacer](../wiki/api/MinecraftDataType.md#replacer)
+[MinecraftDataType](../wiki/MinecraftDataType).[replacer](../wiki/MinecraftDataType#replacer)
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:72](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L72)
+[ts/app/types/minecraft.ts:72](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/minecraft.ts#L72)
 
 ___
 
@@ -326,17 +326,17 @@ Serializes this object to a string.
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[serialize](../wiki/api/MinecraftDataType.md#serialize)
+[MinecraftDataType](../wiki/MinecraftDataType).[serialize](../wiki/MinecraftDataType#serialize)
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:63](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L63)
+[ts/app/types/minecraft.ts:63](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/minecraft.ts#L63)
 
 ___
 
 ### toFile
 
-▸ **toFile**(`handleExisting?`): [`File`](../wiki/api/Home.md#file)
+▸ **toFile**(`handleExisting?`): [`File`](../wiki/API#file)
 
 #### Parameters
 
@@ -346,21 +346,21 @@ ___
 
 #### Returns
 
-[`File`](../wiki/api/Home.md#file)
+[`File`](../wiki/API#file)
 
-A [File](../wiki/api/Home.md#file) object with this MinecraftDataType's filepath, and this object serialized as the file contents.
+A [File](../wiki/API#file) object with this MinecraftDataType's filepath, and this object serialized as the file contents.
 
 **`Remarks`**
 
-Creates a [File](../wiki/api/Home.md#file) object from this MinecraftDataType.
+Creates a [File](../wiki/API#file) object from this MinecraftDataType.
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[toFile](../wiki/api/MinecraftDataType.md#tofile)
+[MinecraftDataType](../wiki/MinecraftDataType).[toFile](../wiki/MinecraftDataType#tofile)
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:98](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L98)
+[ts/app/types/minecraft.ts:98](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/minecraft.ts#L98)
 
 ___
 
@@ -372,7 +372,7 @@ ___
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `nameData` | [`NameData`](../wiki/api/NameData.md) | The namedata to use when creating the filepath. |
+| `nameData` | [`NameData`](../wiki/NameData) | The namedata to use when creating the filepath. |
 
 #### Returns
 
@@ -382,45 +382,45 @@ The filepath as a string.
 
 **`Remarks`**
 
-Creates a filepath for this object type from a [NameData](../wiki/api/NameData.md).
+Creates a filepath for this object type from a [NameData](../wiki/NameData).
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[createFilePath](../wiki/api/MinecraftDataType.md#createfilepath)
+[MinecraftDataType](../wiki/MinecraftDataType).[createFilePath](../wiki/MinecraftDataType#createfilepath)
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:46](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L46)
+[ts/app/types/minecraft.ts:46](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/minecraft.ts#L46)
 
 ___
 
 ### createFromTemplate
 
-▸ **createFromTemplate**(`nameData`): [`ClientAttachable`](../wiki/api/ClientAttachable.md)
+▸ **createFromTemplate**(`nameData`): [`ClientAttachable`](../wiki/ClientAttachable)
 
 #### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `nameData` | [`NameData`](../wiki/api/NameData.md) | The namedata to use for identifiers and the filepath. |
+| `nameData` | [`NameData`](../wiki/NameData) | The namedata to use for identifiers and the filepath. |
 
 #### Returns
 
-[`ClientAttachable`](../wiki/api/ClientAttachable.md)
+[`ClientAttachable`](../wiki/ClientAttachable)
 
 An instance of this data type.
 
 **`Remarks`**
 
-Creates a new instance of the data type using reasonable defaults from a [NameData](../wiki/api/NameData.md).
+Creates a new instance of the data type using reasonable defaults from a [NameData](../wiki/NameData).
 
 #### Overrides
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[createFromTemplate](../wiki/api/MinecraftDataType.md#createfromtemplate)
+[MinecraftDataType](../wiki/MinecraftDataType).[createFromTemplate](../wiki/MinecraftDataType#createfromtemplate)
 
 #### Defined in
 
-[ts/app/types/client/attachable.ts:36](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/attachable.ts#L36)
+[ts/app/types/client/attachable.ts:36](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/attachable.ts#L36)
 
 ___
 
@@ -439,7 +439,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `create` | (`filePath`: `string`, `template`: `any`) => `T` | The child of MinecraftDataType to create. |
-| `filepath` | `string` | The filepath the MinecraftDataType can be written to with [toFile](../wiki/api/MinecraftDataType.md#tofile). |
+| `filepath` | `string` | The filepath the MinecraftDataType can be written to with [toFile](../wiki/MinecraftDataType#tofile). |
 | `json` | `string` | The source string this should be deserialized from. |
 
 #### Returns
@@ -450,15 +450,15 @@ An instance of the MinecraftDataType child provided.
 
 **`Remarks`**
 
-Creates an instace of a MinecraftDataType child from a source string, used in [fromFile](../wiki/api/MinecraftDataType.md#fromfile).
+Creates an instace of a MinecraftDataType child from a source string, used in [fromFile](../wiki/MinecraftDataType#fromfile).
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[deserialize](../wiki/api/MinecraftDataType.md#deserialize)
+[MinecraftDataType](../wiki/MinecraftDataType).[deserialize](../wiki/MinecraftDataType#deserialize)
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:83](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L83)
+[ts/app/types/minecraft.ts:83](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/minecraft.ts#L83)
 
 ___
 
@@ -477,7 +477,7 @@ ___
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `create` | (`filePath`: `string`, `template`: `any`) => `T` | The child of MinecraftDataType to create. |
-| `file` | [`File`](../wiki/api/Home.md#file) | The [File](../wiki/api/Home.md#file) object used to deserialize into this object. |
+| `file` | [`File`](../wiki/API#file) | The [File](../wiki/API#file) object used to deserialize into this object. |
 
 #### Returns
 
@@ -487,15 +487,15 @@ An instance of the MinecraftDataType child provided.
 
 **`Remarks`**
 
-Crates an instance of a MinecraftDataTypeChild from a [File](../wiki/api/Home.md#file).
+Crates an instance of a MinecraftDataTypeChild from a [File](../wiki/API#file).
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[fromFile](../wiki/api/MinecraftDataType.md#fromfile)
+[MinecraftDataType](../wiki/MinecraftDataType).[fromFile](../wiki/MinecraftDataType#fromfile)
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:108](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L108)
+[ts/app/types/minecraft.ts:108](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/minecraft.ts#L108)
 
 ___
 
@@ -520,7 +520,7 @@ ___
 
 `T`
 
-The deserialized file as a child of MinecraftDataType, or this object's [createFromTemplate](../wiki/api/MinecraftDataType.md#createfromtemplate) default if the file doesn't exist.
+The deserialized file as a child of MinecraftDataType, or this object's [createFromTemplate](../wiki/MinecraftDataType#createfromtemplate) default if the file doesn't exist.
 
 **`Remarks`**
 
@@ -528,8 +528,8 @@ Creates a MinecraftDataType object from a filepath, or a template if that filepa
 
 #### Inherited from
 
-[MinecraftDataType](../wiki/api/MinecraftDataType.md).[fromPathOrTemplate](../wiki/api/MinecraftDataType.md#frompathortemplate)
+[MinecraftDataType](../wiki/MinecraftDataType).[fromPathOrTemplate](../wiki/MinecraftDataType#frompathortemplate)
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:118](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/minecraft.ts#L118)
+[ts/app/types/minecraft.ts:118](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/minecraft.ts#L118)

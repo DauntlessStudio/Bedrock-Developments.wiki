@@ -4,8 +4,8 @@
 
 ### Properties
 
-- [minecraft:icon](../wiki/api/IClientItemComponents.md#minecraft:icon)
-- [minecraft:render\_offsets](../wiki/api/IClientItemComponents.md#minecraft:render_offsets)
+- [minecraft:icon](../wiki/IClientItemComponents#minecraft:icon)
+- [minecraft:render\_offsets](../wiki/IClientItemComponents#minecraft:render_offsets)
 
 ## Properties
 
@@ -15,7 +15,7 @@
 
 #### Defined in
 
-[ts/app/types/client/item.ts:22](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/item.ts#L22)
+[ts/app/types/client/item.ts:22](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/item.ts#L22)
 
 ___
 
@@ -25,4 +25,4 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/item.ts:23](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/item.ts#L23)
+[ts/app/types/client/item.ts:23](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/item.ts#L23)

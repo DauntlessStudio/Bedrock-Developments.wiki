@@ -2,14 +2,14 @@
 
 ## Implemented by
 
-- [`ServerDialogue`](../wiki/api/ServerDialogue.md)
+- [`ServerDialogue`](../wiki/ServerDialogue)
 
 ## Table of contents
 
 ### Properties
 
-- [format\_version](../wiki/api/IServerDialogue.md#format_version)
-- [minecraft:npc\_dialogue](../wiki/api/IServerDialogue.md#minecraft:npc_dialogue)
+- [format\_version](../wiki/IServerDialogue#format_version)
+- [minecraft:npc\_dialogue](../wiki/IServerDialogue#minecraft:npc_dialogue)
 
 ## Properties
 
@@ -19,7 +19,7 @@
 
 #### Defined in
 
-[ts/app/types/server/dialogue.ts:7](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/dialogue.ts#L7)
+[ts/app/types/server/dialogue.ts:7](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/dialogue.ts#L7)
 
 ___
 
@@ -31,8 +31,8 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `scenes` | [`IServerDialogueScene`](../wiki/api/IServerDialogueScene.md)[] |
+| `scenes` | [`IServerDialogueScene`](../wiki/IServerDialogueScene)[] |
 
 #### Defined in
 
-[ts/app/types/server/dialogue.ts:8](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/dialogue.ts#L8)
+[ts/app/types/server/dialogue.ts:8](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/dialogue.ts#L8)

@@ -4,8 +4,8 @@
 
 ### Properties
 
-- [initial\_state](../wiki/api/IClientAC.md#initial_state)
-- [states](../wiki/api/IClientAC.md#states)
+- [initial\_state](../wiki/IClientAC#initial_state)
+- [states](../wiki/IClientAC#states)
 
 ## Properties
 
@@ -15,7 +15,7 @@
 
 #### Defined in
 
-[ts/app/types/client/animation_controller.ts:16](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/animation_controller.ts#L16)
+[ts/app/types/client/animation_controller.ts:16](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/animation_controller.ts#L16)
 
 ___
 
@@ -25,8 +25,8 @@ ___
 
 #### Index signature
 
-▪ [key: `string`]: [`IClientACState`](../wiki/api/IClientACState.md)
+▪ [key: `string`]: [`IClientACState`](../wiki/IClientACState)
 
 #### Defined in
 
-[ts/app/types/client/animation_controller.ts:17](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/client/animation_controller.ts#L17)
+[ts/app/types/client/animation_controller.ts:17](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/animation_controller.ts#L17)

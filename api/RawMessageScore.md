@@ -4,8 +4,8 @@
 
 ### Properties
 
-- [name](../wiki/api/RawMessageScore.md#name)
-- [objective](../wiki/api/RawMessageScore.md#objective)
+- [name](../wiki/RawMessageScore#name)
+- [objective](../wiki/RawMessageScore#objective)
 
 ## Properties
 
@@ -15,7 +15,7 @@
 
 #### Defined in
 
-[ts/app/types/shared_types.ts:16](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/shared_types.ts#L16)
+[ts/app/types/shared_types.ts:16](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/shared_types.ts#L16)
 
 ___
 
@@ -25,4 +25,4 @@ ___
 
 #### Defined in
 
-[ts/app/types/shared_types.ts:17](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/shared_types.ts#L17)
+[ts/app/types/shared_types.ts:17](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/shared_types.ts#L17)

@@ -4,25 +4,25 @@
 
 ### Properties
 
-- [components](../wiki/api/IServerItemItem.md#components)
-- [description](../wiki/api/IServerItemItem.md#description)
+- [components](../wiki/IServerItemItem#components)
+- [description](../wiki/IServerItemItem#description)
 
 ## Properties
 
 ### components
 
-• **components**: [`IServerItemComponents`](../wiki/api/IServerItemComponents.md)
+• **components**: [`IServerItemComponents`](../wiki/IServerItemComponents)
 
 #### Defined in
 
-[ts/app/types/server/item.ts:13](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/item.ts#L13)
+[ts/app/types/server/item.ts:13](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/item.ts#L13)
 
 ___
 
 ### description
 
-• **description**: [`IServerItemDescription`](../wiki/api/IServerItemDescription.md)
+• **description**: [`IServerItemDescription`](../wiki/IServerItemDescription)
 
 #### Defined in
 
-[ts/app/types/server/item.ts:12](https://github.com/DauntlessStudio/Bedrock-Developments/blob/46ada88/ts/app/types/server/item.ts#L12)
+[ts/app/types/server/item.ts:12](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/item.ts#L12)
