@@ -23,7 +23,7 @@
 
 #### Defined in
 
-[ts/app/types/client/animation_controller.ts:10](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/animation_controller.ts#L10)
+[ts/app/types/client/animation_controller.ts:10](https://github.com/DauntlessStudio/Bedrock-Developments/blob/0dacb1e/ts/app/types/client/animation_controller.ts#L10)
 
 ___
 
@@ -33,4 +33,4 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/animation_controller.ts:9](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/animation_controller.ts#L9)
+[ts/app/types/client/animation_controller.ts:9](https://github.com/DauntlessStudio/Bedrock-Developments/blob/0dacb1e/ts/app/types/client/animation_controller.ts#L9)

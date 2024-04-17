@@ -15,7 +15,7 @@
 
 #### Defined in
 
-[ts/app/types/client/item.ts:18](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/item.ts#L18)
+[ts/app/types/client/item.ts:18](https://github.com/DauntlessStudio/Bedrock-Developments/blob/0dacb1e/ts/app/types/client/item.ts#L18)
 
 ___
 
@@ -25,4 +25,4 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/item.ts:17](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/item.ts#L17)
+[ts/app/types/client/item.ts:17](https://github.com/DauntlessStudio/Bedrock-Developments/blob/0dacb1e/ts/app/types/client/item.ts#L17)

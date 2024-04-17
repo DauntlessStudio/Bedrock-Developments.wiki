@@ -14,4 +14,4 @@
 
 #### Defined in
 
-[ts/app/types/client/animation_controller.ts:44](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/client/animation_controller.ts#L44)
+[ts/app/types/client/animation_controller.ts:44](https://github.com/DauntlessStudio/Bedrock-Developments/blob/0dacb1e/ts/app/types/client/animation_controller.ts#L44)

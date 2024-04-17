@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[ts/app/types/server/animation.ts:17](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/animation.ts#L17)
+[ts/app/types/server/animation.ts:17](https://github.com/DauntlessStudio/Bedrock-Developments/blob/0dacb1e/ts/app/types/server/animation.ts#L17)
 
 ___
 
@@ -27,7 +27,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/animation.ts:16](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/animation.ts#L16)
+[ts/app/types/server/animation.ts:16](https://github.com/DauntlessStudio/Bedrock-Developments/blob/0dacb1e/ts/app/types/server/animation.ts#L16)
 
 ___
 
@@ -37,7 +37,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/animation.ts:18](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/animation.ts#L18)
+[ts/app/types/server/animation.ts:18](https://github.com/DauntlessStudio/Bedrock-Developments/blob/0dacb1e/ts/app/types/server/animation.ts#L18)
 
 ___
 
@@ -51,4 +51,4 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/animation.ts:19](https://github.com/DauntlessStudio/Bedrock-Developments/blob/760998a/ts/app/types/server/animation.ts#L19)
+[ts/app/types/server/animation.ts:19](https://github.com/DauntlessStudio/Bedrock-Developments/blob/0dacb1e/ts/app/types/server/animation.ts#L19)
