@@ -18,4 +18,4 @@
 
 #### Defined in
 
-[ts/app/types/server/loot_table.ts:24](https://github.com/DauntlessStudio/Bedrock-Developments/blob/885d2a1/ts/app/types/server/loot_table.ts#L24)
+[ts/app/types/server/loot_table.ts:24](https://github.com/DauntlessStudio/Bedrock-Developments/blob/7288bc4/ts/app/types/server/loot_table.ts#L24)
