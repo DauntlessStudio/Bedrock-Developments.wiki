@@ -18,4 +18,4 @@ The format of the bedrock.config.json file.
 
 #### Defined in
 
-[ts/app/utils.ts:150](https://github.com/DauntlessStudio/Bedrock-Developments/blob/ebc67af/ts/app/utils.ts#L150)
+[ts/app/utils.ts:150](https://github.com/DauntlessStudio/Bedrock-Developments/blob/3ee94e7/ts/app/utils.ts#L150)
