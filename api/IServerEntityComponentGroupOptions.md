@@ -15,7 +15,7 @@
 
 #### Defined in
 
-[ts/app/types/server/entity.ts:225](https://github.com/DauntlessStudio/Bedrock-Developments/blob/3ee94e7/ts/app/types/server/entity.ts#L225)
+[ts/app/types/server/entity.ts:225](https://github.com/DauntlessStudio/Bedrock-Developments/blob/0be5253/ts/app/types/server/entity.ts#L225)
 
 ___
 
@@ -25,4 +25,4 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/entity.ts:226](https://github.com/DauntlessStudio/Bedrock-Developments/blob/3ee94e7/ts/app/types/server/entity.ts#L226)
+[ts/app/types/server/entity.ts:226](https://github.com/DauntlessStudio/Bedrock-Developments/blob/0be5253/ts/app/types/server/entity.ts#L226)

@@ -13,11 +13,11 @@
 
 ### position
 
-• `Optional` **position**: [`MolangTripleArray`](../wiki/API#molangtriplearray) \| \{ `[key: `${number}`]`: [`MolangTripleArray`](../wiki/API#molangtriplearray);  }
+• `Optional` **position**: [`MolangTripleArray`](../wiki/API#molangtriplearray) \| \{ `[key: `${number}`]`: [`MolangTripleArray`](../wiki/API#molangtriplearray) \| \{ `lerp_mode?`: `string` ; `post?`: [`MolangTripleArray`](../wiki/API#molangtriplearray) ; `pre?`: [`MolangTripleArray`](../wiki/API#molangtriplearray)  };  }
 
 #### Defined in
 
-[ts/app/types/client/animation.ts:42](https://github.com/DauntlessStudio/Bedrock-Developments/blob/3ee94e7/ts/app/types/client/animation.ts#L42)
+[ts/app/types/client/animation.ts:42](https://github.com/DauntlessStudio/Bedrock-Developments/blob/0be5253/ts/app/types/client/animation.ts#L42)
 
 ___
 
@@ -33,24 +33,24 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/animation.ts:48](https://github.com/DauntlessStudio/Bedrock-Developments/blob/3ee94e7/ts/app/types/client/animation.ts#L48)
+[ts/app/types/client/animation.ts:48](https://github.com/DauntlessStudio/Bedrock-Developments/blob/0be5253/ts/app/types/client/animation.ts#L48)
 
 ___
 
 ### rotation
 
-• `Optional` **rotation**: [`MolangTripleArray`](../wiki/API#molangtriplearray) \| \{ `[key: `${number}`]`: [`MolangTripleArray`](../wiki/API#molangtriplearray);  }
+• `Optional` **rotation**: [`MolangTripleArray`](../wiki/API#molangtriplearray) \| \{ `[key: `${number}`]`: [`MolangTripleArray`](../wiki/API#molangtriplearray) \| \{ `lerp_mode?`: `string` ; `post?`: [`MolangTripleArray`](../wiki/API#molangtriplearray) ; `pre?`: [`MolangTripleArray`](../wiki/API#molangtriplearray)  };  }
 
 #### Defined in
 
-[ts/app/types/client/animation.ts:39](https://github.com/DauntlessStudio/Bedrock-Developments/blob/3ee94e7/ts/app/types/client/animation.ts#L39)
+[ts/app/types/client/animation.ts:39](https://github.com/DauntlessStudio/Bedrock-Developments/blob/0be5253/ts/app/types/client/animation.ts#L39)
 
 ___
 
 ### scale
 
-• `Optional` **scale**: [`MolangTripleArray`](../wiki/API#molangtriplearray) \| \{ `[key: `${number}`]`: [`MolangTripleArray`](../wiki/API#molangtriplearray);  }
+• `Optional` **scale**: [`MolangTripleArray`](../wiki/API#molangtriplearray) \| \{ `[key: `${number}`]`: [`MolangTripleArray`](../wiki/API#molangtriplearray) \| \{ `lerp_mode?`: `string` ; `post?`: [`MolangTripleArray`](../wiki/API#molangtriplearray) ; `pre?`: [`MolangTripleArray`](../wiki/API#molangtriplearray)  };  }
 
 #### Defined in
 
-[ts/app/types/client/animation.ts:45](https://github.com/DauntlessStudio/Bedrock-Developments/blob/3ee94e7/ts/app/types/client/animation.ts#L45)
+[ts/app/types/client/animation.ts:45](https://github.com/DauntlessStudio/Bedrock-Developments/blob/0be5253/ts/app/types/client/animation.ts#L45)
