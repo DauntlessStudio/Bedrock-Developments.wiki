@@ -71,7 +71,7 @@ The parent class for all Minecraft data types, i.e. MinecraftServerClient.
 
 #### Defined in
 
-[ts/app/types/server/item.ts:100](https://github.com/DauntlessStudio/Bedrock-Developments/blob/f2a496b/ts/app/types/server/item.ts#L100)
+[ts/app/types/server/item.ts:100](https://github.com/DauntlessStudio/Bedrock-Developments/blob/d4813b9/ts/app/types/server/item.ts#L100)
 
 ## Properties
 
@@ -85,7 +85,7 @@ The parent class for all Minecraft data types, i.e. MinecraftServerClient.
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:23](https://github.com/DauntlessStudio/Bedrock-Developments/blob/f2a496b/ts/app/types/minecraft.ts#L23)
+[ts/app/types/minecraft.ts:23](https://github.com/DauntlessStudio/Bedrock-Developments/blob/d4813b9/ts/app/types/minecraft.ts#L23)
 
 ___
 
@@ -99,7 +99,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/item.ts:93](https://github.com/DauntlessStudio/Bedrock-Developments/blob/f2a496b/ts/app/types/server/item.ts#L93)
+[ts/app/types/server/item.ts:93](https://github.com/DauntlessStudio/Bedrock-Developments/blob/d4813b9/ts/app/types/server/item.ts#L93)
 
 ___
 
@@ -113,7 +113,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/item.ts:94](https://github.com/DauntlessStudio/Bedrock-Developments/blob/f2a496b/ts/app/types/server/item.ts#L94)
+[ts/app/types/server/item.ts:94](https://github.com/DauntlessStudio/Bedrock-Developments/blob/d4813b9/ts/app/types/server/item.ts#L94)
 
 ## Accessors
 
@@ -135,7 +135,7 @@ MinecraftDataType.DirectoryPath
 
 #### Defined in
 
-[ts/app/types/server/item.ts:96](https://github.com/DauntlessStudio/Bedrock-Developments/blob/f2a496b/ts/app/types/server/item.ts#L96)
+[ts/app/types/server/item.ts:96](https://github.com/DauntlessStudio/Bedrock-Developments/blob/d4813b9/ts/app/types/server/item.ts#L96)
 
 ## Methods
 
@@ -160,7 +160,7 @@ MinecraftDataType.DirectoryPath
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:72](https://github.com/DauntlessStudio/Bedrock-Developments/blob/f2a496b/ts/app/types/minecraft.ts#L72)
+[ts/app/types/minecraft.ts:72](https://github.com/DauntlessStudio/Bedrock-Developments/blob/d4813b9/ts/app/types/minecraft.ts#L72)
 
 ___
 
@@ -184,7 +184,7 @@ Serializes this object to a string.
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:63](https://github.com/DauntlessStudio/Bedrock-Developments/blob/f2a496b/ts/app/types/minecraft.ts#L63)
+[ts/app/types/minecraft.ts:63](https://github.com/DauntlessStudio/Bedrock-Developments/blob/d4813b9/ts/app/types/minecraft.ts#L63)
 
 ___
 
@@ -205,7 +205,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/item.ts:164](https://github.com/DauntlessStudio/Bedrock-Developments/blob/f2a496b/ts/app/types/server/item.ts#L164)
+[ts/app/types/server/item.ts:164](https://github.com/DauntlessStudio/Bedrock-Developments/blob/d4813b9/ts/app/types/server/item.ts#L164)
 
 ___
 
@@ -225,7 +225,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/item.ts:118](https://github.com/DauntlessStudio/Bedrock-Developments/blob/f2a496b/ts/app/types/server/item.ts#L118)
+[ts/app/types/server/item.ts:118](https://github.com/DauntlessStudio/Bedrock-Developments/blob/d4813b9/ts/app/types/server/item.ts#L118)
 
 ___
 
@@ -239,7 +239,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/item.ts:156](https://github.com/DauntlessStudio/Bedrock-Developments/blob/f2a496b/ts/app/types/server/item.ts#L156)
+[ts/app/types/server/item.ts:156](https://github.com/DauntlessStudio/Bedrock-Developments/blob/d4813b9/ts/app/types/server/item.ts#L156)
 
 ___
 
@@ -259,7 +259,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/item.ts:178](https://github.com/DauntlessStudio/Bedrock-Developments/blob/f2a496b/ts/app/types/server/item.ts#L178)
+[ts/app/types/server/item.ts:178](https://github.com/DauntlessStudio/Bedrock-Developments/blob/d4813b9/ts/app/types/server/item.ts#L178)
 
 ___
 
@@ -280,7 +280,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/item.ts:171](https://github.com/DauntlessStudio/Bedrock-Developments/blob/f2a496b/ts/app/types/server/item.ts#L171)
+[ts/app/types/server/item.ts:171](https://github.com/DauntlessStudio/Bedrock-Developments/blob/d4813b9/ts/app/types/server/item.ts#L171)
 
 ___
 
@@ -300,7 +300,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/item.ts:128](https://github.com/DauntlessStudio/Bedrock-Developments/blob/f2a496b/ts/app/types/server/item.ts#L128)
+[ts/app/types/server/item.ts:128](https://github.com/DauntlessStudio/Bedrock-Developments/blob/d4813b9/ts/app/types/server/item.ts#L128)
 
 ___
 
@@ -321,7 +321,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/item.ts:134](https://github.com/DauntlessStudio/Bedrock-Developments/blob/f2a496b/ts/app/types/server/item.ts#L134)
+[ts/app/types/server/item.ts:134](https://github.com/DauntlessStudio/Bedrock-Developments/blob/d4813b9/ts/app/types/server/item.ts#L134)
 
 ___
 
@@ -351,7 +351,7 @@ Creates a [File](../wiki/API#file) object from this MinecraftDataType.
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:98](https://github.com/DauntlessStudio/Bedrock-Developments/blob/f2a496b/ts/app/types/minecraft.ts#L98)
+[ts/app/types/minecraft.ts:98](https://github.com/DauntlessStudio/Bedrock-Developments/blob/d4813b9/ts/app/types/minecraft.ts#L98)
 
 ___
 
@@ -381,7 +381,7 @@ Creates a filepath for this object type from a [NameData](../wiki/NameData).
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:46](https://github.com/DauntlessStudio/Bedrock-Developments/blob/f2a496b/ts/app/types/minecraft.ts#L46)
+[ts/app/types/minecraft.ts:46](https://github.com/DauntlessStudio/Bedrock-Developments/blob/d4813b9/ts/app/types/minecraft.ts#L46)
 
 ___
 
@@ -411,7 +411,7 @@ Creates a new instance of the data type using reasonable defaults from a [NameDa
 
 #### Defined in
 
-[ts/app/types/server/item.ts:106](https://github.com/DauntlessStudio/Bedrock-Developments/blob/f2a496b/ts/app/types/server/item.ts#L106)
+[ts/app/types/server/item.ts:106](https://github.com/DauntlessStudio/Bedrock-Developments/blob/d4813b9/ts/app/types/server/item.ts#L106)
 
 ___
 
@@ -449,7 +449,7 @@ Creates an instace of a MinecraftDataType child from a source string, used in [f
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:83](https://github.com/DauntlessStudio/Bedrock-Developments/blob/f2a496b/ts/app/types/minecraft.ts#L83)
+[ts/app/types/minecraft.ts:83](https://github.com/DauntlessStudio/Bedrock-Developments/blob/d4813b9/ts/app/types/minecraft.ts#L83)
 
 ___
 
@@ -486,7 +486,7 @@ Crates an instance of a MinecraftDataTypeChild from a [File](../wiki/API#file).
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:108](https://github.com/DauntlessStudio/Bedrock-Developments/blob/f2a496b/ts/app/types/minecraft.ts#L108)
+[ts/app/types/minecraft.ts:108](https://github.com/DauntlessStudio/Bedrock-Developments/blob/d4813b9/ts/app/types/minecraft.ts#L108)
 
 ___
 
@@ -523,4 +523,4 @@ Creates a MinecraftDataType object from a filepath, or a template if that filepa
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:118](https://github.com/DauntlessStudio/Bedrock-Developments/blob/f2a496b/ts/app/types/minecraft.ts#L118)
+[ts/app/types/minecraft.ts:118](https://github.com/DauntlessStudio/Bedrock-Developments/blob/d4813b9/ts/app/types/minecraft.ts#L118)

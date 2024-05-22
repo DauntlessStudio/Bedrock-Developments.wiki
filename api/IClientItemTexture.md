@@ -20,7 +20,7 @@
 
 #### Defined in
 
-[ts/app/types/client/item_texture.ts:6](https://github.com/DauntlessStudio/Bedrock-Developments/blob/f2a496b/ts/app/types/client/item_texture.ts#L6)
+[ts/app/types/client/item_texture.ts:6](https://github.com/DauntlessStudio/Bedrock-Developments/blob/d4813b9/ts/app/types/client/item_texture.ts#L6)
 
 ___
 
@@ -34,7 +34,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/item_texture.ts:8](https://github.com/DauntlessStudio/Bedrock-Developments/blob/f2a496b/ts/app/types/client/item_texture.ts#L8)
+[ts/app/types/client/item_texture.ts:8](https://github.com/DauntlessStudio/Bedrock-Developments/blob/d4813b9/ts/app/types/client/item_texture.ts#L8)
 
 ___
 
@@ -44,4 +44,4 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/item_texture.ts:7](https://github.com/DauntlessStudio/Bedrock-Developments/blob/f2a496b/ts/app/types/client/item_texture.ts#L7)
+[ts/app/types/client/item_texture.ts:7](https://github.com/DauntlessStudio/Bedrock-Developments/blob/d4813b9/ts/app/types/client/item_texture.ts#L7)

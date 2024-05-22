@@ -18,7 +18,7 @@
 
 #### Defined in
 
-[ts/app/types/server/entity.ts:178](https://github.com/DauntlessStudio/Bedrock-Developments/blob/f2a496b/ts/app/types/server/entity.ts#L178)
+[ts/app/types/server/entity.ts:178](https://github.com/DauntlessStudio/Bedrock-Developments/blob/d4813b9/ts/app/types/server/entity.ts#L178)
 
 ___
 
@@ -28,7 +28,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/entity.ts:177](https://github.com/DauntlessStudio/Bedrock-Developments/blob/f2a496b/ts/app/types/server/entity.ts#L177)
+[ts/app/types/server/entity.ts:177](https://github.com/DauntlessStudio/Bedrock-Developments/blob/d4813b9/ts/app/types/server/entity.ts#L177)
 
 ___
 
@@ -38,7 +38,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/entity.ts:176](https://github.com/DauntlessStudio/Bedrock-Developments/blob/f2a496b/ts/app/types/server/entity.ts#L176)
+[ts/app/types/server/entity.ts:176](https://github.com/DauntlessStudio/Bedrock-Developments/blob/d4813b9/ts/app/types/server/entity.ts#L176)
 
 ___
 
@@ -48,7 +48,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/entity.ts:175](https://github.com/DauntlessStudio/Bedrock-Developments/blob/f2a496b/ts/app/types/server/entity.ts#L175)
+[ts/app/types/server/entity.ts:175](https://github.com/DauntlessStudio/Bedrock-Developments/blob/d4813b9/ts/app/types/server/entity.ts#L175)
 
 ___
 
@@ -58,4 +58,4 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/entity.ts:179](https://github.com/DauntlessStudio/Bedrock-Developments/blob/f2a496b/ts/app/types/server/entity.ts#L179)
+[ts/app/types/server/entity.ts:179](https://github.com/DauntlessStudio/Bedrock-Developments/blob/d4813b9/ts/app/types/server/entity.ts#L179)

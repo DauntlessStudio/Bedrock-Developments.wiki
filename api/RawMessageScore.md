@@ -15,7 +15,7 @@
 
 #### Defined in
 
-[ts/app/types/shared_types.ts:16](https://github.com/DauntlessStudio/Bedrock-Developments/blob/f2a496b/ts/app/types/shared_types.ts#L16)
+[ts/app/types/shared_types.ts:16](https://github.com/DauntlessStudio/Bedrock-Developments/blob/d4813b9/ts/app/types/shared_types.ts#L16)
 
 ___
 
@@ -25,4 +25,4 @@ ___
 
 #### Defined in
 
-[ts/app/types/shared_types.ts:17](https://github.com/DauntlessStudio/Bedrock-Developments/blob/f2a496b/ts/app/types/shared_types.ts#L17)
+[ts/app/types/shared_types.ts:17](https://github.com/DauntlessStudio/Bedrock-Developments/blob/d4813b9/ts/app/types/shared_types.ts#L17)
