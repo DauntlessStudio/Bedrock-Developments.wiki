@@ -19,54 +19,54 @@
 
 #### Defined in
 
-[ts/app/types/client/geometry.ts:33](https://github.com/DauntlessStudio/Bedrock-Developments/blob/d4813b9/ts/app/types/client/geometry.ts#L33)
+[ts/app/types/client/geometry.ts:33](https://github.com/DauntlessStudio/Bedrock-Developments/blob/0f35758ef63e2d744ecee621c68b6aae7aa1b22e/ts/app/types/client/geometry.ts#L33)
 
 ___
 
 ### textureheight
 
-• **textureheight**: `number`
+• `Optional` **textureheight**: `number`
 
 #### Defined in
 
-[ts/app/types/client/geometry.ts:29](https://github.com/DauntlessStudio/Bedrock-Developments/blob/d4813b9/ts/app/types/client/geometry.ts#L29)
+[ts/app/types/client/geometry.ts:29](https://github.com/DauntlessStudio/Bedrock-Developments/blob/0f35758ef63e2d744ecee621c68b6aae7aa1b22e/ts/app/types/client/geometry.ts#L29)
 
 ___
 
 ### texturewidth
 
-• **texturewidth**: `number`
+• `Optional` **texturewidth**: `number`
 
 #### Defined in
 
-[ts/app/types/client/geometry.ts:28](https://github.com/DauntlessStudio/Bedrock-Developments/blob/d4813b9/ts/app/types/client/geometry.ts#L28)
+[ts/app/types/client/geometry.ts:28](https://github.com/DauntlessStudio/Bedrock-Developments/blob/0f35758ef63e2d744ecee621c68b6aae7aa1b22e/ts/app/types/client/geometry.ts#L28)
 
 ___
 
 ### visible\_bounds\_height
 
-• **visible\_bounds\_height**: `number`
+• `Optional` **visible\_bounds\_height**: `number`
 
 #### Defined in
 
-[ts/app/types/client/geometry.ts:31](https://github.com/DauntlessStudio/Bedrock-Developments/blob/d4813b9/ts/app/types/client/geometry.ts#L31)
+[ts/app/types/client/geometry.ts:31](https://github.com/DauntlessStudio/Bedrock-Developments/blob/0f35758ef63e2d744ecee621c68b6aae7aa1b22e/ts/app/types/client/geometry.ts#L31)
 
 ___
 
 ### visible\_bounds\_offset
 
-• **visible\_bounds\_offset**: [`MolangTripleArray`](../wiki/API#molangtriplearray)
+• `Optional` **visible\_bounds\_offset**: [`MolangTripleArray`](../wiki/API#molangtriplearray)
 
 #### Defined in
 
-[ts/app/types/client/geometry.ts:32](https://github.com/DauntlessStudio/Bedrock-Developments/blob/d4813b9/ts/app/types/client/geometry.ts#L32)
+[ts/app/types/client/geometry.ts:32](https://github.com/DauntlessStudio/Bedrock-Developments/blob/0f35758ef63e2d744ecee621c68b6aae7aa1b22e/ts/app/types/client/geometry.ts#L32)
 
 ___
 
 ### visible\_bounds\_width
 
-• **visible\_bounds\_width**: `number`
+• `Optional` **visible\_bounds\_width**: `number`
 
 #### Defined in
 
-[ts/app/types/client/geometry.ts:30](https://github.com/DauntlessStudio/Bedrock-Developments/blob/d4813b9/ts/app/types/client/geometry.ts#L30)
+[ts/app/types/client/geometry.ts:30](https://github.com/DauntlessStudio/Bedrock-Developments/blob/0f35758ef63e2d744ecee621c68b6aae7aa1b22e/ts/app/types/client/geometry.ts#L30)
