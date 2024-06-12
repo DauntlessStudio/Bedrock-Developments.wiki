@@ -46,7 +46,7 @@ A global class for getting and setting workspace paths.
 
 #### Defined in
 
-[ts/app/file_manager.ts:20](https://github.com/DauntlessStudio/Bedrock-Developments/blob/0f35758ef63e2d744ecee621c68b6aae7aa1b22e/ts/app/file_manager.ts#L20)
+[ts/app/file_manager.ts:20](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/file_manager.ts#L20)
 
 ___
 
@@ -56,7 +56,7 @@ ___
 
 #### Defined in
 
-[ts/app/file_manager.ts:18](https://github.com/DauntlessStudio/Bedrock-Developments/blob/0f35758ef63e2d744ecee621c68b6aae7aa1b22e/ts/app/file_manager.ts#L18)
+[ts/app/file_manager.ts:18](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/file_manager.ts#L18)
 
 ___
 
@@ -66,7 +66,7 @@ ___
 
 #### Defined in
 
-[ts/app/file_manager.ts:22](https://github.com/DauntlessStudio/Bedrock-Developments/blob/0f35758ef63e2d744ecee621c68b6aae7aa1b22e/ts/app/file_manager.ts#L22)
+[ts/app/file_manager.ts:22](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/file_manager.ts#L22)
 
 ___
 
@@ -76,7 +76,7 @@ ___
 
 #### Defined in
 
-[ts/app/file_manager.ts:19](https://github.com/DauntlessStudio/Bedrock-Developments/blob/0f35758ef63e2d744ecee621c68b6aae7aa1b22e/ts/app/file_manager.ts#L19)
+[ts/app/file_manager.ts:19](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/file_manager.ts#L19)
 
 ___
 
@@ -86,7 +86,7 @@ ___
 
 #### Defined in
 
-[ts/app/file_manager.ts:21](https://github.com/DauntlessStudio/Bedrock-Developments/blob/0f35758ef63e2d744ecee621c68b6aae7aa1b22e/ts/app/file_manager.ts#L21)
+[ts/app/file_manager.ts:21](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/file_manager.ts#L21)
 
 ## Accessors
 
@@ -104,7 +104,7 @@ The addon subpath <team>/<project> or an empty string if unspecified.
 
 #### Defined in
 
-[ts/app/file_manager.ts:74](https://github.com/DauntlessStudio/Bedrock-Developments/blob/0f35758ef63e2d744ecee621c68b6aae7aa1b22e/ts/app/file_manager.ts#L74)
+[ts/app/file_manager.ts:74](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/file_manager.ts#L74)
 
 • `set` **ADDON_PATH**(`v`): `void`
 
@@ -120,7 +120,7 @@ The addon subpath <team>/<project> or an empty string if unspecified.
 
 #### Defined in
 
-[ts/app/file_manager.ts:98](https://github.com/DauntlessStudio/Bedrock-Developments/blob/0f35758ef63e2d744ecee621c68b6aae7aa1b22e/ts/app/file_manager.ts#L98)
+[ts/app/file_manager.ts:98](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/file_manager.ts#L98)
 
 ___
 
@@ -138,7 +138,7 @@ The behavior pack in the workspace.
 
 #### Defined in
 
-[ts/app/file_manager.ts:52](https://github.com/DauntlessStudio/Bedrock-Developments/blob/0f35758ef63e2d744ecee621c68b6aae7aa1b22e/ts/app/file_manager.ts#L52)
+[ts/app/file_manager.ts:52](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/file_manager.ts#L52)
 
 • `set` **BEHAVIOR_PATH**(`v`): `void`
 
@@ -154,7 +154,7 @@ The behavior pack in the workspace.
 
 #### Defined in
 
-[ts/app/file_manager.ts:78](https://github.com/DauntlessStudio/Bedrock-Developments/blob/0f35758ef63e2d744ecee621c68b6aae7aa1b22e/ts/app/file_manager.ts#L78)
+[ts/app/file_manager.ts:78](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/file_manager.ts#L78)
 
 ___
 
@@ -168,7 +168,7 @@ ___
 
 #### Defined in
 
-[ts/app/file_manager.ts:24](https://github.com/DauntlessStudio/Bedrock-Developments/blob/0f35758ef63e2d744ecee621c68b6aae7aa1b22e/ts/app/file_manager.ts#L24)
+[ts/app/file_manager.ts:24](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/file_manager.ts#L24)
 
 ___
 
@@ -186,7 +186,7 @@ The resource pack in the workspace.
 
 #### Defined in
 
-[ts/app/file_manager.ts:63](https://github.com/DauntlessStudio/Bedrock-Developments/blob/0f35758ef63e2d744ecee621c68b6aae7aa1b22e/ts/app/file_manager.ts#L63)
+[ts/app/file_manager.ts:63](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/file_manager.ts#L63)
 
 • `set` **RESOURCE_PATH**(`v`): `void`
 
@@ -202,7 +202,7 @@ The resource pack in the workspace.
 
 #### Defined in
 
-[ts/app/file_manager.ts:88](https://github.com/DauntlessStudio/Bedrock-Developments/blob/0f35758ef63e2d744ecee621c68b6aae7aa1b22e/ts/app/file_manager.ts#L88)
+[ts/app/file_manager.ts:88](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/file_manager.ts#L88)
 
 ___
 
@@ -220,7 +220,7 @@ The path to the module's /src
 
 #### Defined in
 
-[ts/app/file_manager.ts:31](https://github.com/DauntlessStudio/Bedrock-Developments/blob/0f35758ef63e2d744ecee621c68b6aae7aa1b22e/ts/app/file_manager.ts#L31)
+[ts/app/file_manager.ts:31](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/file_manager.ts#L31)
 
 ___
 
@@ -238,7 +238,7 @@ The path to the vanilla behavior pack samples packaged with the module.
 
 #### Defined in
 
-[ts/app/file_manager.ts:38](https://github.com/DauntlessStudio/Bedrock-Developments/blob/0f35758ef63e2d744ecee621c68b6aae7aa1b22e/ts/app/file_manager.ts#L38)
+[ts/app/file_manager.ts:38](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/file_manager.ts#L38)
 
 ___
 
@@ -256,4 +256,4 @@ The path to the vanilla resource pack samples packaged with the module.
 
 #### Defined in
 
-[ts/app/file_manager.ts:45](https://github.com/DauntlessStudio/Bedrock-Developments/blob/0f35758ef63e2d744ecee621c68b6aae7aa1b22e/ts/app/file_manager.ts#L45)
+[ts/app/file_manager.ts:45](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/file_manager.ts#L45)

@@ -41,7 +41,7 @@ Gets a list of files from a glob pattern. Note that any valid pattern will work 
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:143](https://github.com/DauntlessStudio/Bedrock-Developments/blob/0f35758ef63e2d744ecee621c68b6aae7aa1b22e/ts/app/types/minecraft.ts#L143)
+[ts/app/types/minecraft.ts:143](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/minecraft.ts#L143)
 
 ## Properties
 
@@ -55,7 +55,7 @@ The lang files handled by this class instance, as an array of [File](../wiki/API
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:137](https://github.com/DauntlessStudio/Bedrock-Developments/blob/0f35758ef63e2d744ecee621c68b6aae7aa1b22e/ts/app/types/minecraft.ts#L137)
+[ts/app/types/minecraft.ts:137](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/minecraft.ts#L137)
 
 ## Methods
 
@@ -80,7 +80,7 @@ Adds an entry to all the `.lang` file in this object's [files](../wiki/LangFile#
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:169](https://github.com/DauntlessStudio/Bedrock-Developments/blob/0f35758ef63e2d744ecee621c68b6aae7aa1b22e/ts/app/types/minecraft.ts#L169)
+[ts/app/types/minecraft.ts:169](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/minecraft.ts#L169)
 
 ___
 
@@ -107,4 +107,4 @@ Adds a lang file entry to every `.lang` file in `RP/texts`.
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:158](https://github.com/DauntlessStudio/Bedrock-Developments/blob/0f35758ef63e2d744ecee621c68b6aae7aa1b22e/ts/app/types/minecraft.ts#L158)
+[ts/app/types/minecraft.ts:158](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/minecraft.ts#L158)
