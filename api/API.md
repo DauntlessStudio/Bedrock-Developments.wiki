@@ -4,6 +4,7 @@
 
 ### Classes
 
+- [BehaviorManifest](../wiki/BehaviorManifest)
 - [ClientAnimation](../wiki/ClientAnimation)
 - [ClientAnimationController](../wiki/ClientAnimationController)
 - [ClientAttachable](../wiki/ClientAttachable)
@@ -24,9 +25,11 @@
 - [Directories](../wiki/Directories)
 - [LangFile](../wiki/LangFile)
 - [MCFunction](../wiki/MCFunction)
+- [Manifest](../wiki/Manifest)
 - [MinecraftDataType](../wiki/MinecraftDataType)
 - [MinecraftWorld](../wiki/MinecraftWorld)
 - [NameData](../wiki/NameData)
+- [ResourceManifest](../wiki/ResourceManifest)
 - [ServerAnimation](../wiki/ServerAnimation)
 - [ServerAnimationController](../wiki/ServerAnimationController)
 - [ServerBlock](../wiki/ServerBlock)
@@ -34,9 +37,15 @@
 - [ServerEntity](../wiki/ServerEntity)
 - [ServerItem](../wiki/ServerItem)
 - [ServerLootTable](../wiki/ServerLootTable)
+- [SkinsManifest](../wiki/SkinsManifest)
+- [WorldManifest](../wiki/WorldManifest)
 
 ### Interfaces
 
+- [EntityAnimationOptions](../wiki/EntityAnimationOptions)
+- [EntityComponentOptions](../wiki/EntityComponentOptions)
+- [EntityGroupOptions](../wiki/EntityGroupOptions)
+- [EntityPropertyOptions](../wiki/EntityPropertyOptions)
 - [IBehaviorPack](../wiki/IBehaviorPack)
 - [IClientAC](../wiki/IClientAC)
 - [IClientACParticleEffects](../wiki/IClientACParticleEffects)
@@ -71,6 +80,11 @@
 - [IClientSoundDefinitions](../wiki/IClientSoundDefinitions)
 - [IClientTerrainTexture](../wiki/IClientTerrainTexture)
 - [IConfigData](../wiki/IConfigData)
+- [IManifest](../wiki/IManifest)
+- [IManifestDependencyPack](../wiki/IManifestDependencyPack)
+- [IManifestDependencyScript](../wiki/IManifestDependencyScript)
+- [IManifestHeader](../wiki/IManifestHeader)
+- [IManifestModule](../wiki/IManifestModule)
 - [INewWorldOptions](../wiki/INewWorldOptions)
 - [IResourcePack](../wiki/IResourcePack)
 - [IServerAC](../wiki/IServerAC)
@@ -107,8 +121,19 @@
 - [IServerLootTableEntry](../wiki/IServerLootTableEntry)
 - [IServerLootTableFunction](../wiki/IServerLootTableFunction)
 - [IServerLootTablePool](../wiki/IServerLootTablePool)
+- [NewAnimationControllerOptions](../wiki/NewAnimationControllerOptions)
+- [NewAnimationOptions](../wiki/NewAnimationOptions)
+- [NewBlockOptions](../wiki/NewBlockOptions)
+- [NewEntityOptions](../wiki/NewEntityOptions)
+- [NewFunctionOptions](../wiki/NewFunctionOptions)
+- [NewItemOptions](../wiki/NewItemOptions)
+- [NewProjectOptions](../wiki/NewProjectOptions)
+- [NewSoundOptions](../wiki/NewSoundOptions)
 - [RawMessage](../wiki/RawMessage)
 - [RawMessageScore](../wiki/RawMessageScore)
+- [WorldExportOptions](../wiki/WorldExportOptions)
+- [WorldNewOptions](../wiki/WorldNewOptions)
+- [WorldPacksOptions](../wiki/WorldPacksOptions)
 
 ### Type Aliases
 
@@ -136,11 +161,6 @@
 
 - [MOJANG](../wiki/API#mojang)
 - [currentFormatVersion](../wiki/API#currentformatversion)
-- [program\_entity](../wiki/API#program_entity)
-- [program\_format](../wiki/API#program_format)
-- [program\_new](../wiki/API#program_new)
-- [program\_project](../wiki/API#program_project)
-- [program\_world](../wiki/API#program_world)
 
 ### Functions
 
@@ -169,7 +189,7 @@
 
 #### Defined in
 
-[ts/app/types/client/animation_controller.ts:6](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/client/animation_controller.ts#L6)
+[ts/app/types/client/animation_controller.ts:6](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/client/animation_controller.ts#L6)
 
 ___
 
@@ -179,7 +199,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/animation.ts:7](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/client/animation.ts#L7)
+[ts/app/types/client/animation.ts:7](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/client/animation.ts#L7)
 
 ___
 
@@ -189,7 +209,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/entity.ts:14](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/client/entity.ts#L14)
+[ts/app/types/client/entity.ts:14](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/client/entity.ts#L14)
 
 ___
 
@@ -199,7 +219,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/entity.ts:13](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/client/entity.ts#L13)
+[ts/app/types/client/entity.ts:13](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/client/entity.ts#L13)
 
 ___
 
@@ -209,7 +229,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/sound_definitions.ts:6](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/client/sound_definitions.ts#L6)
+[ts/app/types/client/sound_definitions.ts:6](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/client/sound_definitions.ts#L6)
 
 ___
 
@@ -219,7 +239,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/entity.ts:9](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/server/entity.ts#L9)
+[ts/app/types/server/entity.ts:9](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/server/entity.ts#L9)
 
 ___
 
@@ -229,7 +249,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/shared_types.ts:7](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/shared_types.ts#L7)
+[ts/app/types/shared_types.ts:7](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/shared_types.ts#L7)
 
 ___
 
@@ -251,7 +271,7 @@ File Representation, contains the file path, file contents, and how to handle ex
 
 #### Defined in
 
-[ts/app/file_manager.ts:12](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/file_manager.ts#L12)
+[ts/app/file_manager.ts:12](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/file_manager.ts#L12)
 
 ___
 
@@ -261,7 +281,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/shared_types.ts:1](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/shared_types.ts#L1)
+[ts/app/types/shared_types.ts:1](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/shared_types.ts#L1)
 
 ___
 
@@ -271,7 +291,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/geometry.ts:6](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/client/geometry.ts#L6)
+[ts/app/types/client/geometry.ts:6](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/client/geometry.ts#L6)
 
 ___
 
@@ -281,7 +301,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/shared_types.ts:2](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/shared_types.ts#L2)
+[ts/app/types/shared_types.ts:2](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/shared_types.ts#L2)
 
 ___
 
@@ -291,7 +311,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/shared_types.ts:4](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/shared_types.ts#L4)
+[ts/app/types/shared_types.ts:4](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/shared_types.ts#L4)
 
 ___
 
@@ -301,7 +321,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/shared_types.ts:3](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/shared_types.ts#L3)
+[ts/app/types/shared_types.ts:3](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/shared_types.ts#L3)
 
 ___
 
@@ -311,7 +331,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/shared_types.ts:5](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/shared_types.ts#L5)
+[ts/app/types/shared_types.ts:5](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/shared_types.ts#L5)
 
 ___
 
@@ -321,7 +341,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/entity.ts:10](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/server/entity.ts#L10)
+[ts/app/types/server/entity.ts:10](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/server/entity.ts#L10)
 
 ___
 
@@ -331,7 +351,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/animation_controller.ts:6](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/server/animation_controller.ts#L6)
+[ts/app/types/server/animation_controller.ts:6](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/server/animation_controller.ts#L6)
 
 ___
 
@@ -341,7 +361,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/animation.ts:6](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/server/animation.ts#L6)
+[ts/app/types/server/animation.ts:6](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/server/animation.ts#L6)
 
 ___
 
@@ -351,7 +371,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/entity.ts:11](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/server/entity.ts#L11)
+[ts/app/types/server/entity.ts:11](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/server/entity.ts#L11)
 
 ___
 
@@ -361,7 +381,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/shared_types.ts:6](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/shared_types.ts#L6)
+[ts/app/types/shared_types.ts:6](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/shared_types.ts#L6)
 
 ## Variables
 
@@ -371,7 +391,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/world.ts:11](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/world.ts#L11)
+[ts/app/types/world.ts:11](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/world.ts#L11)
 
 ___
 
@@ -385,57 +405,7 @@ The format version shared by all Minecraft Types.
 
 #### Defined in
 
-[ts/app/utils.ts:13](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/utils.ts#L13)
-
-___
-
-### program\_entity
-
-• `Const` **program\_entity**: `Command`
-
-#### Defined in
-
-[ts/app/commands/entity/entity.ts:3](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/commands/entity/entity.ts#L3)
-
-___
-
-### program\_format
-
-• `Const` **program\_format**: `Command`
-
-#### Defined in
-
-[ts/app/commands/format/format.ts:3](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/commands/format/format.ts#L3)
-
-___
-
-### program\_new
-
-• `Const` **program\_new**: `Command`
-
-#### Defined in
-
-[ts/app/commands/new/new.ts:3](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/commands/new/new.ts#L3)
-
-___
-
-### program\_project
-
-• `Const` **program\_project**: `Command`
-
-#### Defined in
-
-[ts/app/commands/project/project.ts:3](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/commands/project/project.ts#L3)
-
-___
-
-### program\_world
-
-• `Const` **program\_world**: `Command`
-
-#### Defined in
-
-[ts/app/commands/world/world.ts:3](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/commands/world/world.ts#L3)
+[ts/app/utils.ts:13](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/utils.ts#L13)
 
 ## Functions
 
@@ -461,7 +431,7 @@ Archives a directory, compressing to a .zip or .mcworld for example.
 
 #### Defined in
 
-[ts/app/file_manager.ts:213](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/file_manager.ts#L213)
+[ts/app/file_manager.ts:213](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/file_manager.ts#L213)
 
 ___
 
@@ -483,7 +453,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/world.ts:14](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/world.ts#L14)
+[ts/app/types/world.ts:14](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/world.ts#L14)
 
 ___
 
@@ -507,7 +477,7 @@ A globally accessible instance of the Chalk class that provides colored text in 
 
 #### Defined in
 
-[ts/app/utils.ts:8](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/utils.ts#L8)
+[ts/app/utils.ts:8](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/utils.ts#L8)
 
 ___
 
@@ -532,7 +502,7 @@ Copies a source directory from this module to a destination.
 
 #### Defined in
 
-[ts/app/file_manager.ts:194](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/file_manager.ts#L194)
+[ts/app/file_manager.ts:194](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/file_manager.ts#L194)
 
 ___
 
@@ -558,7 +528,7 @@ Copies a source file from this module to a destination.
 
 #### Defined in
 
-[ts/app/file_manager.ts:164](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/file_manager.ts#L164)
+[ts/app/file_manager.ts:164](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/file_manager.ts#L164)
 
 ___
 
@@ -576,7 +546,7 @@ Gets the config data from the working directory.
 
 #### Defined in
 
-[ts/app/utils.ts:156](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/utils.ts#L156)
+[ts/app/utils.ts:156](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/utils.ts#L156)
 
 ___
 
@@ -608,7 +578,7 @@ let files = getFiles(Directories.RESOURCE_PATH + 'texts/*.lang');
 
 #### Defined in
 
-[ts/app/file_manager.ts:112](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/file_manager.ts#L112)
+[ts/app/file_manager.ts:112](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/file_manager.ts#L112)
 
 ___
 
@@ -628,7 +598,7 @@ Creates a temporary file, opening it in Notepad. The contents of the file will b
 
 #### Defined in
 
-[ts/app/file_manager.ts:231](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/file_manager.ts#L231)
+[ts/app/file_manager.ts:231](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/file_manager.ts#L231)
 
 ___
 
@@ -642,7 +612,7 @@ ___
 
 #### Defined in
 
-[ts/app/utils.ts:163](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/utils.ts#L163)
+[ts/app/utils.ts:163](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/utils.ts#L163)
 
 ___
 
@@ -668,7 +638,7 @@ Determines if a value is an object or a primitive.
 
 #### Defined in
 
-[ts/app/utils.ts:113](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/utils.ts#L113)
+[ts/app/utils.ts:113](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/utils.ts#L113)
 
 ___
 
@@ -702,7 +672,7 @@ mergeDeep({subProperty: {targetKey: 1}}, {subProperty: {sourceKey: 2}});
 
 #### Defined in
 
-[ts/app/utils.ts:128](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/utils.ts#L128)
+[ts/app/utils.ts:128](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/utils.ts#L128)
 
 ___
 
@@ -723,21 +693,21 @@ ___
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:6](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/minecraft.ts#L6)
+[ts/app/types/minecraft.ts:6](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/minecraft.ts#L6)
 
 ___
 
 ### runProgram
 
-▸ **runProgram**(): `void`
+▸ **runProgram**(): `Promise`\<`void`\>
 
 #### Returns
 
-`void`
+`Promise`\<`void`\>
 
 #### Defined in
 
-[ts/app/commands/index.ts:8](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/commands/index.ts#L8)
+[ts/app/commands/index.ts:9](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/commands/index.ts#L9)
 
 ___
 
@@ -761,7 +731,7 @@ Sets the global addon data from the addon namespace.
 
 #### Defined in
 
-[ts/app/utils.ts:193](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/utils.ts#L193)
+[ts/app/utils.ts:193](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/utils.ts#L193)
 
 ___
 
@@ -785,7 +755,7 @@ Sets the bedrock.config.json file contents.
 
 #### Defined in
 
-[ts/app/utils.ts:175](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/utils.ts#L175)
+[ts/app/utils.ts:175](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/utils.ts#L175)
 
 ___
 
@@ -817,4 +787,4 @@ setFiles(files);
 
 #### Defined in
 
-[ts/app/file_manager.ts:130](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/file_manager.ts#L130)
+[ts/app/file_manager.ts:130](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/file_manager.ts#L130)

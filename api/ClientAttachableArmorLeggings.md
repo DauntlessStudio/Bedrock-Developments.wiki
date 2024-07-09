@@ -65,7 +65,7 @@ ClientAttachableArmor.constructor
 
 #### Defined in
 
-[ts/app/types/client/attachable.ts:30](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/client/attachable.ts#L30)
+[ts/app/types/client/attachable.ts:30](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/client/attachable.ts#L30)
 
 ## Properties
 
@@ -79,7 +79,7 @@ ClientAttachableArmor.filePath
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:23](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/minecraft.ts#L23)
+[ts/app/types/minecraft.ts:23](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/minecraft.ts#L23)
 
 ___
 
@@ -93,7 +93,7 @@ ClientAttachableArmor.format\_version
 
 #### Defined in
 
-[ts/app/types/client/attachable.ts:21](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/client/attachable.ts#L21)
+[ts/app/types/client/attachable.ts:21](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/client/attachable.ts#L21)
 
 ___
 
@@ -113,7 +113,7 @@ ClientAttachableArmor.minecraft:attachable
 
 #### Defined in
 
-[ts/app/types/client/attachable.ts:22](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/client/attachable.ts#L22)
+[ts/app/types/client/attachable.ts:22](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/client/attachable.ts#L22)
 
 ___
 
@@ -127,7 +127,7 @@ ClientAttachableArmor.armorType
 
 #### Defined in
 
-[ts/app/types/client/attachable.ts:190](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/client/attachable.ts#L190)
+[ts/app/types/client/attachable.ts:190](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/client/attachable.ts#L190)
 
 ## Accessors
 
@@ -145,7 +145,7 @@ ClientAttachableArmor.DirectoryPath
 
 #### Defined in
 
-[ts/app/types/client/attachable.ts:133](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/client/attachable.ts#L133)
+[ts/app/types/client/attachable.ts:133](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/client/attachable.ts#L133)
 
 ## Methods
 
@@ -169,7 +169,7 @@ ClientAttachableArmor.addAnimateScript
 
 #### Defined in
 
-[ts/app/types/client/attachable.ts:119](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/client/attachable.ts#L119)
+[ts/app/types/client/attachable.ts:119](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/client/attachable.ts#L119)
 
 ___
 
@@ -193,7 +193,7 @@ ClientAttachableArmor.addAnimation
 
 #### Defined in
 
-[ts/app/types/client/attachable.ts:112](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/client/attachable.ts#L112)
+[ts/app/types/client/attachable.ts:112](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/client/attachable.ts#L112)
 
 ___
 
@@ -217,7 +217,7 @@ ClientAttachableArmor.addGeometry
 
 #### Defined in
 
-[ts/app/types/client/attachable.ts:95](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/client/attachable.ts#L95)
+[ts/app/types/client/attachable.ts:95](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/client/attachable.ts#L95)
 
 ___
 
@@ -241,7 +241,7 @@ ClientAttachableArmor.addInitializeVariable
 
 #### Defined in
 
-[ts/app/types/client/attachable.ts:66](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/client/attachable.ts#L66)
+[ts/app/types/client/attachable.ts:66](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/client/attachable.ts#L66)
 
 ___
 
@@ -265,7 +265,7 @@ ClientAttachableArmor.addMaterials
 
 #### Defined in
 
-[ts/app/types/client/attachable.ts:88](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/client/attachable.ts#L88)
+[ts/app/types/client/attachable.ts:88](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/client/attachable.ts#L88)
 
 ___
 
@@ -290,7 +290,7 @@ ClientAttachableArmor.addOwnerFilter
 
 #### Defined in
 
-[ts/app/types/client/attachable.ts:172](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/client/attachable.ts#L172)
+[ts/app/types/client/attachable.ts:172](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/client/attachable.ts#L172)
 
 ___
 
@@ -314,7 +314,7 @@ ClientAttachableArmor.addPreAnimationVariable
 
 #### Defined in
 
-[ts/app/types/client/attachable.ts:77](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/client/attachable.ts#L77)
+[ts/app/types/client/attachable.ts:77](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/client/attachable.ts#L77)
 
 ___
 
@@ -338,7 +338,7 @@ ClientAttachableArmor.addRenderController
 
 #### Defined in
 
-[ts/app/types/client/attachable.ts:102](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/client/attachable.ts#L102)
+[ts/app/types/client/attachable.ts:102](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/client/attachable.ts#L102)
 
 ___
 
@@ -363,7 +363,7 @@ ClientAttachableArmor.replacer
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:72](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/minecraft.ts#L72)
+[ts/app/types/minecraft.ts:72](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/minecraft.ts#L72)
 
 ___
 
@@ -387,7 +387,7 @@ ClientAttachableArmor.serialize
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:63](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/minecraft.ts#L63)
+[ts/app/types/minecraft.ts:63](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/minecraft.ts#L63)
 
 ___
 
@@ -417,7 +417,7 @@ ClientAttachableArmor.toFile
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:98](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/minecraft.ts#L98)
+[ts/app/types/minecraft.ts:98](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/minecraft.ts#L98)
 
 ___
 
@@ -447,7 +447,7 @@ ClientAttachableArmor.createFilePath
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:46](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/minecraft.ts#L46)
+[ts/app/types/minecraft.ts:46](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/minecraft.ts#L46)
 
 ___
 
@@ -471,7 +471,7 @@ ClientAttachableArmor.createFromTemplate
 
 #### Defined in
 
-[ts/app/types/client/attachable.ts:137](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/client/attachable.ts#L137)
+[ts/app/types/client/attachable.ts:137](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/client/attachable.ts#L137)
 
 ___
 
@@ -509,7 +509,7 @@ ClientAttachableArmor.deserialize
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:83](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/minecraft.ts#L83)
+[ts/app/types/minecraft.ts:83](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/minecraft.ts#L83)
 
 ___
 
@@ -546,7 +546,7 @@ ClientAttachableArmor.fromFile
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:108](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/minecraft.ts#L108)
+[ts/app/types/minecraft.ts:108](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/minecraft.ts#L108)
 
 ___
 
@@ -583,4 +583,4 @@ ClientAttachableArmor.fromPathOrTemplate
 
 #### Defined in
 
-[ts/app/types/minecraft.ts:118](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/minecraft.ts#L118)
+[ts/app/types/minecraft.ts:118](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/minecraft.ts#L118)

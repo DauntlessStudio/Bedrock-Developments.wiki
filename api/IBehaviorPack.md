@@ -27,7 +27,7 @@ IMinecraftPack.directory
 
 #### Defined in
 
-[ts/app/types/world.ts:43](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/world.ts#L43)
+[ts/app/types/world.ts:43](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/world.ts#L43)
 
 ___
 
@@ -41,7 +41,7 @@ IMinecraftPack.name
 
 #### Defined in
 
-[ts/app/types/world.ts:44](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/world.ts#L44)
+[ts/app/types/world.ts:44](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/world.ts#L44)
 
 ___
 
@@ -55,7 +55,7 @@ IMinecraftPack.type
 
 #### Defined in
 
-[ts/app/types/world.ts:49](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/world.ts#L49)
+[ts/app/types/world.ts:49](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/world.ts#L49)
 
 ___
 
@@ -69,4 +69,4 @@ IMinecraftPack.uuid
 
 #### Defined in
 
-[ts/app/types/world.ts:42](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/world.ts#L42)
+[ts/app/types/world.ts:42](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/world.ts#L42)

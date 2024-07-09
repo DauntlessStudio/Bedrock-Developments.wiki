@@ -16,7 +16,7 @@
 
 #### Defined in
 
-[ts/app/types/client/geometry.ts:61](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/client/geometry.ts#L61)
+[ts/app/types/client/geometry.ts:61](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/client/geometry.ts#L61)
 
 ___
 
@@ -26,7 +26,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/geometry.ts:62](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/client/geometry.ts#L62)
+[ts/app/types/client/geometry.ts:62](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/client/geometry.ts#L62)
 
 ___
 
@@ -36,4 +36,4 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/geometry.ts:63](https://github.com/DauntlessStudio/Bedrock-Developments/blob/a3ca0937a7624854a18d39318f2bed6538047d6d/ts/app/types/client/geometry.ts#L63)
+[ts/app/types/client/geometry.ts:63](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/client/geometry.ts#L63)
