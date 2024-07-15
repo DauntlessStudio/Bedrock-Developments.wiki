@@ -16,7 +16,7 @@
 
 #### Defined in
 
-[ts/app/types/server/loot_table.ts:13](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/server/loot_table.ts#L13)
+[ts/app/types/server/loot_table.ts:13](https://github.com/DauntlessStudio/Bedrock-Developments/blob/7e13824d5fd517c23f086f09a9db47e27548f276/ts/app/types/server/loot_table.ts#L13)
 
 ___
 
@@ -26,7 +26,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/loot_table.ts:12](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/server/loot_table.ts#L12)
+[ts/app/types/server/loot_table.ts:12](https://github.com/DauntlessStudio/Bedrock-Developments/blob/7e13824d5fd517c23f086f09a9db47e27548f276/ts/app/types/server/loot_table.ts#L12)
 
 ___
 
@@ -36,4 +36,4 @@ ___
 
 #### Defined in
 
-[ts/app/types/server/loot_table.ts:11](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/types/server/loot_table.ts#L11)
+[ts/app/types/server/loot_table.ts:11](https://github.com/DauntlessStudio/Bedrock-Developments/blob/7e13824d5fd517c23f086f09a9db47e27548f276/ts/app/types/server/loot_table.ts#L11)

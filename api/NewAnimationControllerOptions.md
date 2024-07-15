@@ -18,7 +18,7 @@
 
 #### Defined in
 
-[ts/app/commands/new/animation_controller.ts:10](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/commands/new/animation_controller.ts#L10)
+[ts/app/commands/new/animation_controller.ts:10](https://github.com/DauntlessStudio/Bedrock-Developments/blob/7e13824d5fd517c23f086f09a9db47e27548f276/ts/app/commands/new/animation_controller.ts#L10)
 
 ___
 
@@ -28,7 +28,7 @@ ___
 
 #### Defined in
 
-[ts/app/commands/new/animation_controller.ts:8](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/commands/new/animation_controller.ts#L8)
+[ts/app/commands/new/animation_controller.ts:8](https://github.com/DauntlessStudio/Bedrock-Developments/blob/7e13824d5fd517c23f086f09a9db47e27548f276/ts/app/commands/new/animation_controller.ts#L8)
 
 ___
 
@@ -38,7 +38,7 @@ ___
 
 #### Defined in
 
-[ts/app/commands/new/animation_controller.ts:9](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/commands/new/animation_controller.ts#L9)
+[ts/app/commands/new/animation_controller.ts:9](https://github.com/DauntlessStudio/Bedrock-Developments/blob/7e13824d5fd517c23f086f09a9db47e27548f276/ts/app/commands/new/animation_controller.ts#L9)
 
 ___
 
@@ -48,7 +48,7 @@ ___
 
 #### Defined in
 
-[ts/app/commands/new/animation_controller.ts:11](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/commands/new/animation_controller.ts#L11)
+[ts/app/commands/new/animation_controller.ts:11](https://github.com/DauntlessStudio/Bedrock-Developments/blob/7e13824d5fd517c23f086f09a9db47e27548f276/ts/app/commands/new/animation_controller.ts#L11)
 
 ___
 
@@ -58,4 +58,4 @@ ___
 
 #### Defined in
 
-[ts/app/commands/new/animation_controller.ts:12](https://github.com/DauntlessStudio/Bedrock-Developments/blob/5d279618da99676280f68d96a67c7e469f9b2dd2/ts/app/commands/new/animation_controller.ts#L12)
+[ts/app/commands/new/animation_controller.ts:12](https://github.com/DauntlessStudio/Bedrock-Developments/blob/7e13824d5fd517c23f086f09a9db47e27548f276/ts/app/commands/new/animation_controller.ts#L12)
