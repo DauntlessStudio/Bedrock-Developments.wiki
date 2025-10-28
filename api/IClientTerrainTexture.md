@@ -22,7 +22,7 @@
 
 #### Defined in
 
-[ts/app/types/client/terrain_texture.ts:6](https://github.com/DauntlessStudio/Bedrock-Developments/blob/7e13824d5fd517c23f086f09a9db47e27548f276/ts/app/types/client/terrain_texture.ts#L6)
+[ts/app/types/client/terrain_texture.ts:6](https://github.com/DauntlessStudio/Bedrock-Developments/blob/c505d75462736a143fbf91d5640eccbb27f2008f/ts/app/types/client/terrain_texture.ts#L6)
 
 ___
 
@@ -32,7 +32,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/terrain_texture.ts:7](https://github.com/DauntlessStudio/Bedrock-Developments/blob/7e13824d5fd517c23f086f09a9db47e27548f276/ts/app/types/client/terrain_texture.ts#L7)
+[ts/app/types/client/terrain_texture.ts:7](https://github.com/DauntlessStudio/Bedrock-Developments/blob/c505d75462736a143fbf91d5640eccbb27f2008f/ts/app/types/client/terrain_texture.ts#L7)
 
 ___
 
@@ -42,7 +42,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/terrain_texture.ts:8](https://github.com/DauntlessStudio/Bedrock-Developments/blob/7e13824d5fd517c23f086f09a9db47e27548f276/ts/app/types/client/terrain_texture.ts#L8)
+[ts/app/types/client/terrain_texture.ts:8](https://github.com/DauntlessStudio/Bedrock-Developments/blob/c505d75462736a143fbf91d5640eccbb27f2008f/ts/app/types/client/terrain_texture.ts#L8)
 
 ___
 
@@ -56,7 +56,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/terrain_texture.ts:10](https://github.com/DauntlessStudio/Bedrock-Developments/blob/7e13824d5fd517c23f086f09a9db47e27548f276/ts/app/types/client/terrain_texture.ts#L10)
+[ts/app/types/client/terrain_texture.ts:10](https://github.com/DauntlessStudio/Bedrock-Developments/blob/c505d75462736a143fbf91d5640eccbb27f2008f/ts/app/types/client/terrain_texture.ts#L10)
 
 ___
 
@@ -66,4 +66,4 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/terrain_texture.ts:9](https://github.com/DauntlessStudio/Bedrock-Developments/blob/7e13824d5fd517c23f086f09a9db47e27548f276/ts/app/types/client/terrain_texture.ts#L9)
+[ts/app/types/client/terrain_texture.ts:9](https://github.com/DauntlessStudio/Bedrock-Developments/blob/c505d75462736a143fbf91d5640eccbb27f2008f/ts/app/types/client/terrain_texture.ts#L9)
