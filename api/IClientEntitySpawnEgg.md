@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[ts/app/types/client/entity.ts:50](https://github.com/DauntlessStudio/Bedrock-Developments/blob/c505d75462736a143fbf91d5640eccbb27f2008f/ts/app/types/client/entity.ts#L50)
+[ts/app/types/client/entity.ts:50](https://github.com/DauntlessStudio/Bedrock-Developments/blob/cb45097ff84a44d522c78529972e976f8bea037b/ts/app/types/client/entity.ts#L50)
 
 ___
 
@@ -27,7 +27,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/entity.ts:51](https://github.com/DauntlessStudio/Bedrock-Developments/blob/c505d75462736a143fbf91d5640eccbb27f2008f/ts/app/types/client/entity.ts#L51)
+[ts/app/types/client/entity.ts:51](https://github.com/DauntlessStudio/Bedrock-Developments/blob/cb45097ff84a44d522c78529972e976f8bea037b/ts/app/types/client/entity.ts#L51)
 
 ___
 
@@ -37,7 +37,7 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/entity.ts:52](https://github.com/DauntlessStudio/Bedrock-Developments/blob/c505d75462736a143fbf91d5640eccbb27f2008f/ts/app/types/client/entity.ts#L52)
+[ts/app/types/client/entity.ts:52](https://github.com/DauntlessStudio/Bedrock-Developments/blob/cb45097ff84a44d522c78529972e976f8bea037b/ts/app/types/client/entity.ts#L52)
 
 ___
 
@@ -47,4 +47,4 @@ ___
 
 #### Defined in
 
-[ts/app/types/client/entity.ts:53](https://github.com/DauntlessStudio/Bedrock-Developments/blob/c505d75462736a143fbf91d5640eccbb27f2008f/ts/app/types/client/entity.ts#L53)
+[ts/app/types/client/entity.ts:53](https://github.com/DauntlessStudio/Bedrock-Developments/blob/cb45097ff84a44d522c78529972e976f8bea037b/ts/app/types/client/entity.ts#L53)

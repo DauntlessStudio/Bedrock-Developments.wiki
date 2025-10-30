@@ -20,7 +20,7 @@
 
 #### Defined in
 
-[ts/app/commands/entity/property.ts:14](https://github.com/DauntlessStudio/Bedrock-Developments/blob/c505d75462736a143fbf91d5640eccbb27f2008f/ts/app/commands/entity/property.ts#L14)
+[ts/app/commands/entity/property.ts:14](https://github.com/DauntlessStudio/Bedrock-Developments/blob/cb45097ff84a44d522c78529972e976f8bea037b/ts/app/commands/entity/property.ts#L14)
 
 ___
 
@@ -30,7 +30,7 @@ ___
 
 #### Defined in
 
-[ts/app/commands/entity/property.ts:16](https://github.com/DauntlessStudio/Bedrock-Developments/blob/c505d75462736a143fbf91d5640eccbb27f2008f/ts/app/commands/entity/property.ts#L16)
+[ts/app/commands/entity/property.ts:16](https://github.com/DauntlessStudio/Bedrock-Developments/blob/cb45097ff84a44d522c78529972e976f8bea037b/ts/app/commands/entity/property.ts#L16)
 
 ___
 
@@ -40,7 +40,7 @@ ___
 
 #### Defined in
 
-[ts/app/commands/entity/property.ts:15](https://github.com/DauntlessStudio/Bedrock-Developments/blob/c505d75462736a143fbf91d5640eccbb27f2008f/ts/app/commands/entity/property.ts#L15)
+[ts/app/commands/entity/property.ts:15](https://github.com/DauntlessStudio/Bedrock-Developments/blob/cb45097ff84a44d522c78529972e976f8bea037b/ts/app/commands/entity/property.ts#L15)
 
 ___
 
@@ -50,7 +50,7 @@ ___
 
 #### Defined in
 
-[ts/app/commands/entity/property.ts:11](https://github.com/DauntlessStudio/Bedrock-Developments/blob/c505d75462736a143fbf91d5640eccbb27f2008f/ts/app/commands/entity/property.ts#L11)
+[ts/app/commands/entity/property.ts:11](https://github.com/DauntlessStudio/Bedrock-Developments/blob/cb45097ff84a44d522c78529972e976f8bea037b/ts/app/commands/entity/property.ts#L11)
 
 ___
 
@@ -60,7 +60,7 @@ ___
 
 #### Defined in
 
-[ts/app/commands/entity/property.ts:12](https://github.com/DauntlessStudio/Bedrock-Developments/blob/c505d75462736a143fbf91d5640eccbb27f2008f/ts/app/commands/entity/property.ts#L12)
+[ts/app/commands/entity/property.ts:12](https://github.com/DauntlessStudio/Bedrock-Developments/blob/cb45097ff84a44d522c78529972e976f8bea037b/ts/app/commands/entity/property.ts#L12)
 
 ___
 
@@ -70,7 +70,7 @@ ___
 
 #### Defined in
 
-[ts/app/commands/entity/property.ts:10](https://github.com/DauntlessStudio/Bedrock-Developments/blob/c505d75462736a143fbf91d5640eccbb27f2008f/ts/app/commands/entity/property.ts#L10)
+[ts/app/commands/entity/property.ts:10](https://github.com/DauntlessStudio/Bedrock-Developments/blob/cb45097ff84a44d522c78529972e976f8bea037b/ts/app/commands/entity/property.ts#L10)
 
 ___
 
@@ -80,4 +80,4 @@ ___
 
 #### Defined in
 
-[ts/app/commands/entity/property.ts:13](https://github.com/DauntlessStudio/Bedrock-Developments/blob/c505d75462736a143fbf91d5640eccbb27f2008f/ts/app/commands/entity/property.ts#L13)
+[ts/app/commands/entity/property.ts:13](https://github.com/DauntlessStudio/Bedrock-Developments/blob/cb45097ff84a44d522c78529972e976f8bea037b/ts/app/commands/entity/property.ts#L13)

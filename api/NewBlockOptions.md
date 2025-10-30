@@ -18,7 +18,7 @@
 
 #### Defined in
 
-[ts/app/commands/new/block.ts:10](https://github.com/DauntlessStudio/Bedrock-Developments/blob/c505d75462736a143fbf91d5640eccbb27f2008f/ts/app/commands/new/block.ts#L10)
+[ts/app/commands/new/block.ts:10](https://github.com/DauntlessStudio/Bedrock-Developments/blob/cb45097ff84a44d522c78529972e976f8bea037b/ts/app/commands/new/block.ts#L10)
 
 ___
 
@@ -28,7 +28,7 @@ ___
 
 #### Defined in
 
-[ts/app/commands/new/block.ts:12](https://github.com/DauntlessStudio/Bedrock-Developments/blob/c505d75462736a143fbf91d5640eccbb27f2008f/ts/app/commands/new/block.ts#L12)
+[ts/app/commands/new/block.ts:12](https://github.com/DauntlessStudio/Bedrock-Developments/blob/cb45097ff84a44d522c78529972e976f8bea037b/ts/app/commands/new/block.ts#L12)
 
 ___
 
@@ -38,7 +38,7 @@ ___
 
 #### Defined in
 
-[ts/app/commands/new/block.ts:9](https://github.com/DauntlessStudio/Bedrock-Developments/blob/c505d75462736a143fbf91d5640eccbb27f2008f/ts/app/commands/new/block.ts#L9)
+[ts/app/commands/new/block.ts:9](https://github.com/DauntlessStudio/Bedrock-Developments/blob/cb45097ff84a44d522c78529972e976f8bea037b/ts/app/commands/new/block.ts#L9)
 
 ___
 
@@ -48,7 +48,7 @@ ___
 
 #### Defined in
 
-[ts/app/commands/new/block.ts:13](https://github.com/DauntlessStudio/Bedrock-Developments/blob/c505d75462736a143fbf91d5640eccbb27f2008f/ts/app/commands/new/block.ts#L13)
+[ts/app/commands/new/block.ts:13](https://github.com/DauntlessStudio/Bedrock-Developments/blob/cb45097ff84a44d522c78529972e976f8bea037b/ts/app/commands/new/block.ts#L13)
 
 ___
 
@@ -58,4 +58,4 @@ ___
 
 #### Defined in
 
-[ts/app/commands/new/block.ts:11](https://github.com/DauntlessStudio/Bedrock-Developments/blob/c505d75462736a143fbf91d5640eccbb27f2008f/ts/app/commands/new/block.ts#L11)
+[ts/app/commands/new/block.ts:11](https://github.com/DauntlessStudio/Bedrock-Developments/blob/cb45097ff84a44d522c78529972e976f8bea037b/ts/app/commands/new/block.ts#L11)
